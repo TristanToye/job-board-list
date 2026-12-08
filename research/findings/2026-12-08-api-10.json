@@ -89,6 +89,6 @@
     {"name": "hireDiverse", "url": "https://www.hirediverse.ca", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partners page confirms a community network; pricing lists an automated job feed but no sentence states how to get access."}
   ],
   "blocked": [
-    {"name": "Tecnoempleo", "url": "https://www.tecnoempleo.com/", "reason": "HTTP 403 Cloudflare challenge in fetch and browser reader"}
+    {"name": "Tecnoempleo", "url": "https://www.tecnoempleo.com/", "reason": "HTTP 403 Cloudflare challenge in browser reader, blocked flag true"}
   ]
 }
