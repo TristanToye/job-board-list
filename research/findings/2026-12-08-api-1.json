@@ -1,0 +1,222 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "jobs.govt.nz",
+      "url": "https://jobs.govt.nz/",
+      "notes": "Home and About pages were read. No developer, API, partner or feed link was found.",
+      "sources": []
+    },
+    {
+      "name": "Cake (CakeResume)",
+      "url": "https://www.cake.me",
+      "notes": "Home and employer ATS pages were read. No developer, API or partner access route was found. The phrase RESTful API appears only as a skill tag on job pages.",
+      "sources": []
+    },
+    {
+      "name": "Ogłoszenia ngo.pl",
+      "url": "https://ogloszenia.ngo.pl",
+      "notes": "Home page was read. No developer, API, partner or feed link was found.",
+      "sources": []
+    },
+    {
+      "name": "Le Forem",
+      "url": "https://www.leforem.be",
+      "notes": "Home and employer pages were read. No developer, API, partner or feed link was found.",
+      "sources": []
+    },
+    {
+      "name": "Job-Room (arbeit.swiss)",
+      "url": "https://www.arbeit.swiss",
+      "notes": "Home and employer pages were read. No developer, API, partner or feed link was found.",
+      "sources": []
+    },
+    {
+      "name": "TE Recruit (Top Echelon)",
+      "url": "https://topechelon.com/about/",
+      "notes": "Integrations marketplace lists third-party app integrations. No API access route or partner sign-up was stated.",
+      "sources": []
+    },
+    {
+      "name": "Textkernel",
+      "url": "https://www.textkernel.com",
+      "partner_program": "yes",
+      "partner_url": "https://www.textkernel.com/become-a-partner/",
+      "notes": "A become-a-partner page with a sign-up form exists. It does not state how API access is obtained.",
+      "sources": [
+        {
+          "field": "partner_program",
+          "url": "https://www.textkernel.com/become-a-partner/",
+          "title": "Become a partner",
+          "quote": "ACQUIRE CUSTOMERS AND FOSTER LOYALTY WITH SEAMLESS INTEGRATION OF OUR PROVEN, AI-POWERED TECHNOLOGY."
+        }
+      ]
+    },
+    {
+      "name": "Yacht",
+      "url": "https://www.randstadprofessional.nl/",
+      "ingest_methods": [
+        "manual posting"
+      ],
+      "notes": "Vacancies are sent through an online form. No API or partner route was found.",
+      "sources": [
+        {
+          "field": "ingest_methods",
+          "url": "https://www.randstadprofessional.nl/opdrachtgevers/vacature-plaatsen",
+          "title": "Vacature plaatsen",
+          "quote": "Geef via onderstaand formulier jouw vacature aan ons door."
+        }
+      ]
+    },
+    {
+      "name": "Randstad Digital",
+      "url": "https://www.randstaddigital.com/",
+      "partner_program": "yes",
+      "partner_url": "https://www.randstaddigital.com/about/partnerships/",
+      "notes": "A partnerships page invites technology providers to partner. No API route was stated.",
+      "sources": [
+        {
+          "field": "partner_program",
+          "url": "https://www.randstaddigital.com/about/partnerships/",
+          "title": "Partnerships",
+          "quote": "ready to partner with randstad digital?"
+        }
+      ]
+    },
+    {
+      "name": "Thrive Career Wellness",
+      "url": "https://thrivemycareer.com/",
+      "partner_program": "yes",
+      "partner_url": "https://thrivemycareer.com/",
+      "notes": "The home page invites partnership inquiries. No API route was stated.",
+      "sources": [
+        {
+          "field": "partner_program",
+          "url": "https://thrivemycareer.com/",
+          "title": "Home page partnerships pane",
+          "quote": "Explore opportunities to join our partner ecosystem."
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "name": "jobs.govt.nz",
+      "url": "https://jobs.govt.nz/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home and About pages state no API, partner or feed route."
+    },
+    {
+      "name": "Cake (CakeResume)",
+      "url": "https://www.cake.me",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home and employer ATS pages state no API or partner route."
+    },
+    {
+      "name": "Ogłoszenia ngo.pl",
+      "url": "https://ogloszenia.ngo.pl",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home page only was read; no API, partner or feed link found."
+    },
+    {
+      "name": "Le Forem",
+      "url": "https://www.leforem.be",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home and employer pages state no API, partner or feed route."
+    },
+    {
+      "name": "Job-Room (arbeit.swiss)",
+      "url": "https://www.arbeit.swiss",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home and employer pages state no API, partner or feed route."
+    },
+    {
+      "name": "TE Recruit (Top Echelon)",
+      "url": "https://topechelon.com/about/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home and integrations pages state no API access route or partner sign-up."
+    },
+    {
+      "name": "Textkernel",
+      "url": "https://www.textkernel.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner sign-up page confirmed; no page states how API access is obtained."
+    },
+    {
+      "name": "Yacht",
+      "url": "https://www.randstadprofessional.nl/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Vacancy form confirmed; no API or partner route stated."
+    },
+    {
+      "name": "Randstad Digital",
+      "url": "https://www.randstaddigital.com/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partnerships page confirmed; no API route stated."
+    },
+    {
+      "name": "Thrive Career Wellness",
+      "url": "https://thrivemycareer.com/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home page partnership pane confirmed; no API route stated."
+    }
+  ],
+  "blocked": []
+}
