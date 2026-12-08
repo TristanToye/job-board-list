@@ -1,0 +1,107 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Infor Talent Science",
+      "url": "https://www.infor.com",
+      "partner_program": "yes",
+      "partner_url": "https://www.infor.com/partners",
+      "notes": "Infor's site has an Infor Partner Network program page with a join path. No developer or API page was found on the pages read.",
+      "sources": [
+        {"field": "partner_program", "url": "https://www.infor.com/partners", "title": "Infor Partner Network", "quote": "Partner with us today to explore how we can help grow your business and drive customer success."}
+      ]
+    },
+    {
+      "name": "HireVue",
+      "url": "https://www.hirevue.com",
+      "partner_program": "yes",
+      "partner_url": "https://www.hirevue.com/platform/integrations/partner-program",
+      "ingest_methods": ["ATS integration"],
+      "notes": "Certified integrations with ATS platforms are listed on the integrations page. The partner page invites companies to become certified integration partners. No public API documentation was found.",
+      "sources": [
+        {"field": "partner_program", "url": "https://www.hirevue.com/platform/integrations/partner-program", "title": "Certified integration partner program", "quote": "Want to become a certified integration partner?"},
+        {"field": "ingest_methods", "url": "https://www.hirevue.com/integrations", "title": "Integrations", "quote": "Pre-built certified integration with 140+ live customers."}
+      ]
+    },
+    {
+      "name": "Harver",
+      "url": "https://harver.com",
+      "ingest_methods": ["ATS integration"],
+      "notes": "The integrations page describes ATS integrations with partner providers. It does not describe a public API or a partner program.",
+      "sources": [
+        {"field": "ingest_methods", "url": "https://harver.com/integrations", "title": "ATS Integrations", "quote": "That’s why we partner with leading ATS and TM providers to make integration simple and seamless."}
+      ]
+    },
+    {
+      "name": "jobup.ch",
+      "url": "https://www.jobup.ch",
+      "notes": "The homepage and recruiter area were read. No developer, API or feed page was found."
+    },
+    {
+      "name": "freelance.de",
+      "url": "https://www.freelance.de",
+      "notes": "The homepage and the employer services page were read. No developer, API or feed page was found."
+    },
+    {
+      "name": "Ceipal",
+      "url": "https://www.ceipal.com",
+      "notes": "The integrations marketplace page was read. It offers a form to recommend new partners, and a contact page. No public API documentation was found."
+    },
+    {
+      "name": "Berlin Startup Jobs",
+      "url": "https://www.berlinstartupjobs.com/",
+      "ingest_methods": ["manual posting"],
+      "notes": "Employers submit job posts through a submit-a-job form, and posts are published after payment. No API or feed page was found.",
+      "sources": [
+        {"field": "ingest_methods", "url": "https://berlinstartupjobs.com/submit-a-job/", "title": "Post a job", "quote": "Reviewed and published upon receipt of payment."}
+      ]
+    },
+    {
+      "name": "Talroo",
+      "url": "https://www.talroo.com",
+      "api_status": "public-key",
+      "api_docs_url": "https://docs.talroo.com/api/search",
+      "partner_program": "yes",
+      "partner_url": "https://www.talroo.com/channel-partners",
+      "notes": "The publisher page invites publishers to join, and the developer page describes a public job search API with publisher credentials from a Feed Manager. Signup is through the publisher page. The Search API reference lists a Publisher ID and password as parameters.",
+      "sources": [
+        {"field": "api_status", "url": "https://www.talroo.com/publisher", "title": "Publisher program", "quote": "Join thousands of publishers and earn more with your digital properties."},
+        {"field": "api_status", "url": "https://www.talroo.com/publisher/developers", "title": "Developer tools", "quote": "Talroo’s customizable API gives you access to millions of jobs for every niche."},
+        {"field": "partner_program", "url": "https://www.talroo.com/channel-partners", "title": "Channel partners", "quote": "Partner with Talroo to elevate talent sourcing and enhance your client offerings with our seamless solutions."}
+      ]
+    },
+    {
+      "name": "EnRoute Jobs",
+      "url": "https://enroutejobs.com",
+      "ingest_methods": ["manual posting"],
+      "notes": "Employers post jobs on the site, with a free first job and paid extra jobs. No API, developer or feed page was found.",
+      "sources": [
+        {"field": "ingest_methods", "url": "https://enroutejobs.com/employers", "title": "For employers", "quote": "Your first live job is free, no card."}
+      ]
+    },
+    {
+      "name": "Visier",
+      "url": "https://www.visier.com",
+      "api_status": "public-key",
+      "api_docs_url": "https://www.visier.com/resources/developer/",
+      "notes": "The developer resources page links to documentation and a 30-day sandbox trial with a sign-in form. It does not state whether production API access is self-serve.",
+      "sources": [
+        {"field": "api_status", "url": "https://www.visier.com/resources/developer/", "title": "Developer resources", "quote": "Try the Visier sandbox and experiment."}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "Infor Talent Science", "url": "https://www.infor.com", "outcome": "partially-verified", "fields_not_found": ["api_status"], "method": "browser", "note": "Partner page states a join path; no developer or API page found on the pages read."},
+    {"name": "HireVue", "url": "https://www.hirevue.com", "outcome": "partially-verified", "fields_not_found": ["api_status"], "method": "browser", "note": "Integrations and certified partner program pages read; no public API documentation stated."},
+    {"name": "Harver", "url": "https://harver.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Integrations page read; it describes ATS partner integrations only."},
+    {"name": "jobup.ch", "url": "https://www.jobup.ch", "outcome": "not-stated", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Homepage and recruiter area read; no API, developer or feed information found."},
+    {"name": "freelance.de", "url": "https://www.freelance.de", "outcome": "not-stated", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Homepage and employer services page read; no API, developer or feed information found."},
+    {"name": "Ceipal", "url": "https://www.ceipal.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Integrations and contact pages read; no public API documentation found."},
+    {"name": "Berlin Startup Jobs", "url": "https://www.berlinstartupjobs.com/", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Submit-a-job page read; posts are submitted through a form. No API or feed stated."},
+    {"name": "Talroo", "url": "https://www.talroo.com", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "Publisher, developer and channel partner pages and the Search API reference read; the Search API uses publisher credentials from a Feed Manager."},
+    {"name": "EnRoute Jobs", "url": "https://enroutejobs.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Homepage, pricing and employers pages read; no API or partner program found."},
+    {"name": "Visier", "url": "https://www.visier.com", "outcome": "partially-verified", "fields_not_found": ["partner_program", "ingest_methods"], "method": "browser", "note": "Developer resources and sandbox trial pages read; production API access terms not stated."}
+  ],
+  "blocked": []
+}
