@@ -167,7 +167,7 @@ MARK = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="1
 NAV_GROUPS = [
     ("Explore", [("Directory", "", "Every entry"), ("Regions", "regions/", "Where boards are based"), ("Countries", "countries/", "By country"), ("Languages", "languages/", "By language"), ("Types", "tags/", "Boards, ATS, staffing and more")]),
     ("Connect", [("APIs", "api/", "Who has one"), ("Integrations", "integrations/", "What plugs into what"), ("ATS systems", "ats/", "Hiring platforms and their feeds"), ("Job distribution", "distribution/", "Multiposting platforms")]),
-    ("Understand", [("Ecosystem", "ecosystem/", "How jobs flow to candidates"), ("Graph", "graph/", "Explore every link visually"), ("Owners", "owners/", "Who owns what"), ("Rankings", "rankings/", "By web reach"), ("Timeline", "timeline/", "Deals and launches"), ("Closed", "closed/", "Closed, acquired and merged")]),
+    ("Understand", [("Ecosystem", "ecosystem/", "How jobs flow to candidates"), ("Owners", "owners/", "Who owns what"), ("Rankings", "rankings/", "By web reach"), ("Timeline", "timeline/", "Deals and launches"), ("Closed", "closed/", "Closed, acquired and merged")]),
 ]
 FOOT_GROUPS = NAV_GROUPS + [("About", [("About and method", "about/", ""), ("Research log", "changelog/", ""), ("Job data APIs", "job-data-apis/", ""), ("Downloads (CSV)", "downloads/job_boards.csv", ""), ("For AI systems", "llms.txt", "")])]
 def _cur(path, canonical):
@@ -850,7 +850,7 @@ md_graph = ("# The hiring ecosystem graph\n\n" + f"{len(G_NODES)} organisations 
     + "\n".join(f'- {G_NODES[x["s"]]["name"]} {G_KIND[x["k"]][0]} {G_NODES[x["t"]]["name"]} ({x["src"]})' for x in G_EDGES if x["s"] in G_NODES and x["t"] in G_NODES) + f"\n\nCanonical page: {BASE}/graph/\n")
 write("graph/index.html", layout(1, f"Hiring ecosystem graph: how ATS, job boards, distributors and owners connect | {NAME}",
     f"Interactive knowledge graph of {len(G_NODES)} hiring platforms and {len(G_EDGES)} cited links: which ATS sends jobs to which boards, who owns whom, and who acquired whom.",
-    graph_body, "/graph/", itemlist([by_id[k[2:]] for k in hubs if k.startswith("b:")][:30], 1), md=True, wide=True), md=md_graph, kind="tag")
+    graph_body, "/graph/", None, noindex=True, wide=True), indexed=False)
 # ---------- closed, acquired and merged ----------
 def life_li(lf):
     nm = f'<a href="../boards/{e(lf["board_id"])}/"><strong>{e(lf["name"])}</strong></a>' if lf["board_id"] in by_id else f'<strong>{e(lf["name"])}</strong>'
