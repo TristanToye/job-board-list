@@ -1,0 +1,123 @@
+{
+  "mode": "relationships",
+  "edges": [
+    {
+      "from": "ApplicantPro",
+      "from_url": "https://www.applicantpro.com",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.applicantpro.com/sourcing-job-candidates",
+        "title": "Powerful Job Posting & Applicant Sourcing | isolved Talent Acquisition",
+        "quote": "We help you advertise openings through Facebook, LinkedIn and Twitter"
+      }
+    },
+    {
+      "from": "Recruit CRM",
+      "from_url": "https://recruitcrm.io",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://recruitcrm.io/",
+        "title": "Recruit CRM | AI-powered ATS & CRM for recruitment firms",
+        "quote": "5,000+ Integrations LinkedIn, Gmail, Zoom, Slack & more"
+      }
+    },
+    {
+      "from": "Recruit CRM",
+      "from_url": "https://recruitcrm.io",
+      "to": "Indeed",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://recruitcrm.io/features/sourcing/",
+        "title": "Find the best candidates with AI sourcing | Recruit CRM",
+        "quote": "Capture profiles from LinkedIn, Sales Navigator, Outlook, ZoomInfo, Xing, Indeed, Naukri, SEEK, and more."
+      }
+    },
+    {
+      "from": "Recruit CRM",
+      "from_url": "https://recruitcrm.io",
+      "to": "Naukri",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://recruitcrm.io/features/sourcing/",
+        "title": "Find the best candidates with AI sourcing | Recruit CRM",
+        "quote": "Capture profiles from LinkedIn, Sales Navigator, Outlook, ZoomInfo, Xing, Indeed, Naukri, SEEK, and more."
+      }
+    },
+    {
+      "from": "Recruit CRM",
+      "from_url": "https://recruitcrm.io",
+      "to": "SEEK",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://recruitcrm.io/features/sourcing/",
+        "title": "Find the best candidates with AI sourcing | Recruit CRM",
+        "quote": "Capture profiles from LinkedIn, Sales Navigator, Outlook, ZoomInfo, Xing, Indeed, Naukri, SEEK, and more."
+      }
+    },
+    {
+      "from": "Trakstar Hire",
+      "from_url": "https://www.trakstar.com",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.trakstar.com/solutions/applicant-tracking-software/candidate-sourcing/",
+        "title": "Candidate Sourcing | Mitratech",
+        "quote": "Trakstar Hire has the option to share your openings to LinkedIn, Twitter, or your favorite social media platform."
+      }
+    },
+    {
+      "from": "Bullhorn",
+      "from_url": "https://www.bullhorn.com",
+      "to": "Adway AB",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.bullhorn.com/marketplace/",
+        "title": "Marketplace | Bullhorn",
+        "quote": "Adway AB Adway boosts your quality of hire by targeting untapped talent pools on social media."
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "name": "Paycor Recruiting",
+      "url": "https://www.paycor.com/hcm-software/",
+      "reason": "Reader flagged blocked on a page that loaded; the match was reCAPTCHA form text. No edges taken from it."
+    }
+  ],
+  "queue": [
+    {
+      "name": "Paycor Marketplace",
+      "url": "https://www.paycor.com/hcm-software/",
+      "reason": "Named as Paycor Marketplace (\"Browse Marketplace\") but the reader did not expose its link, so it was not read"
+    },
+    {
+      "name": "Bullhorn Marketplace (partners beyond the first page)",
+      "url": "https://www.bullhorn.com/marketplace/",
+      "reason": "Only the first page of 300+ partner listings was read; further pages need Load More"
+    },
+    {
+      "name": "Recruit CRM job multiposting boards",
+      "url": "https://recruitcrm.io/features/",
+      "reason": "Says it posts to 3000+ job boards but names none, and the multiposting page link was not exposed"
+    },
+    {
+      "name": "Trakstar Hire job boards",
+      "url": "https://www.trakstar.com/solutions/applicant-tracking-software/candidate-sourcing/",
+      "reason": "Says it posts to top job boards including a list that renders without names in the reader"
+    },
+    {
+      "name": "ApplicantPro job boards and state workforce sites",
+      "url": "https://www.applicantpro.com/sourcing-job-candidates",
+      "reason": "Says it posts to 6,000+ job boards and state workforce sites without naming them"
+    }
+  ]
+}
