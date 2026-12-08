@@ -1,0 +1,82 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Recruiterflow",
+      "url": "https://recruiterflow.com",
+      "api_docs_url": "https://recruiterflow.com/api",
+      "partner_program": "yes",
+      "partner_url": "https://recruiterflow.com/referral-program",
+      "notes": "Lists an API page and a referral and affiliate partner program. The API page text did not show access terms.",
+      "sources": [
+        {"field": "api_status", "url": "https://recruiterflow.com/", "title": "Homepage API link", "quote": "Open API to ensure you never work in silos"},
+        {"field": "partner_program", "url": "https://recruiterflow.com/referral-program", "title": "Referral program", "quote": "Sign up to become an affiliate partner"}
+      ]
+    },
+    {
+      "name": "Firefish",
+      "url": "https://www.firefishsoftware.com",
+      "partner_program": "yes",
+      "partner_url": "https://www.firefishsoftware.com/integration/partner-with-us",
+      "notes": "Integration partner programme with no partnership fees. The linked developer documentation page loaded without readable access terms.",
+      "sources": [
+        {"field": "partner_program", "url": "https://www.firefishsoftware.com/integration/partner-with-us", "title": "Integration partner page", "quote": "Grow your user base and become a Firefish Integration Partner"},
+        {"field": "partner_program", "url": "https://www.firefishsoftware.com/integration/partner-with-us", "title": "Integration partner page", "quote": "We have partners not plugins by creating commercial agreements that go both ways."}
+      ]
+    },
+    {
+      "name": "VONQ",
+      "url": "https://www.vonq.com",
+      "api_status": "partner-only",
+      "partner_program": "yes",
+      "partner_url": "https://www.vonq.com/vonq-hapi-partner-support/",
+      "notes": "HAPI is offered through a partner contract. The HAPI pages send visitors to contact and demo requests.",
+      "sources": [
+        {"field": "api_status", "url": "https://www.vonq.com/vonq-hapi-partner-support/", "title": "HAPI partner support", "quote": "As recruitment experts with real experience, we understand what our VONQ Hiring API (HAPI), partners are stepping into."},
+        {"field": "partner_program", "url": "https://www.vonq.com/vonq-hapi-partner-support/", "title": "HAPI partner support", "quote": "As recruitment experts with real experience, we understand what our VONQ Hiring API (HAPI), partners are stepping into."}
+      ]
+    },
+    {
+      "name": "Hireful",
+      "url": "https://www.hireful.com/",
+      "api_status": "partner-only",
+      "partner_program": "yes",
+      "partner_url": "https://www.hireful.com/partners/software-partners",
+      "ingest_methods": ["API"],
+      "notes": "Software partners page describes integrations that need the approval of Hireful and an API solution in the product.",
+      "sources": [
+        {"field": "api_status", "url": "https://www.hireful.com/partners/software-partners", "title": "Software partners", "quote": "Integrating is a great way to introduce your product to a new audience, with the approval of a brand that they already trust."},
+        {"field": "partner_program", "url": "https://www.hireful.com/partners/software-partners", "title": "Software partners", "quote": "Integrating is a great way to introduce your product to a new audience, with the approval of a brand that they already trust."},
+        {"field": "ingest_methods", "url": "https://www.hireful.com/partners/software-partners", "title": "Software partners", "quote": "Our smarty pants techies have built an API solution into our product, so integrating is easy as pie."}
+      ]
+    },
+    {
+      "name": "aitrainer.work",
+      "url": "https://aitrainer.work",
+      "api_status": "public-open",
+      "api_docs_url": "https://aitrainer.work/open-data",
+      "partner_program": "yes",
+      "partner_url": "https://aitrainer.work/partners",
+      "ingest_methods": ["XML feed", "API"],
+      "notes": "Open data page offers a jobs API and a job feed in RSS and JSON. Partner page offers listing and referral deals.",
+      "sources": [
+        {"field": "api_status", "url": "https://aitrainer.work/open-data", "title": "Open data", "quote": "You can download or link it freely, with no sign-up or API key."},
+        {"field": "partner_program", "url": "https://aitrainer.work/partners", "title": "Partner with us", "quote": "Name the roles, regions and volume, and we'll propose a setup."},
+        {"field": "ingest_methods", "url": "https://aitrainer.work/job-feed", "title": "Job feed", "quote": "Free RSS and JSON feeds of open roles from 27 platforms, with pay as each listing states it."}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "SimplyHired", "url": "https://www.simplyhired.com", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "HTTP 403 with a Cloudflare Attention Required page in the browser reader; not retried."},
+    {"name": "alle jobs (AMS public job search)", "url": "https://jobs.ams.at", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Help page describes employer postings sent to AMS through an HR-API, but states no developer or partner access route."},
+    {"name": "Recruiterflow", "url": "https://recruiterflow.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Homepage, referral and API pages read; the API page text is a viewer with no access terms."},
+    {"name": "Profession.hu", "url": "https://www.profession.hu/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage read; no developer, API or partner link appeared in its captured text."},
+    {"name": "apna", "url": "https://apna.co", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage read; text mentions only employer login and no API or partner page."},
+    {"name": "Firefish", "url": "https://www.firefishsoftware.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner page read; developer documentation page text did not load, so no access terms were recorded."},
+    {"name": "VONQ", "url": "https://www.vonq.com", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "HAPI partner support and HAPI pages read; no ingest method sentence found."},
+    {"name": "Hireful", "url": "https://www.hireful.com/", "outcome": "verified", "fields_not_found": [], "method": "browser", "note": "Software partners page states integration approval and an API solution."},
+    {"name": "aitrainer.work", "url": "https://aitrainer.work", "outcome": "verified", "fields_not_found": [], "method": "browser", "note": "Open data, job feed and partners pages state key-free API access, feeds and partner terms."}
+  ],
+  "blocked": [{"name": "SimplyHired", "url": "https://www.simplyhired.com", "reason": "HTTP 403 Cloudflare challenge"}]
+}
