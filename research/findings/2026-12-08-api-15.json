@@ -1,0 +1,59 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "CuratorSearch",
+      "url": "https://curatorsearch.com",
+      "api_status": "public-open",
+      "api_docs_url": "https://curatorsearch.com/developers",
+      "notes": "The developers page describes an MCP endpoint and a JSON API with no key mentioned for the MCP endpoint. The page also says a keyed partner feed is available by emailing support for services that need the full feed.",
+      "sources": [
+        {"field": "api_status", "url": "https://curatorsearch.com/developers", "title": "Data & API", "quote": "Point any MCP-capable assistant at the URL; no key needed."},
+        {"field": "note", "url": "https://curatorsearch.com/developers", "title": "Data & API", "quote": "If you run a service that needs the full feed rather than the public API, write to support@curatorsearch.com"}
+      ]
+    },
+    {
+      "name": "Homerun",
+      "url": "https://www.homerun.co",
+      "partner_program": "yes",
+      "partner_url": "https://www.homerun.co/partner-program",
+      "notes": "The partnership page describes referral and reseller partner programs. The homepage, partner and integrations pages state no API docs or public developer access.",
+      "sources": [
+        {"field": "partner_program", "url": "https://www.homerun.co/partner-program", "title": "Partnership program", "quote": "Explore our partner programs and join us in our mission to help businesses organize and improve their hiring process!"}
+      ]
+    },
+    {
+      "name": "Grepsr",
+      "url": "https://www.grepsr.com",
+      "partner_program": "yes",
+      "partner_url": "https://www.grepsr.com/partner-with-grepsr/",
+      "notes": "The partner page describes a partner program. The web scraping API page offers a Request Custom API button, but no sentence on that page states how access is obtained.",
+      "sources": [
+        {"field": "partner_program", "url": "https://www.grepsr.com/partner-with-grepsr/", "title": "Partner with Grepsr", "quote": "Grepsr Partner Program connects data professionals from around the world to deliver cutting-edge solutions to our mutual customers."}
+      ]
+    },
+    {
+      "name": "Flexa",
+      "url": "https://flexa.careers/",
+      "ingest_methods": ["ATS integration"],
+      "notes": "The employer page states an integration between Flexa profiles and applicant tracking systems. No API or partner program was found.",
+      "sources": [
+        {"field": "ingest_methods", "url": "https://flexa.careers/for-employers", "title": "For employers", "quote": "Seamlessly integrate your Flexa profile with your ATS and consolidate your applications"}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "GovernmentJobs.com", "url": "https://www.governmentjobs.com/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and employer page were read; neither states an API, partner program or job feed."},
+    {"name": "Workopolis", "url": "https://www.workopolis.com", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "HTTP 403 in the browser reader, so no page content was read."},
+    {"name": "Homerun", "url": "https://www.homerun.co", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner page states a partner program; homepage, partner and integrations pages state no API docs or public developer access."},
+    {"name": "ANOFM (Romanian public employment service)", "url": "https://www.anofm.ro", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Only the homepage was read; the reader returned no links to follow and its text mentions no API, feed or partner program."},
+    {"name": "Jobnet", "url": "https://jobnet.dk", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and support page were read; neither mentions an API, employer feed or partner program."},
+    {"name": "Flexa", "url": "https://flexa.careers/", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Employer page states ATS integration; no API docs or partner program found."},
+    {"name": "RecruitBPM", "url": "https://recruitbpm.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and integrations page were read; they list job board and tool integrations but state no API, developer or partner program."},
+    {"name": "JobMail", "url": "https://www.jobmail.co.za", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and employer registration page were read; neither states an API, feed or partner program."},
+    {"name": "CuratorSearch", "url": "https://curatorsearch.com", "outcome": "partially-verified", "fields_not_found": ["partner_program", "ingest_methods"], "method": "browser", "note": "Developers page confirms a key-free MCP endpoint; no partner program page was found and no ingest method is stated."},
+    {"name": "Grepsr", "url": "https://www.grepsr.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner page states a partner program; web scraping API page shows a Request Custom API button with no sentence on how access is obtained."}
+  ],
+  "blocked": [{"name": "Workopolis", "url": "https://www.workopolis.com", "reason": "HTTP 403 in the browser reader"}]
+}
