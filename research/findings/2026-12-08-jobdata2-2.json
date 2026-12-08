@@ -1,0 +1,47 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Grepsr",
+      "url": "https://www.grepsr.com",
+      "api_status": "on-request",
+      "partner_program": "yes",
+      "partner_url": "https://www.grepsr.com/partner-with-grepsr/",
+      "notes": "The API page offers custom scraper APIs through a Request Custom API button, with no public documentation page found. The partner page lists a Grepsr Partner Program. No headquarters, founding year, parent company or language options were stated on the pages read.",
+      "sources": [
+        {"field": "api_status", "url": "https://www.grepsr.com/web-scraping-api/", "title": "Web Scraping API page", "quote": "Turn any website into a powerful data source with Grepsr’s custom scraper APIs"},
+        {"field": "partner_program", "url": "https://www.grepsr.com/partner-with-grepsr/", "title": "Partner with Grepsr", "quote": "Grepsr Partner Program connects data professionals from around the world to deliver cutting-edge solutions"}
+      ]
+    },
+    {
+      "name": "Visier",
+      "url": "https://www.visier.com",
+      "founded": 2010,
+      "api_docs_url": "https://www.visier.com/resources/developer/",
+      "partner_program": "yes",
+      "partner_url": "https://www.visier.com/company/partners/",
+      "notes": "The company page says the company was started sixteen years before 2026 and lists 2010 on its timeline. The developer page links to documentation and a developer trial, but does not say how an API key is issued, so api_status is left out. The contact page lists Vancouver (Corporate) and a Beatty Street HQ office without naming a country.",
+      "sources": [
+        {"field": "existence", "url": "https://www.visier.com/company/", "title": "About Visier company page", "quote": "We founded Visier on the idea that workforce decisions deserve the same rigor as financial ones."},
+        {"field": "api_status", "url": "https://www.visier.com/resources/developer/", "title": "Developer Resources", "quote": "Get step-by-step guidance and full reference docs to work with Visier's data and APIs."},
+        {"field": "partner_program", "url": "https://www.visier.com/company/partners/", "title": "Partner with Visier", "quote": "Ready to join the Visier Partner program? Click the button below, fill out your information"}
+      ]
+    },
+    {
+      "name": "Explorium",
+      "url": "https://www.explorium.ai",
+      "api_docs_url": "https://developers.explorium.ai/",
+      "notes": "The developer docs describe the AgentSource v2 API and say requests use an api_key header, but the pages read do not say how a key is obtained, so api_status is left out. The homepage says AgentSource will be discontinued on December 2, 2026, while the company site remains live. The privacy policy and terms list Tel-Aviv and San Mateo addresses without labelling either as headquarters or registered office, so hq_country is left out. No founding year, parent, partner program or language options were found.",
+      "sources": [
+        {"field": "api_status", "url": "https://developers.explorium.ai/", "title": "AgentSource v2 API docs", "quote": "AgentSource v2 is a full re-cut of the API surface"}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "Grepsr", "url": "https://www.grepsr.com", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "parent", "languages"], "method": "browser", "note": "Home, pricing, API, about, contact and partner pages read with HTTP 200; no headquarters, founding year or parent stated, and Terms of Service link URL not exposed by the reader."},
+    {"name": "Visier", "url": "https://www.visier.com", "outcome": "partially-verified", "fields_not_found": ["hq_country", "parent", "languages", "business_model", "api_status"], "method": "browser", "note": "Home, company, contact, partners and developer pages read with HTTP 200; founding year and partner program confirmed, no parent or country stated, developer trial does not state key process."},
+    {"name": "Explorium", "url": "https://www.explorium.ai", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "parent", "languages", "business_model", "api_status", "partner_program"], "method": "browser", "note": "Home, about, terms, privacy and developer pages read with HTTP 200; API docs found, site notes AgentSource discontinuation on December 2, 2026, but no founding, parent or access process stated."}
+  ],
+  "blocked": []
+}
