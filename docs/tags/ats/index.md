@@ -61,7 +61,7 @@ Software employers use to manage hiring and publish their jobs. 89 entries in th
 - [Hirebridge](https://jobboardlist.com/boards/hirebridge/): ats
 - [Tracker](https://jobboardlist.com/boards/tracker/): ats
 - [Concludis](https://jobboardlist.com/boards/concludis/): ats
-- [Talentech](https://jobboardlist.com/boards/talentech/): ats
+- [Talentech](https://jobboardlist.com/boards/talentech/): ats, API key on request
 - [Ceipal](https://jobboardlist.com/boards/ceipal/): ats
 - [Firefish](https://jobboardlist.com/boards/firefish/): ats
 - [Tribepad](https://jobboardlist.com/boards/tribepad/): ats
@@ -73,7 +73,7 @@ Software employers use to manage hiring and publish their jobs. 89 entries in th
 - [TempWorks Software](https://jobboardlist.com/boards/tempworks-software/): ats
 - [Hireful](https://jobboardlist.com/boards/hireful/): ats
 - [Cegid HR Talent Acquisition](https://jobboardlist.com/boards/cegid-hr-talent-acquisition/): ats
-- [Factorial ATS](https://jobboardlist.com/boards/factorial-ats/): ats
+- [Factorial ATS](https://jobboardlist.com/boards/factorial-ats/): ats, Self-serve API key
 - [HR-ON](https://jobboardlist.com/boards/hr-on/): ats
 - [Oracle Recruiting Cloud](https://jobboardlist.com/boards/oracle-recruiting/): ats, Self-serve API key
 - [Talentera](https://jobboardlist.com/boards/talentera/): ats

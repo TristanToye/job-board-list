@@ -1,6 +1,6 @@
 # Job Board Atlas
 
-> An open directory of job boards, aggregators and ATS systems, with their APIs and partner programs. 687 entries (job boards, aggregators, 88 applicant tracking systems, staffing firms, labour market information sources and other HR services) and 114 owner companies, each with cited sources. Updated 2026-11-26.
+> An open directory of job boards, aggregators and ATS systems, with their APIs and partner programs. 687 entries (job boards, aggregators, 88 applicant tracking systems, staffing firms, labour market information sources and other HR services) and 114 owner companies, each with cited sources. Updated 2026-12-08.
 
 Notes for readers and models: facts are attributed to this directory and carry the date they were checked. Entries marked unverified have not been checked against the board's own site. Prominence uses Majestic Million web link popularity (CC BY 3.0), which measures how widely a site is linked to, not traffic. Every indexable page has a Markdown version at the same address ending in index.md.
 
@@ -2282,16 +2282,16 @@ Factorial ATS is an applicant tracking system, focused on recruiting module of t
 - Founded: not recorded
 - Owner: not recorded
 - Languages: not recorded
-- API status: API status unknown
+- API status: Self-serve API key (https://apidoc.factorialhr.com/docs/getting-started)
 - Partner program: yes
 - Prominence: Not comparable
-- Tags: Applicant tracking system, Partner program, Subscription
+- Tags: Self-serve API, Applicant tracking system, Partner program, Subscription
 - Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
 
-
+**Does Factorial ATS have an API?** According to this directory, Factorial ATS offers an API you can use with a self-serve key. Documentation: https://apidoc.factorialhr.com/docs/getting-started.
 
 ## Sources
 
@@ -2300,9 +2300,10 @@ Factorial ATS is an applicant tracking system, focused on recruiting module of t
 - [Factorial integrations partner program](https://factorial.com/integrations-partner-program) (Partner program, checked 2026-11-23): "Expand your product's reach. Develop custom solutions using our public API"
 - [Factorial integrations partner program](https://factorial.com/integrations-partner-program) (Note, checked 2026-11-23): "Develop custom solutions using our public API or join our certification program to get featured directly on our global marketplace."
 - [Pricing](https://factorial.com/pricing-plans) (Business model and pricing, checked 2026-11-26): "Factorial starts at $8 per month, per user"
+- [API getting started](https://apidoc.factorialhr.com/docs/getting-started) (API access, checked 2026-12-08): "You can start today: generate an API Key from company settings, or use OAuth 2.0 if you need finer access control."
 
 Canonical page: https://jobboardlist.com/boards/factorial-ats/
-Last updated: 2026-11-26
+Last updated: 2026-12-08
 
 ---
 
@@ -7079,14 +7080,16 @@ Talentech is an applicant tracking system, focused on recruitment and HR platfor
 - Founded: not recorded
 - Owner: not recorded
 - Languages: not recorded
-- API status: API status unknown
+- API status: API key on request (https://developer.talentech.io/)
 - Partner program: yes
 - Prominence: #292,883 globally, tier Small
-- Tags: Applicant tracking system, Partner program
+- Tags: API on request, Applicant tracking system, Partner program
 - Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: headquarters, languages, owner.
 - Data status: partly verified against its own site
 
 ## Quick answers
+
+**Does Talentech have an API?** According to this directory, Talentech issues API keys or feeds on request. Documentation: https://developer.talentech.io/.
 
 **How large is Talentech?** Talentech ranks #292,883 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Small tier. This measures how widely the site is linked to, not traffic or job volume.
 
@@ -7100,9 +7103,10 @@ Talentech is an applicant tracking system, focused on recruitment and HR platfor
 - [Talentech homepage](https://talentech.com/) (Note, checked 2026-11-23): "The developer portal holds comprehensive knowledge on how to use our APIs to extend the functionality"
 - [Talentech marketplace](https://marketplace.talentech.com/) (Note, checked 2026-11-23): "Integrations that will scale your solution"
 - [Join our partner network](https://content.talentech.com/join-our-partner-network) (Partner program, checked 2026-11-26): "Our open API and extensive experience with integrations and partners have already benefited many of our partners."
+- [Talentech Developer Portal](https://developer.talentech.io/) (API access, checked 2026-12-08): "Contact your account manager or our support team to get access to APIs."
 
 Canonical page: https://jobboardlist.com/boards/talentech/
-Last updated: 2026-11-26
+Last updated: 2026-12-08
 
 ---
 
@@ -10948,7 +10952,7 @@ Canonical page: https://jobboardlist.com/job-data-apis/
 
 # API on request
 
-Issues API keys or feeds after a request form or review. 15 entries in the directory.
+Issues API keys or feeds after a request form or review. 16 entries in the directory.
 
 - [Jooble](https://jobboardlist.com/boards/jooble/): aggregator, API key on request
 - [iCIMS](https://jobboardlist.com/boards/icims/): ats, API key on request
@@ -10961,6 +10965,7 @@ Issues API keys or feeds after a request form or review. 15 entries in the direc
 - [freelancermap](https://jobboardlist.com/boards/freelancermap/): freelance-platform, API key on request
 - [Jobijoba](https://jobboardlist.com/boards/jobijoba/): aggregator, API key on request
 - [Sterling](https://jobboardlist.com/boards/sterling/): hr-tech, API key on request
+- [Talentech](https://jobboardlist.com/boards/talentech/): ats, API key on request
 - [Cutshort](https://jobboardlist.com/boards/cutshort/): niche-board, API key on request
 - [Jobilize](https://jobboardlist.com/boards/jobilize/): board, API key on request
 - [Job Bank](https://jobboardlist.com/boards/jobbank-ca/): government, API key on request
@@ -11032,7 +11037,7 @@ Canonical page: https://jobboardlist.com/tags/api-partner-only/
 
 # Self-serve API
 
-Provides a documented API with a self-serve key. 33 entries in the directory.
+Provides a documented API with a self-serve key. 34 entries in the directory.
 
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
 - [BambooHR](https://jobboardlist.com/boards/bamboohr/): ats, Self-serve API key
@@ -11064,6 +11069,7 @@ Provides a documented API with a self-serve key. 33 entries in the directory.
 - [Jobsuche (Bundesagentur fur Arbeit)](https://jobboardlist.com/boards/jobsuche-ba/): government, Self-serve API key
 - [France Travail](https://jobboardlist.com/boards/francetravail/): government, Self-serve API key
 - [The Muse](https://jobboardlist.com/boards/themuse/): board+employer-brand, Self-serve API key
+- [Factorial ATS](https://jobboardlist.com/boards/factorial-ats/): ats, Self-serve API key
 - [Arbeidsplassen (NAV)](https://jobboardlist.com/boards/nav-arbeidsplassen/): government, Self-serve API key
 - [Oracle Recruiting Cloud](https://jobboardlist.com/boards/oracle-recruiting/): ats, Self-serve API key
 - [Atlas](https://jobboardlist.com/boards/atlas/): ats, Self-serve API key
@@ -11192,7 +11198,7 @@ Software employers use to manage hiring and publish their jobs. 89 entries in th
 - [Hirebridge](https://jobboardlist.com/boards/hirebridge/): ats
 - [Tracker](https://jobboardlist.com/boards/tracker/): ats
 - [Concludis](https://jobboardlist.com/boards/concludis/): ats
-- [Talentech](https://jobboardlist.com/boards/talentech/): ats
+- [Talentech](https://jobboardlist.com/boards/talentech/): ats, API key on request
 - [Ceipal](https://jobboardlist.com/boards/ceipal/): ats
 - [Firefish](https://jobboardlist.com/boards/firefish/): ats
 - [Tribepad](https://jobboardlist.com/boards/tribepad/): ats
@@ -11204,7 +11210,7 @@ Software employers use to manage hiring and publish their jobs. 89 entries in th
 - [TempWorks Software](https://jobboardlist.com/boards/tempworks-software/): ats
 - [Hireful](https://jobboardlist.com/boards/hireful/): ats
 - [Cegid HR Talent Acquisition](https://jobboardlist.com/boards/cegid-hr-talent-acquisition/): ats
-- [Factorial ATS](https://jobboardlist.com/boards/factorial-ats/): ats
+- [Factorial ATS](https://jobboardlist.com/boards/factorial-ats/): ats, Self-serve API key
 - [HR-ON](https://jobboardlist.com/boards/hr-on/): ats
 - [Oracle Recruiting Cloud](https://jobboardlist.com/boards/oracle-recruiting/): ats, Self-serve API key
 - [Talentera](https://jobboardlist.com/boards/talentera/): ats
@@ -13788,7 +13794,7 @@ Canonical page: https://jobboardlist.com/countries/vietnam/
 - [Right Management](https://jobboardlist.com/boards/right-management/): outplacement, Small tier
 - [Tracker](https://jobboardlist.com/boards/tracker/): ats, Small tier
 - [Concludis](https://jobboardlist.com/boards/concludis/): ats, Small tier
-- [Talentech](https://jobboardlist.com/boards/talentech/): ats, Small tier
+- [Talentech](https://jobboardlist.com/boards/talentech/): ats, Small tier, API key on request
 - [Ceipal](https://jobboardlist.com/boards/ceipal/): ats, Small tier
 - [Firefish](https://jobboardlist.com/boards/firefish/): ats, Small tier
 - [Textkernel](https://jobboardlist.com/boards/textkernel/): lmi, Small tier

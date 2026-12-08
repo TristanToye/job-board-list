@@ -1,0 +1,75 @@
+{
+ "mode": "verify",
+ "country": "ZZ",
+ "boards": [
+  {
+   "name": "Factorial ATS",
+   "url": "https://factorial.com/talent",
+   "business_model": "subscription",
+   "api_status": "public-key",
+   "api_docs_url": "https://apidoc.factorialhr.com/docs/getting-started",
+   "partner_program": "yes",
+   "partner_url": "https://factorial.com/integrations-partner-program",
+   "notes": "Pricing page starts at $8 per user per month. API keys are generated from company settings, and OAuth 2.0 is also offered. Certification program lists integrations on the marketplace.",
+   "sources": [
+    {
+     "field": "business_model",
+     "url": "https://factorial.com/pricing-plans",
+     "title": "Pricing",
+     "quote": "Factorial starts at $8 per month, per user",
+     "check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://apidoc.factorialhr.com/docs/getting-started",
+     "title": "API getting started",
+     "quote": "You can start today: generate an API Key from company settings, or use OAuth 2.0 if you need finer access control.",
+     "check": "ok"
+    },
+    {
+     "field": "partner_program",
+     "url": "https://factorial.com/integrations-partner-program",
+     "title": "Integrations partner program",
+     "quote": "Expand your product's reach. Develop custom solutions using our public API or join our certification program to get featured directly on our global marketplace.",
+     "check": "ok"
+    }
+   ]
+  },
+  {
+   "name": "Talentech",
+   "url": "https://talentech.com/",
+   "business_model": "quote-based",
+   "api_docs_url": "https://developer.talentech.io/",
+   "partner_program": "yes",
+   "partner_url": "https://content.talentech.com/join-our-partner-network",
+   "ingest_methods": [],
+   "notes": "Pricing depends on company size and solution, with an offer on request. Developer portal is linked from the homepage on talentech.io and says access is obtained from the account manager or support team. Partner network page and marketplace are linked. About page says offices are in several European hubs, with no headquarters label. No language options found on the pages read.",
+   "sources": [
+    {
+     "field": "business_model",
+     "url": "https://talentech.com/pricing/",
+     "title": "Pricing",
+     "quote": "Our prices are adjusted to the size of your company and the complexity of the solution you need.",
+     "check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://developer.talentech.io/",
+     "title": "Talentech Developer Portal",
+     "quote": "Contact your account manager or our support team to get access to APIs.",
+     "check": "ok"
+    },
+    {
+     "field": "partner_program",
+     "url": "https://content.talentech.com/join-our-partner-network",
+     "title": "Join our partner network",
+     "quote": "Our open API and extensive experience with integrations and partners have already benefited many of our partners.",
+     "check": "ok"
+    }
+   ],
+   "api_status": "on-request"
+  }
+ ],
+ "blocked": [],
+ "queue": []
+}

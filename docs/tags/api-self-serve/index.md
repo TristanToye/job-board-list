@@ -1,6 +1,6 @@
 # Self-serve API
 
-Provides a documented API with a self-serve key. 33 entries in the directory.
+Provides a documented API with a self-serve key. 34 entries in the directory.
 
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
 - [BambooHR](https://jobboardlist.com/boards/bamboohr/): ats, Self-serve API key
@@ -32,6 +32,7 @@ Provides a documented API with a self-serve key. 33 entries in the directory.
 - [Jobsuche (Bundesagentur fur Arbeit)](https://jobboardlist.com/boards/jobsuche-ba/): government, Self-serve API key
 - [France Travail](https://jobboardlist.com/boards/francetravail/): government, Self-serve API key
 - [The Muse](https://jobboardlist.com/boards/themuse/): board+employer-brand, Self-serve API key
+- [Factorial ATS](https://jobboardlist.com/boards/factorial-ats/): ats, Self-serve API key
 - [Arbeidsplassen (NAV)](https://jobboardlist.com/boards/nav-arbeidsplassen/): government, Self-serve API key
 - [Oracle Recruiting Cloud](https://jobboardlist.com/boards/oracle-recruiting/): ats, Self-serve API key
 - [Atlas](https://jobboardlist.com/boards/atlas/): ats, Self-serve API key

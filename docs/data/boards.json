@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-12-08",
  "count": 687,
  "boards": [
   {
@@ -57738,7 +57738,7 @@
    "id": "talentech",
    "name": "Talentech",
    "url": "https://talentech.com/",
-   "domains": "",
+   "domains": "talentech.io",
    "type": "ats",
    "hq_country": "",
    "founded": "",
@@ -57753,8 +57753,8 @@
    "segment": "",
    "parent": "",
    "business_model": "quote-based",
-   "api_status": "unknown",
-   "api_docs_url": "",
+   "api_status": "on-request",
+   "api_docs_url": "https://developer.talentech.io/",
    "partner_program": "yes",
    "partner_url": "https://content.talentech.com/join-our-partner-network",
    "ingest_methods": [],
@@ -57771,6 +57771,7 @@
     "list_date": "2026-11-23"
    },
    "tags": [
+    "api-on-request",
     "ats",
     "partner-program"
    ],
@@ -57848,6 +57849,14 @@
      "title": "Join our partner network",
      "accessed": "2026-11-26",
      "quote": "Our open API and extensive experience with integrations and partners have already benefited many of our partners.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://developer.talentech.io/",
+     "title": "Talentech Developer Portal",
+     "accessed": "2026-12-08",
+     "quote": "Contact your account manager or our support team to get access to APIs.",
      "quote_check": "ok"
     }
    ]
@@ -58425,7 +58434,7 @@
    "id": "factorial-ats",
    "name": "Factorial ATS",
    "url": "https://factorial.com/talent",
-   "domains": "",
+   "domains": "factorialhr.com",
    "type": "ats",
    "hq_country": "",
    "founded": "",
@@ -58440,8 +58449,8 @@
    "segment": "",
    "parent": "",
    "business_model": "subscription",
-   "api_status": "unknown",
-   "api_docs_url": "",
+   "api_status": "public-key",
+   "api_docs_url": "https://apidoc.factorialhr.com/docs/getting-started",
    "partner_program": "yes",
    "partner_url": "https://factorial.com/integrations-partner-program",
    "ingest_methods": [],
@@ -58458,6 +58467,7 @@
     "list_date": "2026-11-23"
    },
    "tags": [
+    "api-self-serve",
     "ats",
     "partner-program",
     "subscription"
@@ -58512,6 +58522,14 @@
      "title": "Pricing",
      "accessed": "2026-11-26",
      "quote": "Factorial starts at $8 per month, per user",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://apidoc.factorialhr.com/docs/getting-started",
+     "title": "API getting started",
+     "accessed": "2026-12-08",
+     "quote": "You can start today: generate an API Key from company settings, or use OAuth 2.0 if you need finer access control.",
      "quote_check": "ok"
     }
    ]

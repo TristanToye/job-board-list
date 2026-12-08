@@ -1,6 +1,6 @@
 # API on request
 
-Issues API keys or feeds after a request form or review. 15 entries in the directory.
+Issues API keys or feeds after a request form or review. 16 entries in the directory.
 
 - [Jooble](https://jobboardlist.com/boards/jooble/): aggregator, API key on request
 - [iCIMS](https://jobboardlist.com/boards/icims/): ats, API key on request
@@ -13,6 +13,7 @@ Issues API keys or feeds after a request form or review. 15 entries in the direc
 - [freelancermap](https://jobboardlist.com/boards/freelancermap/): freelance-platform, API key on request
 - [Jobijoba](https://jobboardlist.com/boards/jobijoba/): aggregator, API key on request
 - [Sterling](https://jobboardlist.com/boards/sterling/): hr-tech, API key on request
+- [Talentech](https://jobboardlist.com/boards/talentech/): ats, API key on request
 - [Cutshort](https://jobboardlist.com/boards/cutshort/): niche-board, API key on request
 - [Jobilize](https://jobboardlist.com/boards/jobilize/): board, API key on request
 - [Job Bank](https://jobboardlist.com/boards/jobbank-ca/): government, API key on request

@@ -110,7 +110,7 @@
 - [Right Management](https://jobboardlist.com/boards/right-management/): outplacement, Small tier
 - [Tracker](https://jobboardlist.com/boards/tracker/): ats, Small tier
 - [Concludis](https://jobboardlist.com/boards/concludis/): ats, Small tier
-- [Talentech](https://jobboardlist.com/boards/talentech/): ats, Small tier
+- [Talentech](https://jobboardlist.com/boards/talentech/): ats, Small tier, API key on request
 - [Ceipal](https://jobboardlist.com/boards/ceipal/): ats, Small tier
 - [Firefish](https://jobboardlist.com/boards/firefish/): ats, Small tier
 - [Textkernel](https://jobboardlist.com/boards/textkernel/): lmi, Small tier
