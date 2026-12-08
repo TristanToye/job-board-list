@@ -1,0 +1,64 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Sistema Nacional de Emprego (SINE)",
+      "url": "https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine",
+      "primary_language": "pt",
+      "languages_supported": ["pt"],
+      "notes": "Portuguese service page on gov.br. Operator, employer pricing and API not stated on this page. The linked employer portal servicos.mte.gov.br returned HTTP 502 and was blocked in the browser reader.",
+      "sources": [
+        {"field": "languages", "url": "https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine", "title": "Service page description", "quote": "O Sistema Nacional de Emprego auxilia os trabalhadores e empregadores no processo de intermediação de mão de obra."}
+      ]
+    },
+    {
+      "name": "Werken bij de Overheid",
+      "url": "https://www.werkenbijdeoverheid.nl",
+      "primary_language": "nl",
+      "languages_supported": ["nl"],
+      "parent": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+      "business_model": "per post",
+      "notes": "Run by the Dutch Ministry of the Interior and Kingdom Relations. Only government bodies may post. Pages read: home, over deze site, contact. No API or partner page was checked.",
+      "sources": [
+        {"field": "parent", "url": "https://www.werkenbijdeoverheid.nl/over-deze-site", "title": "Over deze site", "quote": "Werkenbijdeoverheid.nl wordt beheerd en ontwikkeld door het ministerie van Binnenlandse Zaken en Koninkrijksrelaties."},
+        {"field": "languages", "url": "https://www.werkenbijdeoverheid.nl/over-deze-site", "title": "Over deze site", "quote": "Werkenbijdeoverheid.nl is het startpunt van jouw carrière bij de overheid."},
+        {"field": "business_model", "url": "https://www.werkenbijdeoverheid.nl/over-deze-site", "title": "Over deze site", "quote": "Gegarandeerd een groot bereik tegen aantrekkelijke kosten per vacatureplaatsing."},
+        {"field": "note", "url": "https://www.werkenbijdeoverheid.nl/over-deze-site", "title": "Over deze site", "quote": "Alleen overheidsorganisaties kunnen vacatures en stages plaatsen op deze website."}
+      ]
+    },
+    {
+      "name": "Ras Al Khaimah Careers",
+      "url": "https://careers.rak.ae/",
+      "primary_language": "en",
+      "languages_supported": ["en", "ar"],
+      "notes": "Job board with English and Arabic interfaces. Operator, pricing, API and ingest method not stated on the pages read.",
+      "sources": [
+        {"field": "languages", "url": "https://careers.rak.ae/", "title": "Homepage (English)", "quote": "Stay updated with latest job offering from all employers in Ras Al Khaimah."},
+        {"field": "languages", "url": "https://careers.rak.ae/?locale=ar_SA", "title": "Homepage (Arabic)", "quote": "يوفر لك قسم الموارد البشرية الفرصة لمعرفة كيفية الحصول على وظيفة وما هي المهارات المستقبلية المطلوبة في سوق العمل."}
+      ]
+    },
+    {
+      "name": "Sistema de Información del Servicio de Empleo (SPE)",
+      "url": "https://personas.serviciodeempleo.gov.co",
+      "primary_language": "es",
+      "languages_supported": ["es"],
+      "parent": "Unidad Administrativa Especial del Servicio Público de Empleo",
+      "notes": "Spanish login page. The parent is taken from the page footer label, which is not a full sentence. Address is not labelled as head office, so hq_country is not set. Employer pricing and API not stated on pages read.",
+      "sources": [
+        {"field": "languages", "url": "https://personas.serviciodeempleo.gov.co", "title": "Login page", "quote": "Si usted ya se encuentra registrado, por favor ingrese aquí."},
+        {"field": "parent", "url": "https://personas.serviciodeempleo.gov.co", "title": "Login page footer", "quote": "Unidad Administrativa Especial del Servicio Público de Empleo."}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "Sistema Nacional de Emprego (SINE)", "url": "https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "parent", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Service page returned HTTP 200 and states the language and service description only; the linked employer portal returned HTTP 502 and was blocked."},
+    {"name": "Werken bij de Overheid", "url": "https://www.werkenbijdeoverheid.nl", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Home, about and contact pages returned HTTP 200; about page names the ministry and per-posting cost; no head office, API or partner page found."},
+    {"name": "Ras Al Khaimah Careers", "url": "https://careers.rak.ae/", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "parent", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Home, contact and Arabic home pages returned HTTP 200 and state the two languages; no operator statement, pricing or API found."},
+    {"name": "Public Institution Recruitment Information System (job.alio.go.kr)", "url": "https://job.alio.go.kr", "outcome": "blocked", "fields_not_found": [], "method": "mixed", "note": "Browser reader returned HTTP 502 with blocked true; fetch returned no usable page text."},
+    {"name": "Sistema de Información del Servicio de Empleo (SPE)", "url": "https://personas.serviciodeempleo.gov.co", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Login page returned HTTP 200 and names the operating unit and language; the linked terms PDF is a download the reader could not open."}
+  ],
+  "blocked": [
+    {"name": "Public Institution Recruitment Information System (job.alio.go.kr)", "url": "https://job.alio.go.kr", "reason": "HTTP 502 upstream request failed; browser reader reported blocked true"}
+  ]
+}
