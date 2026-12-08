@@ -4877,7 +4877,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "arbetsformedlingen",
+    "reviewed": "2026-12-08",
+    "outcome": "unreachable",
+    "fields_not_found": "",
+    "note": "Browser reader failed with ERR_TUNNEL_CONNECTION_FAILED and the fetch tool could not resolve the host (ENOTFOUND).",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": []
@@ -4907,12 +4914,14 @@
    "partner_program": "n/a",
    "partner_url": "",
    "ingest_methods": [
-    "Public feed API"
+    "Public feed API",
+    "API",
+    "manual posting"
    ],
-   "notes": "",
-   "confidence": "seed-unverified",
+   "notes": "Site is owned by Nav and free for employers. Existing record lists public-key and a navikt.github.io docs URL; the pages read here say to contact Nav by email to connect to the import API and do not link any docs page, so api_status conflicts with the existing record and api_docs_url was not confirmed.",
+   "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/nav-arbeidsplassen/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "",
     "label": "Not comparable",
@@ -4931,10 +4940,66 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "nav-arbeidsplassen",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;partner_program",
+    "note": "Pages state Nav ownership, free posting and import API contact by email, but no head office, founding date or partner page was found; existing api_status public-key conflicts with the email-request wording.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
-   "sources": []
+   "sources": [
+    {
+     "field": "parent",
+     "url": "https://arbeidsplassen.nav.no/vilkar-og-retningslinjer",
+     "title": "Terms and guidelines",
+     "accessed": "2026-12-08",
+     "quote": "Arbeidsplassen.no er en kostnadsfri tjeneste fra Nav.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+     "title": "Transfer job ads with API",
+     "accessed": "2026-12-08",
+     "quote": "Annonsering på arbeidsplassen.no er gratis for alle arbeidsgivere",
+     "quote_check": "ok"
+    },
+    {
+     "field": "ingest_methods",
+     "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+     "title": "Transfer job ads with API",
+     "accessed": "2026-12-08",
+     "quote": "Navs import-API er utviklet for at det skal være enkelt å publisere stillinger på arbeidsplassen.no.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "ingest_methods",
+     "url": "https://arbeidsplassen.nav.no/om-arbeidsplassen",
+     "title": "About arbeidsplassen.no",
+     "accessed": "2026-12-08",
+     "quote": "Arbeidsgivere kan også velge å logge seg på arbeidsplassen.no og lyse ut direkte på arbeidsplassen.no.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+     "title": "Transfer job ads with API",
+     "accessed": "2026-12-08",
+     "quote": "Ta gjerne kontakt på e-post: nav.team.arbeidsplassen@nav.no dersom dere ønsker å knytte dere til vårt import-API",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://arbeidsplassen.nav.no/",
+     "title": "Homepage cookie banner",
+     "accessed": "2026-12-08",
+     "quote": "Nødvendige cookies må til for at siden skal fungere.",
+     "quote_check": "ok"
+    }
+   ]
   },
   {
    "id": "finn-no",
@@ -10180,7 +10245,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "alis-alberta",
+    "reviewed": "2026-12-08",
+    "outcome": "not-stated",
+    "fields_not_found": "languages;business_model;api_status;partner_program;ingest_methods",
+    "note": "Homepage, job tools and contact pages were read; they state none of the missing facts, and the maintainer named in the footer differs from the recorded parent.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -11581,8 +11653,10 @@
    "countries_served": [
     "UK"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "en",
+   "languages_supported": [
+    "en"
+   ],
    "region": "Europe",
    "niche": "general",
    "segment": "",
@@ -11593,7 +11667,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Terms page names the DfE as operator. Homepage is in English and shows no language options. No head office, posting fee, API or ingest method was stated on the pages read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/find-an-apprenticeship/",
    "indexable": false,
@@ -11615,11 +11689,11 @@
    "connections": [],
    "review": {
     "board_id": "find-an-apprenticeship",
-    "reviewed": "2026-11-06",
-    "outcome": "not-stated",
-    "fields_not_found": "languages",
-    "note": "Header, footer and body show no language option, including Welsh.",
-    "method": "fetch"
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;business_model;api_status;partner_program;ingest_methods",
+    "note": "Homepage and terms page read; terms state the DfE runs the service, and no HQ, fee, API or ingest method appeared.",
+    "method": "mixed"
    },
    "owners": [],
    "scale": [],
@@ -11639,6 +11713,14 @@
      "accessed": "2026-11-06",
      "quote": "This service is run by the Department for Education (DfE).",
      "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.findapprenticeship.service.gov.uk/",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Get an extra £3,000 if you are or have been in care.",
+     "quote_check": "ok"
     }
    ]
   },
@@ -11654,19 +11736,21 @@
    "countries_served": [
     "AU"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "en",
+   "languages_supported": [
+    "en"
+   ],
    "region": "APAC",
    "niche": "general",
    "segment": "",
    "parent": "",
-   "business_model": "",
+   "business_model": "free",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Employer page says hiring services are free. Language is English. Parent department, headquarters, API and ingest methods not stated on pages read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/workforce-australia/",
    "indexable": false,
@@ -11679,6 +11763,7 @@
     "list_date": "2026-11-23"
    },
    "tags": [
+    "free-to-post",
     "general",
     "government-operated",
     "government-service",
@@ -11688,11 +11773,11 @@
    "connections": [],
    "review": {
     "board_id": "workforce-australia",
-    "reviewed": "2026-11-06",
-    "outcome": "not-stated",
-    "fields_not_found": "hq_country;parent;languages;business_model;api_status;partner_program;ingest_methods",
-    "note": "Homepage fetch showed a dashboard load error; browser reader returned HTTP 200 with the page text. The /businesses fetch gave no employer fee, language or feed details.",
-    "method": "mixed"
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;parent;api_status;ingest_methods;languages",
+    "note": "HTTP 200 on homepage, employer and contact pages. Employer hiring services are stated as free; no parent department name, API or language switcher found.",
+    "method": "browser"
    },
    "owners": [],
    "scale": [],
@@ -11703,6 +11788,22 @@
      "title": "Workforce Australia for individuals",
      "accessed": "2026-11-05",
      "quote": "Workforce Australia for individuals",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://www.workforceaustralia.gov.au/businesses",
+     "title": "Recruit for your business",
+     "accessed": "2026-12-08",
+     "quote": "Find and hire staff using our free services.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.workforceaustralia.gov.au/",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Workforce Australia is a place Australians can search and apply for jobs or find more information on their pathway to employment.",
      "quote_check": "ok"
     }
    ]
@@ -14792,8 +14893,10 @@
    "countries_served": [
     "BR"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "pt",
+   "languages_supported": [
+    "pt"
+   ],
    "region": "Latin America",
    "niche": "general",
    "segment": "",
@@ -14804,10 +14907,10 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Portuguese service page on gov.br. Operator, employer pricing and API not stated on this page. The linked employer portal servicos.mte.gov.br returned HTTP 502 and was blocked in the browser reader.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/sistema-nacional-de-emprego-sine/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "",
     "label": "Not comparable",
@@ -14826,11 +14929,11 @@
    "connections": [],
    "review": {
     "board_id": "sistema-nacional-de-emprego-sine",
-    "reviewed": "2026-11-06",
-    "outcome": "verified",
-    "fields_not_found": "",
-    "note": "Portuguese only; evidence from the ministry page the scout listed. No language menu seen.",
-    "method": "mixed"
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+    "note": "Service page returned HTTP 200 and states the language and service description only; the linked employer portal returned HTTP 502 and was blocked.",
+    "method": "browser"
    },
    "owners": [],
    "scale": [],
@@ -14857,6 +14960,14 @@
      "title": "Ministério do Trabalho e Emprego",
      "accessed": "2026-11-06",
      "quote": "Aderir à Rede de Parceiros do Caminho Digital",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine",
+     "title": "Service page description",
+     "accessed": "2026-12-08",
+     "quote": "O Sistema Nacional de Emprego auxilia os trabalhadores e empregadores no processo de intermediação de mão de obra.",
      "quote_check": "ok"
     }
    ]
@@ -33403,11 +33514,11 @@
    "connections": [],
    "review": {
     "board_id": "publicjobs-ie",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "blocked",
     "fields_not_found": "",
-    "note": "Browser reader returned HTTP 403 'Web Page Blocked'. The fetch tool was not run first, because the browser reader was run first in error.",
-    "method": "browser"
+    "note": "Browser reader returned HTTP 403 with a Web Page Blocked notice; the fetch tool returned only a summary with no quotable operator, pricing or API statement.",
+    "method": "mixed"
    },
    "owners": [],
    "scale": [],
@@ -33449,7 +33560,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Contact page says the site is managed by the Local Government Management Agency. Header offers English and Gaeilge. No employer pricing, API or integration information was found on the pages read.",
+   "notes": "Contact page says the site is managed by the Local Government Management Agency. Header offers English and Gaeilge. No employer pricing, API or integration information was found on the pages read. Site is managed by the Local Government Management Agency. Gaeilge link is present but the Irish-language version was not checked, so languages_supported is not set.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/localgovernmentjobs-ie/",
    "indexable": false,
@@ -33470,11 +33581,11 @@
    "connections": [],
    "review": {
     "board_id": "localgovernmentjobs-ie",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;business_model;api_status;partner_program;ingest_methods",
-    "note": "Language options and managing agency are stated; no headquarters, employer pricing, API or integration information on the pages read.",
-    "method": "mixed"
+    "fields_not_found": "hq_country;founded;business_model;api_status;partner_program;ingest_methods;languages",
+    "note": "Contact page states LGMA manages the site and homepage is in English; no pricing, API, partner or head office statement was found.",
+    "method": "browser"
    },
    "owners": [],
    "scale": [],
@@ -34059,17 +34170,17 @@
    "region": "Latin America",
    "niche": "general",
    "segment": "",
-   "parent": "",
+   "parent": "Servicio Nacional de Empleo",
    "business_model": "free",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Federal employment portal of Mexico. The homepage refers to the Servicio Nacional de Empleo.",
+   "notes": "Federal employment portal of Mexico. The homepage refers to the Servicio Nacional de Empleo. Operated by the Servicio Nacional de Empleo (SNE). Employer vacancy publishing is stated as free. No API, partner program or ingest method stated on pages read; no head office labelled.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/portal-del-empleo/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "",
     "label": "Not in top 1M",
@@ -34089,11 +34200,11 @@
    "connections": [],
    "review": {
     "board_id": "portal-del-empleo",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;languages",
-    "note": "Homepage read; free posting stated; no HQ or language switcher stated.",
-    "method": "browser"
+    "fields_not_found": "hq_country;api_status;partner_program;ingest_methods",
+    "note": "Homepage, free vacancy page and about page were read; they confirm the SNE as operator and free posting, but state no API, partner program or ingest method.",
+    "method": "mixed"
    },
    "owners": [],
    "scale": [],
@@ -34129,6 +34240,30 @@
      "accessed": "2026-11-09",
      "quote": "Publica vacantes gratis",
      "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://www.empleo.gob.mx/acerca-sne",
+     "title": "Acerca del SNE",
+     "accessed": "2026-12-08",
+     "quote": "El Servicio Nacional de Empleo (SNE) se constituye en México en 1978.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://www.empleo.gob.mx/vacantes-gratis",
+     "title": "Publica vacantes gratis",
+     "accessed": "2026-12-08",
+     "quote": "Conoce los servicios GRATUITOS que el SNE tiene para tu empresa",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.empleo.gob.mx",
+     "title": "Portal del Empleo homepage",
+     "accessed": "2026-12-08",
+     "quote": "Te invitamos a nuestras ferias de empleo",
+     "quote_check": "ok"
     }
    ]
   },
@@ -34151,7 +34286,7 @@
    "region": "Latin America",
    "niche": "general",
    "segment": "",
-   "parent": "",
+   "parent": "Presidencia Municipal de León",
    "business_model": "",
    "api_status": "unknown",
    "api_docs_url": "",
@@ -34160,10 +34295,10 @@
    "ingest_methods": [
     "manual posting"
    ],
-   "notes": "Municipal job bank run by Presidencia Municipal de León. The company registration page shows no fee. The country is not stated on the pages read.",
+   "notes": "Municipal job bank run by Presidencia Municipal de León. The company registration page shows no fee. The country is not stated on the pages read. Footer copyright names the Presidencia Municipal de León. Only Spanish is shown. Employer registration page states no price. No head office label, business model or API was stated.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/empleo-leon-chambamodulo/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "",
     "label": "Not in top 1M",
@@ -34182,11 +34317,11 @@
    "connections": [],
    "review": {
     "board_id": "empleo-leon-chambamodulo",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;parent;languages;business_model;api_status;partner_program",
-    "note": "Homepage and company registration pages read; manual vacancy posting and Spanish stated, no fees or country.",
-    "method": "browser"
+    "fields_not_found": "hq_country;founded;business_model;api_status;partner_program",
+    "note": "Homepage, employer registration and contact pages read; footer names the Presidencia Municipal de León, and no fee or API was stated.",
+    "method": "mixed"
    },
    "owners": [],
    "scale": [],
@@ -34213,6 +34348,14 @@
      "title": "Homepage",
      "accessed": "2026-11-09",
      "quote": "PUBLICA VACANTES: Promueve fácilmente tu oferta de trabajo.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://empleo.leon.gob.mx/",
+     "title": "Homepage footer",
+     "accessed": "2026-12-08",
+     "quote": "Copyright © Presidencia Municipal de León 2026 | Aviso de privacidad",
      "quote_check": "ok"
     }
    ]
@@ -34475,7 +34618,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Colofon names O&P Rijk as the platform operator. Homepage and colofon show Dutch content only, with no language switcher, prices, API or partner information.",
+   "notes": "Colofon names O&P Rijk as the platform operator. Homepage and colofon show Dutch content only, with no language switcher, prices, API or partner information. Colofon names O&P Rijk as the platform operator. Dutch language confirmed by homepage text. Head office, pricing, API and ingest methods not stated on pages read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/werken-voor-nederland/",
    "indexable": false,
@@ -34496,11 +34639,11 @@
    "connections": [],
    "review": {
     "board_id": "werken-voor-nederland",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;languages;business_model;api_status;partner_program;ingest_methods",
-    "note": "Colofon names O&P Rijk as platform operator; homepage and colofon state no pricing, API, partner or language options.",
-    "method": "mixed"
+    "fields_not_found": "hq_country;business_model;api_status;ingest_methods;languages",
+    "note": "HTTP 200 on homepage, colofon and contact pages. Colofon confirms the O&P Rijk platform operator; no pricing, head office or API text found.",
+    "method": "browser"
    },
    "owners": [],
    "scale": [],
@@ -34543,22 +34686,24 @@
    "countries_served": [
     "NL"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "nl",
+   "languages_supported": [
+    "nl"
+   ],
    "region": "Europe",
    "niche": "government",
    "segment": "",
-   "parent": "",
+   "parent": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
    "business_model": "per post",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Over deze site says posting costs are per vacancy placement, with no amounts shown. Only government organisations may post. No headquarters, parent, language options or API stated.",
+   "notes": "Over deze site says posting costs are per vacancy placement, with no amounts shown. Only government organisations may post. No headquarters, parent, language options or API stated. Site says: \"Alleen overheidsorganisaties kunnen vacatures en stages plaatsen op deze website.\" Run by the Dutch Ministry of the Interior and Kingdom Relations. Only government bodies may post. Pages read: home, over deze site, contact. No API or partner page was checked.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/werken-bij-de-overheid/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Small",
     "label": "Small",
@@ -34577,11 +34722,11 @@
    "connections": [],
    "review": {
     "board_id": "werken-bij-de-overheid",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;languages;parent;api_status;partner_program;ingest_methods",
-    "note": "Over deze site states per-vacancy costs without amounts; no headquarters, language options or API stated.",
-    "method": "mixed"
+    "fields_not_found": "hq_country;founded;api_status;partner_program;ingest_methods",
+    "note": "Home, about and contact pages returned HTTP 200; about page names the ministry and per-posting cost; no head office, API or partner page found.",
+    "method": "browser"
    },
    "owners": [],
    "scale": [],
@@ -34600,6 +34745,30 @@
      "title": "Over deze site",
      "accessed": "2026-11-09",
      "quote": "Gegarandeerd een groot bereik tegen aantrekkelijke kosten per vacatureplaatsing.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://www.werkenbijdeoverheid.nl/over-deze-site",
+     "title": "Over deze site",
+     "accessed": "2026-12-08",
+     "quote": "Werkenbijdeoverheid.nl wordt beheerd en ontwikkeld door het ministerie van Binnenlandse Zaken en Koninkrijksrelaties.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.werkenbijdeoverheid.nl/over-deze-site",
+     "title": "Over deze site",
+     "accessed": "2026-12-08",
+     "quote": "Werkenbijdeoverheid.nl is het startpunt van jouw carrière bij de overheid.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.werkenbijdeoverheid.nl/over-deze-site",
+     "title": "Over deze site",
+     "accessed": "2026-12-08",
+     "quote": "Alleen overheidsorganisaties kunnen vacatures en stages plaatsen op deze website.",
      "quote_check": "ok"
     }
    ]
@@ -35533,22 +35702,23 @@
    ],
    "primary_language": "en",
    "languages_supported": [
-    "en"
+    "en",
+    "mi"
    ],
    "region": "APAC",
    "niche": "general",
    "segment": "",
    "parent": "Te Kawa Mataaho Public Service Commission",
-   "business_model": "",
+   "business_model": "free",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Job portal for the New Zealand public service. Agencies use an agency login. No employer pricing was found on the homepage.",
+   "notes": "Job portal for the New Zealand public service. Agencies use an agency login. No employer pricing was found on the homepage. About page says most public service agencies can advertise vacancies for free. No API, partner program or head office statement found.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/jobs-govt-nz/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "",
     "label": "Not comparable",
@@ -35558,6 +35728,7 @@
     "list_date": "2026-11-23"
    },
    "tags": [
+    "free-to-post",
     "general",
     "government-operated",
     "government-service",
@@ -35567,10 +35738,10 @@
    "connections": [],
    "review": {
     "board_id": "jobs-govt-nz",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;business_model",
-    "note": "Homepage read; no HQ or employer pricing stated on it; other pages not read.",
+    "fields_not_found": "hq_country;api_status;ingest_methods;partner_program;founded",
+    "note": "Home and about pages state free advertising for agencies and bilingual labels; contact and about pages show no API, partner or head office statement.",
     "method": "browser"
    },
    "owners": [],
@@ -35622,6 +35793,14 @@
      "title": "Homepage",
      "accessed": "2026-11-09",
      "quote": "About Te Kawa Mataaho Public Service Commission",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://jobs.govt.nz/portal/about.html?v=2020",
+     "title": "About jobs.govt.nz",
+     "accessed": "2026-12-08",
+     "quote": "Most New Zealand public service organisations can advertise vacancies for free on jobs.govt.nz.",
      "quote_check": "ok"
     }
    ]
@@ -37805,10 +37984,10 @@
    "connections": [],
    "review": {
     "board_id": "mycareersfuture",
-    "reviewed": "2026-11-09",
-    "outcome": "partially-verified",
-    "fields_not_found": "languages;parent;business_model;api_status;partner_program;ingest_methods",
-    "note": "Homepage read (HTTP 200) with fetch and browser reader; only the government-agency line was stated, and the browser retry returned a loading placeholder.",
+    "reviewed": "2026-12-08",
+    "outcome": "not-stated",
+    "fields_not_found": "founded;parent;business_model;api_status;partner_program;ingest_methods;languages",
+    "note": "Homepage shows only a Loading placeholder in the browser reader and no text in fetch; the employer and about paths return a not-found page, so no facts could be read.",
     "method": "mixed"
    },
    "owners": [],
@@ -38373,8 +38552,10 @@
    "countries_served": [
     "ZA"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "en",
+   "languages_supported": [
+    "en"
+   ],
    "region": "Africa",
    "niche": "general",
    "segment": "",
@@ -38385,7 +38566,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "The homepage only redirects to the ESSA application page, which has no other text or links. Only the page language could be checked.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/employment-services-of-south-africa-essa/",
    "indexable": false,
@@ -38407,10 +38588,10 @@
    "connections": [],
    "review": {
     "board_id": "employment-services-of-south-africa-essa",
-    "reviewed": "2026-11-09",
-    "outcome": "not-stated",
-    "fields_not_found": "hq_country;languages;business_model;api_status;partner_program;parent;ingest_methods",
-    "note": "Homepage redirects to /EssaOnline/, which states only that the user is being directed to the application page.",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;parent;business_model;api_status;partner_program;ingest_methods",
+    "note": "The homepage redirects to the ESSA application page, which has no other text or links, so only the page language was confirmed.",
     "method": "mixed"
    },
    "owners": [],
@@ -38421,6 +38602,14 @@
      "url": "https://essa.labour.gov.za",
      "title": "ESSA application redirect page",
      "accessed": "2026-11-09",
+     "quote": "Please wait while you are directed to the ESSA Application page.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://essa.labour.gov.za",
+     "title": "Redirect page",
+     "accessed": "2026-12-08",
      "quote": "Please wait while you are directed to the ESSA Application page.",
      "quote_check": "ok"
     }
@@ -38808,7 +38997,7 @@
    "countries_served": [
     "AE"
    ],
-   "primary_language": "",
+   "primary_language": "en",
    "languages_supported": [
     "en",
     "ar"
@@ -38823,7 +39012,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Employer portal of the Dubai government. Business model, API and partner options were not stated on the pages read.",
+   "notes": "Employer portal of the Dubai government. Business model, API and partner options were not stated on the pages read. Footer names Smart Dubai Government Est and Government of Dubai. The English homepage has an Arabic toggle, but no Arabic sentence was available to quote, so languages_supported is omitted. Pages read state no posting fee, ingest method or API.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/dubai-careers/",
    "indexable": false,
@@ -38844,11 +39033,11 @@
    "connections": [],
    "review": {
     "board_id": "dubai-careers",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;business_model;api_status;partner_program;ingest_methods",
-    "note": "Government of Dubai portal with English and Arabic language links; no employer pricing or API stated on pages read.",
-    "method": "browser"
+    "fields_not_found": "hq_country;founded;business_model;api_status;partner_program;ingest_methods",
+    "note": "Homepage, employers and contact pages read; footer names the Government of Dubai operator, and no fee, API or ingest method appeared.",
+    "method": "mixed"
    },
    "owners": [],
    "scale": [],
@@ -38875,6 +39064,22 @@
      "title": "Footer copyright",
      "accessed": "2026-11-09",
      "quote": "@2026 Smart Dubai Government Est, Government Of Dubai.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://dubaicareers.ae/en/pages/default.aspx",
+     "title": "Homepage footer",
+     "accessed": "2026-12-08",
+     "quote": "@2026 Smart Dubai Government Est, Government Of Dubai. All rights reserved.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://dubaicareers.ae/en/pages/default.aspx",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Download Dubai Careers and be able to access, search and apply for jobs from 45+ entities and much more to come.",
      "quote_check": "ok"
     }
    ]
@@ -39431,19 +39636,21 @@
    "countries_served": [
     "AE"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "en",
+   "languages_supported": [
+    "en"
+   ],
    "region": "Middle East",
    "niche": "public-sector",
    "segment": "",
-   "parent": "",
+   "parent": "Government of Sharjah, Department of Human Resources",
    "business_model": "",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Footer names the Government of Sharjah, Department of Human Resources. English page with an Arabic version link. Business model, API and ingest methods not stated on the page read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/sharjah-department-of-human-resources-job-seekers-service/",
    "indexable": false,
@@ -39462,7 +39669,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "sharjah-department-of-human-resources-job-seekers-service",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;business_model;api_status;ingest_methods;languages",
+    "note": "Browser reader timed out once, then returned HTTP 200 on retry. Footer names the Government of Sharjah Department of Human Resources; no employer fees, API or head office found.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -39472,6 +39686,22 @@
      "title": "Services for job seekers, Sharjah DHR",
      "accessed": "2026-11-09",
      "quote": "Government of Sharjah, Department of Human Resources.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers",
+     "title": "Footer copyright",
+     "accessed": "2026-12-08",
+     "quote": "All rights reserved to the Government of Sharjah, Department of Human Resources",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers",
+     "title": "Job seekers services page",
+     "accessed": "2026-12-08",
+     "quote": "If you have any questions about the service, please contact info@hr.sharjah.ae or call 065078806",
      "quote_check": "ok"
     }
    ]
@@ -39503,7 +39733,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Job portal listing jobs from employers in Ras Al Khaimah. The language menu offers English (United Kingdom) and Arabic. No employer pricing, API, parent company or ingest method stated on the home and contact pages read.",
+   "notes": "Job portal listing jobs from employers in Ras Al Khaimah. The language menu offers English (United Kingdom) and Arabic. No employer pricing, API, parent company or ingest method stated on the home and contact pages read. Job board with English and Arabic interfaces. Operator, pricing, API and ingest method not stated on the pages read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/ras-al-khaimah-careers/",
    "indexable": false,
@@ -39524,10 +39754,10 @@
    "connections": [],
    "review": {
     "board_id": "ras-al-khaimah-careers",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;parent;business_model;api_status;partner_program;ingest_methods",
-    "note": "Home and contact pages read in the browser reader; the page states no employer terms, API or parent company.",
+    "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+    "note": "Home, contact and Arabic home pages returned HTTP 200 and state the two languages; no operator statement, pricing or API found.",
     "method": "browser"
    },
    "owners": [],
@@ -40393,15 +40623,15 @@
    "business_model": "",
    "api_status": "unknown",
    "api_docs_url": "",
-   "partner_program": "unknown",
-   "partner_url": "",
+   "partner_program": "yes",
+   "partner_url": "https://www.actiris.brussels/fr/partenaires/",
    "ingest_methods": [
     "manual posting"
    ],
-   "notes": "Employer page describes posting vacancies through My Actiris. No prices, parent company or API statement was found on the pages read.",
+   "notes": "Employer page describes posting vacancies through My Actiris. No prices, parent company or API statement was found on the pages read. Employer page describes publishing offers in My Actiris. Partner page describes a partner network. No price, parent or head office statement found.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/actiris/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Small",
     "label": "Small",
@@ -40415,15 +40645,16 @@
     "government-operated",
     "government-service",
     "job-board",
+    "partner-program",
     "public-sector"
    ],
    "connections": [],
    "review": {
     "board_id": "actiris",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "hq_country;parent;business_model;api_status;partner_program",
-    "note": "Homepage, employer and partner pages read; language links found; no prices or API statement found.",
+    "fields_not_found": "hq_country;parent;business_model;api_status;founded",
+    "note": "Home, employer, partner and about pages state languages, posting in My Actiris and partner benefits; no price, parent or head office statement found.",
     "method": "browser"
    },
    "owners": [],
@@ -40460,6 +40691,38 @@
      "accessed": "2026-11-09",
      "quote": "Publiez votre offre d’emploi en quelques clics",
      "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.actiris.brussels/fr/citoyens/",
+     "title": "Citoyens (French homepage cookie notice)",
+     "accessed": "2026-12-08",
+     "quote": "Actiris utilise des cookies pour améliorer votre expérience en ligne.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.actiris.brussels/nl/burgers/",
+     "title": "Burgers (Dutch homepage cookie notice)",
+     "accessed": "2026-12-08",
+     "quote": "Actiris gebruikt cookies voor een betere surfervaring op onze website.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.actiris.brussels/en/citizens/",
+     "title": "Citizens (English homepage cookie notice)",
+     "accessed": "2026-12-08",
+     "quote": "Actiris uses cookies to optimise your visit to our web site.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "partner_program",
+     "url": "https://www.actiris.brussels/fr/partenaires/",
+     "title": "Partenaires",
+     "accessed": "2026-12-08",
+     "quote": "En échange, les partenaires ont accès à des avantages intéressants.",
+     "quote_check": "ok"
     }
    ]
   },
@@ -40475,8 +40738,11 @@
    "countries_served": [
     "BE"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "fr",
+   "languages_supported": [
+    "fr",
+    "nl"
+   ],
    "region": "Europe",
    "niche": "public-sector",
    "segment": "",
@@ -40487,7 +40753,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Publisher is talent.brussels, described as a public authority. The legal page gives an operating seat (Siège d'exploitation) in Brussels, which is not labelled as head office, so hq_country is not set. The parent and founding sentence on the About page is longer than the 25-word quote limit, so parent and founded are not set. The My Talent link leads to a Cornerstone careers site; no ingest method",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/talent-brussels/",
    "indexable": false,
@@ -40506,7 +40772,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "talent-brussels",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+    "note": "Legal page states the publisher and French text, Dutch homepage confirms NL; employer and partner pages state no fee, API or integration terms, and the operating seat is not labelled head office.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -40516,6 +40789,22 @@
      "title": "talent.brussels homepage",
      "accessed": "2026-11-09",
      "quote": "Trouvez un emploi porteur de sens au service de la Région de Bruxelles-Capitale",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.talent.brussels/fr/candidats/mentions-legales-8625",
+     "title": "Mentions légales",
+     "accessed": "2026-12-08",
+     "quote": "En accédant et en utilisant le site web, vous acceptez expressément les conditions générales suivantes.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.talent.brussels/nl",
+     "title": "Dutch homepage",
+     "accessed": "2026-12-08",
+     "quote": "Een zinvolle job vinden ten dienste van het Brussels Hoofdstedelijk Gewest",
      "quote_check": "ok"
     }
    ]
@@ -42814,7 +43103,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Finnish state job search service. Home page links a Swedish and an English version. The privacy notice gives a Helsinki visiting address for the controller. No pricing, API or partner page was found in the pages read.",
+   "notes": "Finnish state job search service. Home page links a Swedish and an English version. The privacy notice gives a Helsinki visiting address for the controller. No pricing, API or partner page was found in the pages read. Homepage is in Finnish and links to English and Swedish job pages, but those labels are not quoted as sentences. No operating ministry or agency name, employer fees, API or partner program stated on pages read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/valtiolle-fi/",
    "indexable": false,
@@ -42836,11 +43125,11 @@
    "connections": [],
    "review": {
     "board_id": "valtiolle-fi",
-    "reviewed": "2026-11-09",
+    "reviewed": "2026-12-08",
     "outcome": "partially-verified",
-    "fields_not_found": "parent;business_model;api_status;partner_program;ingest_methods",
-    "note": "Home page links Swedish and English versions; privacy notice gives a Helsinki address; no pricing, API or partner page found.",
-    "method": "browser"
+    "fields_not_found": "hq_country;parent;business_model;api_status;partner_program;ingest_methods",
+    "note": "Homepage is in Finnish and describes itself as the Finnish state job service, but no agency, pricing, API or partner program is stated on the pages read.",
+    "method": "mixed"
    },
    "owners": [],
    "scale": [],
@@ -42867,6 +43156,14 @@
      "title": "Home page",
      "accessed": "2026-11-09",
      "quote": "Valtiolle.fi on Suomen valtion työnhakupalvelu.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://valtiolle.fi/",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Valtiolle.fi kokoaa yhteen kaikki avoimet valtion työpaikat.",
      "quote_check": "ok"
     }
    ]
@@ -44262,8 +44559,10 @@
    "countries_served": [
     "CZ"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "cs",
+   "languages_supported": [
+    "cs"
+   ],
    "region": "Europe",
    "niche": "general",
    "segment": "",
@@ -44274,7 +44573,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Only Czech is offered on this page. The service body text did not appear in the browser reader output, so the operating office could not be quoted and parent is omitted. The footer names Digitální a informační agentura as the portal provider, not the vacancy service. No fee, API or ingest method was quoted.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/ad-pr-ce-r-vacancy-listings-jednotn-port-l-mpsv/",
    "indexable": false,
@@ -44294,7 +44593,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "ad-pr-ce-r-vacancy-listings-jednotn-port-l-mpsv",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+    "note": "Service page read in fetch and browser reader; body text did not render in the browser reader, so only the Czech-only interface and footer were quoted.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -44304,6 +44610,14 @@
      "title": "Zveřejnění volných pracovních míst úřadem (portal.gov.cz)",
      "accessed": "2026-11-09",
      "quote": "Úřad práce ČR zveřejňuje volná pracovní místa (dále jen \"VPM\" na Jednotném portálu Ministerstva práce a sociálních věcí).",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://portal.gov.cz/sluzby-vs/zverejneni-volnych-pracovnich-mist-uradem-S14470",
+     "title": "Page footer",
+     "accessed": "2026-12-08",
+     "quote": "Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacích.",
      "quote_check": "ok"
     }
    ]
@@ -44825,28 +45139,30 @@
    "url": "https://www.anofm.ro",
    "domains": "",
    "type": "government",
-   "hq_country": "",
+   "hq_country": "RO",
    "founded": "",
    "markets": "",
    "countries_served": [
     "RO"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "ro",
+   "languages_supported": [
+    "ro"
+   ],
    "region": "Europe",
    "niche": "general",
    "segment": "",
-   "parent": "",
+   "parent": "Ministerul Muncii, Familiei, Protecţiei Sociale şi Persoanelor Vârstnice",
    "business_model": "",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Agency is under the Ministry of Labour, Family, Social Protection and Elderly Persons per its statute page. Central headquarters address in Bucharest is listed on the contact page. Employer fees, API and ingest methods not stated on pages read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/anofm-romanian-public-employment-service/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Small",
     "label": "Small",
@@ -44863,7 +45179,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "anofm-romanian-public-employment-service",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "business_model;api_status;ingest_methods;partner_program",
+    "note": "HTTP 200 on 7 pages. Statute names the supervising ministry and contact page gives the central headquarters; employer pages state no posting fees, API or ingest method.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -44873,6 +45196,30 @@
      "title": "ANOFM homepage",
      "accessed": "2026-11-09",
      "quote": "Agenția Națională pentru Ocuparea forței de Muncă vine în sprijinul cetățeanului cu programe și locuri de muncă.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://www.anofm.ro/legislatie-institutionala/",
+     "title": "Legislatie institutionala (statute)",
+     "accessed": "2026-12-08",
+     "quote": "aflată sub autoritatea Ministerului Muncii, Familiei, Protecţiei Sociale şi Persoanelor Vârstnice",
+     "quote_check": "ok"
+    },
+    {
+     "field": "existence",
+     "url": "https://www.anofm.ro/contact/",
+     "title": "Contact page",
+     "accessed": "2026-12-08",
+     "quote": "Sediul Central: Strada Avalanşei nr. 20-22, Sector 4, Bucureşti 040305",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.anofm.ro",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Conținutul acestui material nu reprezintă în mod obligatoriu poziția oficială a Uniunii Europene sau a Guvernului României.",
      "quote_check": "ok"
     }
    ]
@@ -45600,7 +45947,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "public-institution-recruitment-information-system-job-alio-go-kr",
+    "reviewed": "2026-12-08",
+    "outcome": "blocked",
+    "fields_not_found": "",
+    "note": "Browser reader returned HTTP 502 with blocked true; fetch returned no usable page text.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -46049,22 +46403,26 @@
    "countries_served": [
     "ID"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "id",
+   "languages_supported": [
+    "id"
+   ],
    "region": "SEA",
    "niche": "general",
    "segment": "",
    "parent": "",
-   "business_model": "",
+   "business_model": "free",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
-   "ingest_methods": [],
-   "notes": "",
+   "ingest_methods": [
+    "manual posting"
+   ],
+   "notes": "Employer page says companies register with a SIAPkerja ID account and then upload vacancies. No API, partner or parent sentence found on the board's pages.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/karirhub-kemnaker/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "",
     "label": "Not in top 1M",
@@ -46074,6 +46432,7 @@
     "list_date": "2026-11-23"
    },
    "tags": [
+    "free-to-post",
     "general",
     "government-operated",
     "government-service",
@@ -46081,7 +46440,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "karirhub-kemnaker",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;parent;api_status;partner_program;founded",
+    "note": "Homepage and employer page state free posting and vacancy upload; the footer names Kementerian Ketenagakerjaan RI but no quotable parent sentence was found.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -46107,6 +46473,30 @@
      "title": "MagangHub homepage",
      "accessed": "2026-11-09",
      "quote": "Platform resmi Kemnaker RI yang menghubungkan fresh graduate dengan 10K+ perusahaan terbaik.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://karirhub.kemnaker.go.id/",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Temukan lowongan pekerjaan teratas yang banyak dilamar oleh para pencari kerja.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://karirhub.kemnaker.go.id/pemberi-kerja",
+     "title": "Pemberi Kerja (employers)",
+     "accessed": "2026-12-08",
+     "quote": "Publikasi lowongan kerja dan temukan talenta muda dengan mesin pencocokan canggih Karirhub secara gratis dan tanpa batas.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "ingest_methods",
+     "url": "https://karirhub.kemnaker.go.id/pemberi-kerja",
+     "title": "Pemberi Kerja (employers)",
+     "accessed": "2026-12-08",
+     "quote": "Setelah berhasil melakukan pendaftaran Anda dapat mulai mengungang lowongan pekerjaan dan melakukan talent match.",
      "quote_check": "ok"
     }
    ]
@@ -46453,22 +46843,25 @@
    "countries_served": [
     "MY"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "en",
+   "languages_supported": [
+    "en",
+    "ms"
+   ],
    "region": "SEA",
    "niche": "general",
    "segment": "",
-   "parent": "",
-   "business_model": "",
+   "parent": "PERKESO",
+   "business_model": "free",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Portal was developed by the Ministry of Human Resources and is run by PERKESO. Employer posting is stated as free. The employer pages do not say how vacancies are entered, so ingest_methods is not set. No head office address is labelled on the pages read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/myfuturejobs/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Small",
     "label": "Small",
@@ -46478,6 +46871,7 @@
     "list_date": "2026-11-23"
    },
    "tags": [
+    "free-to-post",
     "general",
     "government-operated",
     "government-service",
@@ -46485,7 +46879,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "myfuturejobs",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;api_status;partner_program;ingest_methods",
+    "note": "About Us page states PERKESO runs the portal and employers can advertise for free; no head office, API, partner or ingest statement was found on the pages read.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -46495,6 +46896,38 @@
      "title": "MYFutureJobs homepage",
      "accessed": "2026-11-09",
      "quote": "Your Career Starts Here",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://myfuturejobs.gov.my/about-us/",
+     "title": "About Us",
+     "accessed": "2026-12-08",
+     "quote": "As moving forward in 2020 MYFutureJobs was single-handled by PERKESO and proclaimed as the National Employment Services Provider’s role.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://myfuturejobs.gov.my/about-us/",
+     "title": "About Us",
+     "accessed": "2026-12-08",
+     "quote": "Advertise job vacancies, locate future workers with MYFutureJobs’ job match indicator, receive applicant matches through email, and manage interviews for free.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://myfuturejobs.gov.my/about-us/",
+     "title": "About Us",
+     "accessed": "2026-12-08",
+     "quote": "To secure the accuracy of the match, we also provided free career counsellor services and assistance from the officers to the job seeker.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://myfuturejobs.gov.my/bm/laman-utama-pencari-kerja/",
+     "title": "BM homepage",
+     "accessed": "2026-12-08",
+     "quote": "Perkhidmatan sokongan percuma untuk semua pencari kerja.",
      "quote_check": "ok"
     }
    ]
@@ -47845,14 +48278,14 @@
    "region": "Africa",
    "niche": "public sector",
    "segment": "",
-   "parent": "",
+   "parent": "Public Service Commission",
    "business_model": "",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Operated by the Public Service Commission, a constitutional commission with no parent ministry named. The address is under Contact Us, not labelled head office, so hq_country is not set. Fee wording seen in an earlier summary was not found verbatim on pages read, so business_model is not recorded.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/public-service-commission-of-kenya-portal/",
    "indexable": false,
@@ -47871,7 +48304,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "public-service-commission-of-kenya-portal",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;business_model;api_status;ingest_methods;languages",
+    "note": "Home, about, jobs, partner and FAQ pages were read; they confirm the Commission as operator and a partnership contact, but state no head office label, fee, API, ingest method or language option.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -47881,6 +48321,14 @@
      "title": "Public Service Commission of Kenya homepage",
      "accessed": "2026-11-09",
      "quote": "Join the ranks of success and explore a world of possibilities with our internship and job placement programs.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://publicservice.go.ke/about-us/",
+     "title": "About Us",
+     "accessed": "2026-12-08",
+     "quote": "The Public Service Commission is a Constitutional Commission established under Article 233(1) of the Constitution.",
      "quote_check": "ok"
     }
    ]
@@ -48063,8 +48511,10 @@
    "countries_served": [
     "AR"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "es",
+   "languages_supported": [
+    "es"
+   ],
    "region": "Latin America",
    "niche": "general",
    "segment": "",
@@ -48075,7 +48525,7 @@
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Page is Spanish only. Breadcrumb places the area under Ministerio de Capital Humano, but no breadcrumb text is a whole-sentence quote, so parent is omitted. The objectives page calls the Ministerio de Trabajo, Empleo y Seguridad Social a national body but its sentence exceeds the 25-word limit. No posting fee, ingest method or API was stated on the pages read. Contact address is not labelled as he",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/trabajo-empleo-y-seguridad-social-argentina-government/",
    "indexable": false,
@@ -48095,7 +48545,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "trabajo-empleo-y-seguridad-social-argentina-government",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+    "note": "Homepage, objectives and Fomentar Empleo pages read; Spanish only, and no fee, API or ingest method appeared.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -48105,6 +48562,14 @@
      "title": "Trabajo, Empleo y Seguridad Social, argentina.gob.ar",
      "accessed": "2026-11-09",
      "quote": "Programas, herramientas, capacitaciones y lugares para encontrar empleo.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://www.argentina.gob.ar/trabajo",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Elaboramos, administramos y fiscalizamos políticas y acciones para mejorar las condiciones de trabajo, capacitación, inserción laboral y cobertura social de todos los ciudadanos.",
      "quote_check": "ok"
     }
    ]
@@ -48209,7 +48674,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "agencia-p-blica-de-empleo-del-sena",
+    "reviewed": "2026-12-08",
+    "outcome": "blocked",
+    "fields_not_found": "",
+    "note": "Browser reader returned a security policy block page (Pagina Web Bloqueada); fetch tool returned a page that could not be quoted verbatim.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -48235,19 +48707,21 @@
    "countries_served": [
     "CO"
    ],
-   "primary_language": "",
-   "languages_supported": [],
+   "primary_language": "es",
+   "languages_supported": [
+    "es"
+   ],
    "region": "Latin America",
    "niche": "general",
    "segment": "",
-   "parent": "",
+   "parent": "Unidad Administrativa Especial del Servicio Público de Empleo",
    "business_model": "",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Spanish login page. The parent is taken from the page footer label, which is not a full sentence. Address is not labelled as head office, so hq_country is not set. Employer pricing and API not stated on pages read.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/sistema-de-informaci-n-del-servicio-de-empleo-spe/",
    "indexable": false,
@@ -48267,7 +48741,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "sistema-de-informaci-n-del-servicio-de-empleo-spe",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;business_model;api_status;partner_program;ingest_methods",
+    "note": "Login page returned HTTP 200 and names the operating unit and language; the linked terms PDF is a download the reader could not open.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -48277,6 +48758,22 @@
      "title": "SISTEMA DE INFORMACIÓN DEL SERVICIO DE EMPLEO",
      "accessed": "2026-11-09",
      "quote": "Usted está ingresando como BUSCADOR DE EMPLEO",
+     "quote_check": "ok"
+    },
+    {
+     "field": "languages",
+     "url": "https://personas.serviciodeempleo.gov.co",
+     "title": "Login page",
+     "accessed": "2026-12-08",
+     "quote": "Si usted ya se encuentra registrado, por favor ingrese aquí.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://personas.serviciodeempleo.gov.co",
+     "title": "Login page footer",
+     "accessed": "2026-12-08",
+     "quote": "Unidad Administrativa Especial del Servicio Público de Empleo.",
      "quote_check": "ok"
     }
    ]
@@ -48609,7 +49106,14 @@
     "public-sector"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "bolsa-nacional-de-empleo-bne",
+    "reviewed": "2026-12-08",
+    "outcome": "blocked",
+    "fields_not_found": "",
+    "note": "Browser reader returned HTTP 403 Forbidden from an Azure gateway; the fetch tool returned only a summary with no quotable operator, pricing or API statement.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [

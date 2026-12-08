@@ -1,6 +1,6 @@
 # Free to post
 
-Employers can post jobs without paying. 60 entries in the directory.
+Employers can post jobs without paying. 64 entries in the directory.
 
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
 - [BambooHR](https://jobboardlist.com/boards/bamboohr/): ats, Self-serve API key
@@ -20,6 +20,7 @@ Employers can post jobs without paying. 60 entries in the directory.
 - [Profession.hu](https://jobboardlist.com/boards/profession-hu/): board
 - [WorkInDenmark](https://jobboardlist.com/boards/workindenmark/): government
 - [Coresignal](https://jobboardlist.com/boards/coresignal/): job-data, Self-serve API key
+- [Workforce Australia](https://jobboardlist.com/boards/workforce-australia/): government
 - [JobScout24](https://jobboardlist.com/boards/jobscout24/): board
 - [Work at a Startup](https://jobboardlist.com/boards/yc-waas/): niche-board, No known API
 - [Arbeitnow](https://jobboardlist.com/boards/arbeitnow/): niche-board, Open API (no key)
@@ -32,6 +33,7 @@ Employers can post jobs without paying. 60 entries in the directory.
 - [StudentJob FR](https://jobboardlist.com/boards/studentjob-fr/): niche-board
 - [Freelancer.nl](https://jobboardlist.com/boards/freelancer-nl/): board
 - [Moka ATS (MokaHR)](https://jobboardlist.com/boards/moka-ats-mokahr/): ats
+- [MYFutureJobs](https://jobboardlist.com/boards/myfuturejobs/): government
 - [The Wheel](https://jobboardlist.com/boards/the-wheel/): niche-board
 - [StudentJob ES](https://jobboardlist.com/boards/studentjob-es/): niche-board
 - [JobMail](https://jobboardlist.com/boards/jobmail/): board
@@ -42,6 +44,7 @@ Employers can post jobs without paying. 60 entries in the directory.
 - [Kleinanzeigen](https://jobboardlist.com/boards/kleinanzeigen/): board
 - [Google for Jobs](https://jobboardlist.com/boards/google-jobs/): search-aggregator, Open API (no key)
 - [Hacker News Who is hiring](https://jobboardlist.com/boards/hn-whoishiring/): community, Open API (no key)
+- [jobs.govt.nz](https://jobboardlist.com/boards/jobs-govt-nz/): government
 - [Jobtoday](https://jobboardlist.com/boards/jobtoday/): aggregator
 - [Arbeidsplassen (NAV)](https://jobboardlist.com/boards/nav-arbeidsplassen/): government, Self-serve API key
 - [Ogłoszenia ngo.pl](https://jobboardlist.com/boards/og-oszenia-ngo-pl/): niche-board
@@ -53,6 +56,7 @@ Employers can post jobs without paying. 60 entries in the directory.
 - [Job Bank](https://jobboardlist.com/boards/jobbank-ca/): government, API key on request
 - [Jober.pl](https://jobboardlist.com/boards/jober-pl/): board
 - [Jobstoday Ltd.](https://jobboardlist.com/boards/jobstoday-ltd/): board
+- [Karirhub (Kemnaker)](https://jobboardlist.com/boards/karirhub-kemnaker/): government
 - [Maison de Talents](https://jobboardlist.com/boards/maison-de-talents/): board
 - [Portal del Empleo](https://jobboardlist.com/boards/portal-del-empleo/): government
 - [Remotli](https://jobboardlist.com/boards/remotli/): board, Open API (no key)

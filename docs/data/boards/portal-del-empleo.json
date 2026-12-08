@@ -17,17 +17,17 @@
  "region": "Latin America",
  "niche": "general",
  "segment": "",
- "parent": "",
+ "parent": "Servicio Nacional de Empleo",
  "business_model": "free",
  "api_status": "unknown",
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Federal employment portal of Mexico. The homepage refers to the Servicio Nacional de Empleo.",
+ "notes": "Federal employment portal of Mexico. The homepage refers to the Servicio Nacional de Empleo. Operated by the Servicio Nacional de Empleo (SNE). Employer vacancy publishing is stated as free. No API, partner program or ingest method stated on pages read; no head office labelled.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/portal-del-empleo/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "",
   "label": "Not in top 1M",
@@ -47,11 +47,11 @@
  "connections": [],
  "review": {
   "board_id": "portal-del-empleo",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages",
-  "note": "Homepage read; free posting stated; no HQ or language switcher stated.",
-  "method": "browser"
+  "fields_not_found": "hq_country;api_status;partner_program;ingest_methods",
+  "note": "Homepage, free vacancy page and about page were read; they confirm the SNE as operator and free posting, but state no API, partner program or ingest method.",
+  "method": "mixed"
  },
  "owners": [],
  "scale": [],
@@ -86,6 +86,30 @@
    "title": "Homepage",
    "accessed": "2026-11-09",
    "quote": "Publica vacantes gratis",
+   "quote_check": "ok"
+  },
+  {
+   "field": "parent",
+   "url": "https://www.empleo.gob.mx/acerca-sne",
+   "title": "Acerca del SNE",
+   "accessed": "2026-12-08",
+   "quote": "El Servicio Nacional de Empleo (SNE) se constituye en México en 1978.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://www.empleo.gob.mx/vacantes-gratis",
+   "title": "Publica vacantes gratis",
+   "accessed": "2026-12-08",
+   "quote": "Conoce los servicios GRATUITOS que el SNE tiene para tu empresa",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.empleo.gob.mx",
+   "title": "Portal del Empleo homepage",
+   "accessed": "2026-12-08",
+   "quote": "Te invitamos a nuestras ferias de empleo",
    "quote_check": "ok"
   }
  ]

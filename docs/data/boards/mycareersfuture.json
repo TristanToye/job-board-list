@@ -44,10 +44,10 @@
  "connections": [],
  "review": {
   "board_id": "mycareersfuture",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "languages;parent;business_model;api_status;partner_program;ingest_methods",
-  "note": "Homepage read (HTTP 200) with fetch and browser reader; only the government-agency line was stated, and the browser retry returned a loading placeholder.",
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "founded;parent;business_model;api_status;partner_program;ingest_methods;languages",
+  "note": "Homepage shows only a Loading placeholder in the browser reader and no text in fetch; the employer and about paths return a not-found page, so no facts could be read.",
   "method": "mixed"
  },
  "owners": [],

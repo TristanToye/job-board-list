@@ -26,7 +26,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Finnish state job search service. Home page links a Swedish and an English version. The privacy notice gives a Helsinki visiting address for the controller. No pricing, API or partner page was found in the pages read.",
+ "notes": "Finnish state job search service. Home page links a Swedish and an English version. The privacy notice gives a Helsinki visiting address for the controller. No pricing, API or partner page was found in the pages read. Homepage is in Finnish and links to English and Swedish job pages, but those labels are not quoted as sentences. No operating ministry or agency name, employer fees, API or partner program stated on pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/valtiolle-fi/",
  "indexable": false,
@@ -48,11 +48,11 @@
  "connections": [],
  "review": {
   "board_id": "valtiolle-fi",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "parent;business_model;api_status;partner_program;ingest_methods",
-  "note": "Home page links Swedish and English versions; privacy notice gives a Helsinki address; no pricing, API or partner page found.",
-  "method": "browser"
+  "fields_not_found": "hq_country;parent;business_model;api_status;partner_program;ingest_methods",
+  "note": "Homepage is in Finnish and describes itself as the Finnish state job service, but no agency, pricing, API or partner program is stated on the pages read.",
+  "method": "mixed"
  },
  "owners": [],
  "scale": [],
@@ -79,6 +79,14 @@
    "title": "Home page",
    "accessed": "2026-11-09",
    "quote": "Valtiolle.fi on Suomen valtion työnhakupalvelu.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://valtiolle.fi/",
+   "title": "Homepage",
+   "accessed": "2026-12-08",
+   "quote": "Valtiolle.fi kokoaa yhteen kaikki avoimet valtion työpaikat.",
    "quote_check": "ok"
   }
  ]

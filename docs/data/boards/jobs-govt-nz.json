@@ -12,22 +12,23 @@
  ],
  "primary_language": "en",
  "languages_supported": [
-  "en"
+  "en",
+  "mi"
  ],
  "region": "APAC",
  "niche": "general",
  "segment": "",
  "parent": "Te Kawa Mataaho Public Service Commission",
- "business_model": "",
+ "business_model": "free",
  "api_status": "unknown",
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Job portal for the New Zealand public service. Agencies use an agency login. No employer pricing was found on the homepage.",
+ "notes": "Job portal for the New Zealand public service. Agencies use an agency login. No employer pricing was found on the homepage. About page says most public service agencies can advertise vacancies for free. No API, partner program or head office statement found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/jobs-govt-nz/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "",
   "label": "Not comparable",
@@ -37,6 +38,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "free-to-post",
   "general",
   "government-operated",
   "government-service",
@@ -46,10 +48,10 @@
  "connections": [],
  "review": {
   "board_id": "jobs-govt-nz",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;business_model",
-  "note": "Homepage read; no HQ or employer pricing stated on it; other pages not read.",
+  "fields_not_found": "hq_country;api_status;ingest_methods;partner_program;founded",
+  "note": "Home and about pages state free advertising for agencies and bilingual labels; contact and about pages show no API, partner or head office statement.",
   "method": "browser"
  },
  "owners": [],
@@ -101,6 +103,14 @@
    "title": "Homepage",
    "accessed": "2026-11-09",
    "quote": "About Te Kawa Mataaho Public Service Commission",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://jobs.govt.nz/portal/about.html?v=2020",
+   "title": "About jobs.govt.nz",
+   "accessed": "2026-12-08",
+   "quote": "Most New Zealand public service organisations can advertise vacancies for free on jobs.govt.nz.",
    "quote_check": "ok"
   }
  ]

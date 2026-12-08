@@ -24,7 +24,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Colofon names O&P Rijk as the platform operator. Homepage and colofon show Dutch content only, with no language switcher, prices, API or partner information.",
+ "notes": "Colofon names O&P Rijk as the platform operator. Homepage and colofon show Dutch content only, with no language switcher, prices, API or partner information. Colofon names O&P Rijk as the platform operator. Dutch language confirmed by homepage text. Head office, pricing, API and ingest methods not stated on pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/werken-voor-nederland/",
  "indexable": false,
@@ -45,11 +45,11 @@
  "connections": [],
  "review": {
   "board_id": "werken-voor-nederland",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;business_model;api_status;partner_program;ingest_methods",
-  "note": "Colofon names O&P Rijk as platform operator; homepage and colofon state no pricing, API, partner or language options.",
-  "method": "mixed"
+  "fields_not_found": "hq_country;business_model;api_status;ingest_methods;languages",
+  "note": "HTTP 200 on homepage, colofon and contact pages. Colofon confirms the O&P Rijk platform operator; no pricing, head office or API text found.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

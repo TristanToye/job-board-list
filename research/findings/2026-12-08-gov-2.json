@@ -9,15 +9,54 @@
       "parent": "NAV",
       "business_model": "free",
       "api_status": "on-request",
-      "ingest_methods": ["API", "manual posting"],
+      "ingest_methods": [
+        "API",
+        "manual posting"
+      ],
       "notes": "Site is owned by Nav and free for employers. Existing record lists public-key and a navikt.github.io docs URL; the pages read here say to contact Nav by email to connect to the import API and do not link any docs page, so api_status conflicts with the existing record and api_docs_url was not confirmed.",
       "sources": [
-        {"field": "parent", "url": "https://arbeidsplassen.nav.no/vilkar-og-retningslinjer", "title": "Terms and guidelines", "quote": "Arbeidsplassen.no er en kostnadsfri tjeneste fra Nav."},
-        {"field": "business_model", "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser", "title": "Transfer job ads with API", "quote": "Annonsering på arbeidsplassen.no er gratis for alle arbeidsgivere"},
-        {"field": "ingest_methods", "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser", "title": "Transfer job ads with API", "quote": "Navs import-API er utviklet for at det skal være enkelt å publisere stillinger på arbeidsplassen.no."},
-        {"field": "ingest_methods", "url": "https://arbeidsplassen.nav.no/om-arbeidsplassen", "title": "About arbeidsplassen.no", "quote": "Arbeidsgivere kan også velge å logge seg på arbeidsplassen.no og lyse ut direkte på arbeidsplassen.no."},
-        {"field": "api_status", "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser", "title": "Transfer job ads with API", "quote": "Ta gjerne kontakt på e-post: nav.team.arbeidsplassen@nav.no dersom dere ønsker å knytte dere til vårt import-API"},
-        {"field": "languages", "url": "https://arbeidsplassen.nav.no/", "title": "Homepage cookie banner", "quote": "Nødvendige cookies må til for at siden skal fungere."}
+        {
+          "field": "parent",
+          "url": "https://arbeidsplassen.nav.no/vilkar-og-retningslinjer",
+          "title": "Terms and guidelines",
+          "quote": "Arbeidsplassen.no er en kostnadsfri tjeneste fra Nav.",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+          "title": "Transfer job ads with API",
+          "quote": "Annonsering på arbeidsplassen.no er gratis for alle arbeidsgivere",
+          "check": "ok"
+        },
+        {
+          "field": "ingest_methods",
+          "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+          "title": "Transfer job ads with API",
+          "quote": "Navs import-API er utviklet for at det skal være enkelt å publisere stillinger på arbeidsplassen.no.",
+          "check": "ok"
+        },
+        {
+          "field": "ingest_methods",
+          "url": "https://arbeidsplassen.nav.no/om-arbeidsplassen",
+          "title": "About arbeidsplassen.no",
+          "quote": "Arbeidsgivere kan også velge å logge seg på arbeidsplassen.no og lyse ut direkte på arbeidsplassen.no.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+          "title": "Transfer job ads with API",
+          "quote": "Ta gjerne kontakt på e-post: nav.team.arbeidsplassen@nav.no dersom dere ønsker å knytte dere til vårt import-API",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://arbeidsplassen.nav.no/",
+          "title": "Homepage cookie banner",
+          "quote": "Nødvendige cookies må til for at siden skal fungere.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -27,48 +66,172 @@
       "parent": "Local Government Management Agency",
       "notes": "Site is managed by the Local Government Management Agency. Gaeilge link is present but the Irish-language version was not checked, so languages_supported is not set.",
       "sources": [
-        {"field": "parent", "url": "https://www.localgovernmentjobs.ie/pages/Contact-Us", "title": "Contact Us", "quote": "The Local Government Jobs website is managed by the Local Government Management Agency."},
-        {"field": "languages", "url": "https://www.localgovernmentjobs.ie/", "title": "Homepage cookie notice", "quote": "By using this website you are agreeing to our use of cookies."}
+        {
+          "field": "parent",
+          "url": "https://www.localgovernmentjobs.ie/pages/Contact-Us",
+          "title": "Contact Us",
+          "quote": "The Local Government Jobs website is managed by the Local Government Management Agency.",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://www.localgovernmentjobs.ie/",
+          "title": "Homepage cookie notice",
+          "quote": "By using this website you are agreeing to our use of cookies.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "MyCareersFuture",
       "url": "https://www.mycareersfuture.gov.sg",
-      "notes": "No readable page text: the browser reader and the fetch tool returned only a Loading placeholder on the homepage, and the employer and about paths show a not-found page. No facts were recorded."
+      "notes": "No readable page text: the browser reader and the fetch tool returned only a Loading placeholder on the homepage, and the employer and about paths show a not-found page. No facts were recorded.",
+      "sources": []
     },
     {
       "name": "talent.brussels",
       "url": "https://www.talent.brussels",
       "primary_language": "fr",
-      "languages_supported": ["fr", "nl"],
+      "languages_supported": [
+        "fr",
+        "nl"
+      ],
       "notes": "Publisher is talent.brussels, described as a public authority. The legal page gives an operating seat (Siège d'exploitation) in Brussels, which is not labelled as head office, so hq_country is not set. The parent and founding sentence on the About page is longer than the 25-word quote limit, so parent and founded are not set. The My Talent link leads to a Cornerstone careers site; no ingest method is stated.",
       "sources": [
-        {"field": "languages", "url": "https://www.talent.brussels/fr/candidats/mentions-legales-8625", "title": "Mentions légales", "quote": "En accédant et en utilisant le site web, vous acceptez expressément les conditions générales suivantes."},
-        {"field": "languages", "url": "https://www.talent.brussels/nl", "title": "Dutch homepage", "quote": "Een zinvolle job vinden ten dienste van het Brussels Hoofdstedelijk Gewest"}
+        {
+          "field": "languages",
+          "url": "https://www.talent.brussels/fr/candidats/mentions-legales-8625",
+          "title": "Mentions légales",
+          "quote": "En accédant et en utilisant le site web, vous acceptez expressément les conditions générales suivantes.",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://www.talent.brussels/nl",
+          "title": "Dutch homepage",
+          "quote": "Een zinvolle job vinden ten dienste van het Brussels Hoofdstedelijk Gewest",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "MYFutureJobs",
       "url": "https://myfuturejobs.gov.my",
       "primary_language": "en",
-      "languages_supported": ["en", "ms"],
+      "languages_supported": [
+        "en",
+        "ms"
+      ],
       "parent": "PERKESO",
       "business_model": "free",
       "notes": "Portal was developed by the Ministry of Human Resources and is run by PERKESO. Employer posting is stated as free. The employer pages do not say how vacancies are entered, so ingest_methods is not set. No head office address is labelled on the pages read.",
       "sources": [
-        {"field": "parent", "url": "https://myfuturejobs.gov.my/about-us/", "title": "About Us", "quote": "As moving forward in 2020 MYFutureJobs was single-handled by PERKESO and proclaimed as the National Employment Services Provider’s role."},
-        {"field": "business_model", "url": "https://myfuturejobs.gov.my/about-us/", "title": "About Us", "quote": "Advertise job vacancies, locate future workers with MYFutureJobs’ job match indicator, receive applicant matches through email, and manage interviews for free."},
-        {"field": "languages", "url": "https://myfuturejobs.gov.my/about-us/", "title": "About Us", "quote": "To secure the accuracy of the match, we also provided free career counsellor services and assistance from the officers to the job seeker."},
-        {"field": "languages", "url": "https://myfuturejobs.gov.my/bm/laman-utama-pencari-kerja/", "title": "BM homepage", "quote": "Perkhidmatan sokongan percuma untuk semua pencari kerja."}
+        {
+          "field": "parent",
+          "url": "https://myfuturejobs.gov.my/about-us/",
+          "title": "About Us",
+          "quote": "As moving forward in 2020 MYFutureJobs was single-handled by PERKESO and proclaimed as the National Employment Services Provider’s role.",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://myfuturejobs.gov.my/about-us/",
+          "title": "About Us",
+          "quote": "Advertise job vacancies, locate future workers with MYFutureJobs’ job match indicator, receive applicant matches through email, and manage interviews for free.",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://myfuturejobs.gov.my/about-us/",
+          "title": "About Us",
+          "quote": "To secure the accuracy of the match, we also provided free career counsellor services and assistance from the officers to the job seeker.",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://myfuturejobs.gov.my/bm/laman-utama-pencari-kerja/",
+          "title": "BM homepage",
+          "quote": "Perkhidmatan sokongan percuma untuk semua pencari kerja.",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "Arbeidsplassen (NAV)", "url": "https://arbeidsplassen.nav.no", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "partner_program"], "method": "browser", "note": "Pages state Nav ownership, free posting and import API contact by email, but no head office, founding date or partner page was found; existing api_status public-key conflicts with the email-request wording."},
-    {"name": "localgovernmentjobs.ie", "url": "https://www.localgovernmentjobs.ie", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "business_model", "api_status", "partner_program", "ingest_methods", "languages"], "method": "browser", "note": "Contact page states LGMA manages the site and homepage is in English; no pricing, API, partner or head office statement was found."},
-    {"name": "MyCareersFuture", "url": "https://www.mycareersfuture.gov.sg", "outcome": "not-stated", "fields_not_found": ["founded", "parent", "business_model", "api_status", "partner_program", "ingest_methods", "languages"], "method": "mixed", "note": "Homepage shows only a Loading placeholder in the browser reader and no text in fetch; the employer and about paths return a not-found page, so no facts could be read."},
-    {"name": "talent.brussels", "url": "https://www.talent.brussels", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "parent", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Legal page states the publisher and French text, Dutch homepage confirms NL; employer and partner pages state no fee, API or integration terms, and the operating seat is not labelled head office."},
-    {"name": "MYFutureJobs", "url": "https://myfuturejobs.gov.my", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "About Us page states PERKESO runs the portal and employers can advertise for free; no head office, API, partner or ingest statement was found on the pages read."}
+    {
+      "name": "Arbeidsplassen (NAV)",
+      "url": "https://arbeidsplassen.nav.no",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Pages state Nav ownership, free posting and import API contact by email, but no head office, founding date or partner page was found; existing api_status public-key conflicts with the email-request wording."
+    },
+    {
+      "name": "localgovernmentjobs.ie",
+      "url": "https://www.localgovernmentjobs.ie",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods",
+        "languages"
+      ],
+      "method": "browser",
+      "note": "Contact page states LGMA manages the site and homepage is in English; no pricing, API, partner or head office statement was found."
+    },
+    {
+      "name": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods",
+        "languages"
+      ],
+      "method": "mixed",
+      "note": "Homepage shows only a Loading placeholder in the browser reader and no text in fetch; the employer and about paths return a not-found page, so no facts could be read."
+    },
+    {
+      "name": "talent.brussels",
+      "url": "https://www.talent.brussels",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Legal page states the publisher and French text, Dutch homepage confirms NL; employer and partner pages state no fee, API or integration terms, and the operating seat is not labelled head office."
+    },
+    {
+      "name": "MYFutureJobs",
+      "url": "https://myfuturejobs.gov.my",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "About Us page states PERKESO runs the portal and employers can advertise for free; no head office, API, partner or ingest statement was found on the pages read."
+    }
   ],
   "blocked": []
 }

@@ -23,12 +23,14 @@
  "partner_program": "n/a",
  "partner_url": "",
  "ingest_methods": [
-  "Public feed API"
+  "Public feed API",
+  "API",
+  "manual posting"
  ],
- "notes": "",
- "confidence": "seed-unverified",
+ "notes": "Site is owned by Nav and free for employers. Existing record lists public-key and a navikt.github.io docs URL; the pages read here say to contact Nav by email to connect to the import API and do not link any docs page, so api_status conflicts with the existing record and api_docs_url was not confirmed.",
+ "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/nav-arbeidsplassen/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "",
   "label": "Not comparable",
@@ -47,8 +49,64 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "nav-arbeidsplassen",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;partner_program",
+  "note": "Pages state Nav ownership, free posting and import API contact by email, but no head office, founding date or partner page was found; existing api_status public-key conflicts with the email-request wording.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
- "sources": []
+ "sources": [
+  {
+   "field": "parent",
+   "url": "https://arbeidsplassen.nav.no/vilkar-og-retningslinjer",
+   "title": "Terms and guidelines",
+   "accessed": "2026-12-08",
+   "quote": "Arbeidsplassen.no er en kostnadsfri tjeneste fra Nav.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+   "title": "Transfer job ads with API",
+   "accessed": "2026-12-08",
+   "quote": "Annonsering på arbeidsplassen.no er gratis for alle arbeidsgivere",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+   "title": "Transfer job ads with API",
+   "accessed": "2026-12-08",
+   "quote": "Navs import-API er utviklet for at det skal være enkelt å publisere stillinger på arbeidsplassen.no.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://arbeidsplassen.nav.no/om-arbeidsplassen",
+   "title": "About arbeidsplassen.no",
+   "accessed": "2026-12-08",
+   "quote": "Arbeidsgivere kan også velge å logge seg på arbeidsplassen.no og lyse ut direkte på arbeidsplassen.no.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://arbeidsplassen.nav.no/overforing-av-stillingsannonser",
+   "title": "Transfer job ads with API",
+   "accessed": "2026-12-08",
+   "quote": "Ta gjerne kontakt på e-post: nav.team.arbeidsplassen@nav.no dersom dere ønsker å knytte dere til vårt import-API",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://arbeidsplassen.nav.no/",
+   "title": "Homepage cookie banner",
+   "accessed": "2026-12-08",
+   "quote": "Nødvendige cookies må til for at siden skal fungere.",
+   "quote_check": "ok"
+  }
+ ]
 }

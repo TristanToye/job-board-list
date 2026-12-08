@@ -48,7 +48,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "arbetsformedlingen",
+  "reviewed": "2026-12-08",
+  "outcome": "unreachable",
+  "fields_not_found": "",
+  "note": "Browser reader failed with ERR_TUNNEL_CONNECTION_FAILED and the fetch tool could not resolve the host (ENOTFOUND).",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": []

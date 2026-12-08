@@ -45,6 +45,7 @@
 - [Jobsuche (Bundesagentur fur Arbeit)](https://jobboardlist.com/boards/jobsuche-ba/): government job site, Self-serve API key
 - [France Travail](https://jobboardlist.com/boards/francetravail/): government job site, Self-serve API key
 - [The Muse](https://jobboardlist.com/boards/themuse/): board+employer-brand, Self-serve API key
+- [Arbeidsplassen (NAV)](https://jobboardlist.com/boards/nav-arbeidsplassen/): government job site, Self-serve API key
 - [Jooble](https://jobboardlist.com/boards/jooble/): job aggregator, API key on request
 - [JobKorea](https://jobboardlist.com/boards/jobkorea/): job board, API key on request
 - [VDAB](https://jobboardlist.com/boards/vdab/): government job site, API key on request

@@ -4,28 +4,30 @@
  "url": "https://www.anofm.ro",
  "domains": "",
  "type": "government",
- "hq_country": "",
+ "hq_country": "RO",
  "founded": "",
  "markets": "",
  "countries_served": [
   "RO"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "ro",
+ "languages_supported": [
+  "ro"
+ ],
  "region": "Europe",
  "niche": "general",
  "segment": "",
- "parent": "",
+ "parent": "Ministerul Muncii, Familiei, Protecţiei Sociale şi Persoanelor Vârstnice",
  "business_model": "",
  "api_status": "unknown",
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Agency is under the Ministry of Labour, Family, Social Protection and Elderly Persons per its statute page. Central headquarters address in Bucharest is listed on the contact page. Employer fees, API and ingest methods not stated on pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/anofm-romanian-public-employment-service/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Small",
   "label": "Small",
@@ -42,7 +44,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "anofm-romanian-public-employment-service",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "business_model;api_status;ingest_methods;partner_program",
+  "note": "HTTP 200 on 7 pages. Statute names the supervising ministry and contact page gives the central headquarters; employer pages state no posting fees, API or ingest method.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -52,6 +61,30 @@
    "title": "ANOFM homepage",
    "accessed": "2026-11-09",
    "quote": "Agenția Națională pentru Ocuparea forței de Muncă vine în sprijinul cetățeanului cu programe și locuri de muncă.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "parent",
+   "url": "https://www.anofm.ro/legislatie-institutionala/",
+   "title": "Legislatie institutionala (statute)",
+   "accessed": "2026-12-08",
+   "quote": "aflată sub autoritatea Ministerului Muncii, Familiei, Protecţiei Sociale şi Persoanelor Vârstnice",
+   "quote_check": "ok"
+  },
+  {
+   "field": "existence",
+   "url": "https://www.anofm.ro/contact/",
+   "title": "Contact page",
+   "accessed": "2026-12-08",
+   "quote": "Sediul Central: Strada Avalanşei nr. 20-22, Sector 4, Bucureşti 040305",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.anofm.ro",
+   "title": "Homepage",
+   "accessed": "2026-12-08",
+   "quote": "Conținutul acestui material nu reprezintă în mod obligatoriu poziția oficială a Uniunii Europene sau a Guvernului României.",
    "quote_check": "ok"
   }
  ]

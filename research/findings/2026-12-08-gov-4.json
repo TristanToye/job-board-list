@@ -9,8 +9,20 @@
       "primary_language": "en",
       "notes": "Terms page names the DfE as operator. Homepage is in English and shows no language options. No head office, posting fee, API or ingest method was stated on the pages read.",
       "sources": [
-        {"field": "parent", "url": "https://www.findapprenticeship.service.gov.uk/Home/terms-and-conditions", "title": "Terms and conditions", "quote": "This service is run by the Department for Education (DfE)."},
-        {"field": "languages", "url": "https://www.findapprenticeship.service.gov.uk/", "title": "Homepage", "quote": "Get an extra £3,000 if you are or have been in care."}
+        {
+          "field": "parent",
+          "url": "https://www.findapprenticeship.service.gov.uk/Home/terms-and-conditions",
+          "title": "Terms and conditions",
+          "quote": "This service is run by the Department for Education (DfE).",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://www.findapprenticeship.service.gov.uk/",
+          "title": "Homepage",
+          "quote": "Get an extra £3,000 if you are or have been in care.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -18,11 +30,25 @@
       "url": "https://empleo.leon.gob.mx",
       "parent": "Presidencia Municipal de León",
       "primary_language": "es",
-      "languages_supported": ["es"],
+      "languages_supported": [
+        "es"
+      ],
       "notes": "Footer copyright names the Presidencia Municipal de León. Only Spanish is shown. Employer registration page states no price. No head office label, business model or API was stated.",
       "sources": [
-        {"field": "parent", "url": "https://empleo.leon.gob.mx/", "title": "Homepage footer", "quote": "Copyright © Presidencia Municipal de León 2026 | Aviso de privacidad"},
-        {"field": "languages", "url": "https://empleo.leon.gob.mx/", "title": "Homepage", "quote": "Aquí podrás encontrar tu próximo reto profesional."}
+        {
+          "field": "parent",
+          "url": "https://empleo.leon.gob.mx/",
+          "title": "Homepage footer",
+          "quote": "Copyright © Presidencia Municipal de León 2026 | Aviso de privacidad",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://empleo.leon.gob.mx/",
+          "title": "Homepage",
+          "quote": "Aquí podrás encontrar tu próximo reto profesional.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -32,37 +58,136 @@
       "primary_language": "en",
       "notes": "Footer names Smart Dubai Government Est and Government of Dubai. The English homepage has an Arabic toggle, but no Arabic sentence was available to quote, so languages_supported is omitted. Pages read state no posting fee, ingest method or API.",
       "sources": [
-        {"field": "parent", "url": "https://dubaicareers.ae/en/pages/default.aspx", "title": "Homepage footer", "quote": "@2026 Smart Dubai Government Est, Government Of Dubai. All rights reserved."},
-        {"field": "languages", "url": "https://dubaicareers.ae/en/pages/default.aspx", "title": "Homepage", "quote": "Download Dubai Careers and be able to access, search and apply for jobs from 45+ entities and much more to come."}
+        {
+          "field": "parent",
+          "url": "https://dubaicareers.ae/en/pages/default.aspx",
+          "title": "Homepage footer",
+          "quote": "@2026 Smart Dubai Government Est, Government Of Dubai. All rights reserved.",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://dubaicareers.ae/en/pages/default.aspx",
+          "title": "Homepage",
+          "quote": "Download Dubai Careers and be able to access, search and apply for jobs from 45+ entities and much more to come.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Úřad práce ČR vacancy listings (Jednotný portál MPSV)",
       "url": "https://portal.gov.cz/sluzby-vs/zverejneni-volnych-pracovnich-mist-uradem-S14470",
       "primary_language": "cs",
-      "languages_supported": ["cs"],
+      "languages_supported": [
+        "cs"
+      ],
       "notes": "Only Czech is offered on this page. The service body text did not appear in the browser reader output, so the operating office could not be quoted and parent is omitted. The footer names Digitální a informační agentura as the portal provider, not the vacancy service. No fee, API or ingest method was quoted.",
       "sources": [
-        {"field": "languages", "url": "https://portal.gov.cz/sluzby-vs/zverejneni-volnych-pracovnich-mist-uradem-S14470", "title": "Page footer", "quote": "Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacích."}
+        {
+          "field": "languages",
+          "url": "https://portal.gov.cz/sluzby-vs/zverejneni-volnych-pracovnich-mist-uradem-S14470",
+          "title": "Page footer",
+          "quote": "Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacích.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Trabajo, Empleo y Seguridad Social (Argentina government)",
       "url": "https://www.argentina.gob.ar/trabajo",
       "primary_language": "es",
-      "languages_supported": ["es"],
+      "languages_supported": [
+        "es"
+      ],
       "notes": "Page is Spanish only. Breadcrumb places the area under Ministerio de Capital Humano, but no breadcrumb text is a whole-sentence quote, so parent is omitted. The objectives page calls the Ministerio de Trabajo, Empleo y Seguridad Social a national body but its sentence exceeds the 25-word limit. No posting fee, ingest method or API was stated on the pages read. Contact address is not labelled as head office.",
       "sources": [
-        {"field": "languages", "url": "https://www.argentina.gob.ar/trabajo", "title": "Homepage", "quote": "Elaboramos, administramos y fiscalizamos políticas y acciones para mejorar las condiciones de trabajo, capacitación, inserción laboral y cobertura social de todos los ciudadanos."}
+        {
+          "field": "languages",
+          "url": "https://www.argentina.gob.ar/trabajo",
+          "title": "Homepage",
+          "quote": "Elaboramos, administramos y fiscalizamos políticas y acciones para mejorar las condiciones de trabajo, capacitación, inserción laboral y cobertura social de todos los ciudadanos.",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "Find an Apprenticeship", "url": "https://www.findapprenticeship.service.gov.uk", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "mixed", "note": "Homepage and terms page read; terms state the DfE runs the service, and no HQ, fee, API or ingest method appeared."},
-    {"name": "Empleo Leon (Chambamodulo)", "url": "https://empleo.leon.gob.mx", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "business_model", "api_status", "partner_program"], "method": "mixed", "note": "Homepage, employer registration and contact pages read; footer names the Presidencia Municipal de León, and no fee or API was stated."},
-    {"name": "Dubai Careers", "url": "https://dubaicareers.ae/en/pages/default.aspx", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "mixed", "note": "Homepage, employers and contact pages read; footer names the Government of Dubai operator, and no fee, API or ingest method appeared."},
-    {"name": "Úřad práce ČR vacancy listings (Jednotný portál MPSV)", "url": "https://portal.gov.cz/sluzby-vs/zverejneni-volnych-pracovnich-mist-uradem-S14470", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "parent", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "mixed", "note": "Service page read in fetch and browser reader; body text did not render in the browser reader, so only the Czech-only interface and footer were quoted."},
-    {"name": "Trabajo, Empleo y Seguridad Social (Argentina government)", "url": "https://www.argentina.gob.ar/trabajo", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "parent", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "mixed", "note": "Homepage, objectives and Fomentar Empleo pages read; Spanish only, and no fee, API or ingest method appeared."}
+    {
+      "name": "Find an Apprenticeship",
+      "url": "https://www.findapprenticeship.service.gov.uk",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "mixed",
+      "note": "Homepage and terms page read; terms state the DfE runs the service, and no HQ, fee, API or ingest method appeared."
+    },
+    {
+      "name": "Empleo Leon (Chambamodulo)",
+      "url": "https://empleo.leon.gob.mx",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "partner_program"
+      ],
+      "method": "mixed",
+      "note": "Homepage, employer registration and contact pages read; footer names the Presidencia Municipal de León, and no fee or API was stated."
+    },
+    {
+      "name": "Dubai Careers",
+      "url": "https://dubaicareers.ae/en/pages/default.aspx",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "mixed",
+      "note": "Homepage, employers and contact pages read; footer names the Government of Dubai operator, and no fee, API or ingest method appeared."
+    },
+    {
+      "name": "Úřad práce ČR vacancy listings (Jednotný portál MPSV)",
+      "url": "https://portal.gov.cz/sluzby-vs/zverejneni-volnych-pracovnich-mist-uradem-S14470",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "mixed",
+      "note": "Service page read in fetch and browser reader; body text did not render in the browser reader, so only the Czech-only interface and footer were quoted."
+    },
+    {
+      "name": "Trabajo, Empleo y Seguridad Social (Argentina government)",
+      "url": "https://www.argentina.gob.ar/trabajo",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "mixed",
+      "note": "Homepage, objectives and Fomentar Empleo pages read; Spanish only, and no fee, API or ingest method appeared."
+    }
   ],
   "blocked": []
 }

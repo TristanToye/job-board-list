@@ -43,11 +43,11 @@
  "connections": [],
  "review": {
   "board_id": "publicjobs-ie",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "blocked",
   "fields_not_found": "",
-  "note": "Browser reader returned HTTP 403 'Web Page Blocked'. The fetch tool was not run first, because the browser reader was run first in error.",
-  "method": "browser"
+  "note": "Browser reader returned HTTP 403 with a Web Page Blocked notice; the fetch tool returned only a summary with no quotable operator, pricing or API statement.",
+  "method": "mixed"
  },
  "owners": [],
  "scale": [],

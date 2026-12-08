@@ -10,8 +10,10 @@
  "countries_served": [
   "ZA"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "en",
+ "languages_supported": [
+  "en"
+ ],
  "region": "Africa",
  "niche": "general",
  "segment": "",
@@ -22,7 +24,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "The homepage only redirects to the ESSA application page, which has no other text or links. Only the page language could be checked.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/employment-services-of-south-africa-essa/",
  "indexable": false,
@@ -44,10 +46,10 @@
  "connections": [],
  "review": {
   "board_id": "employment-services-of-south-africa-essa",
-  "reviewed": "2026-11-09",
-  "outcome": "not-stated",
-  "fields_not_found": "hq_country;languages;business_model;api_status;partner_program;parent;ingest_methods",
-  "note": "Homepage redirects to /EssaOnline/, which states only that the user is being directed to the application page.",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;parent;business_model;api_status;partner_program;ingest_methods",
+  "note": "The homepage redirects to the ESSA application page, which has no other text or links, so only the page language was confirmed.",
   "method": "mixed"
  },
  "owners": [],
@@ -58,6 +60,14 @@
    "url": "https://essa.labour.gov.za",
    "title": "ESSA application redirect page",
    "accessed": "2026-11-09",
+   "quote": "Please wait while you are directed to the ESSA Application page.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://essa.labour.gov.za",
+   "title": "Redirect page",
+   "accessed": "2026-12-08",
    "quote": "Please wait while you are directed to the ESSA Application page.",
    "quote_check": "ok"
   }

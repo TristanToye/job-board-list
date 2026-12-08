@@ -10,8 +10,10 @@
  "countries_served": [
   "AR"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "es",
+ "languages_supported": [
+  "es"
+ ],
  "region": "Latin America",
  "niche": "general",
  "segment": "",
@@ -22,7 +24,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Page is Spanish only. Breadcrumb places the area under Ministerio de Capital Humano, but no breadcrumb text is a whole-sentence quote, so parent is omitted. The objectives page calls the Ministerio de Trabajo, Empleo y Seguridad Social a national body but its sentence exceeds the 25-word limit. No posting fee, ingest method or API was stated on the pages read. Contact address is not labelled as he",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/trabajo-empleo-y-seguridad-social-argentina-government/",
  "indexable": false,
@@ -42,7 +44,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "trabajo-empleo-y-seguridad-social-argentina-government",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+  "note": "Homepage, objectives and Fomentar Empleo pages read; Spanish only, and no fee, API or ingest method appeared.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -52,6 +61,14 @@
    "title": "Trabajo, Empleo y Seguridad Social, argentina.gob.ar",
    "accessed": "2026-11-09",
    "quote": "Programas, herramientas, capacitaciones y lugares para encontrar empleo.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.argentina.gob.ar/trabajo",
+   "title": "Homepage",
+   "accessed": "2026-12-08",
+   "quote": "Elaboramos, administramos y fiscalizamos políticas y acciones para mejorar las condiciones de trabajo, capacitación, inserción laboral y cobertura social de todos los ciudadanos.",
    "quote_check": "ok"
   }
  ]

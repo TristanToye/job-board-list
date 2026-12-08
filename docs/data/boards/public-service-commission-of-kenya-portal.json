@@ -15,14 +15,14 @@
  "region": "Africa",
  "niche": "public sector",
  "segment": "",
- "parent": "",
+ "parent": "Public Service Commission",
  "business_model": "",
  "api_status": "unknown",
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Operated by the Public Service Commission, a constitutional commission with no parent ministry named. The address is under Contact Us, not labelled head office, so hq_country is not set. Fee wording seen in an earlier summary was not found verbatim on pages read, so business_model is not recorded.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/public-service-commission-of-kenya-portal/",
  "indexable": false,
@@ -41,7 +41,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "public-service-commission-of-kenya-portal",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;business_model;api_status;ingest_methods;languages",
+  "note": "Home, about, jobs, partner and FAQ pages were read; they confirm the Commission as operator and a partnership contact, but state no head office label, fee, API, ingest method or language option.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -51,6 +58,14 @@
    "title": "Public Service Commission of Kenya homepage",
    "accessed": "2026-11-09",
    "quote": "Join the ranks of success and explore a world of possibilities with our internship and job placement programs.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "parent",
+   "url": "https://publicservice.go.ke/about-us/",
+   "title": "About Us",
+   "accessed": "2026-12-08",
+   "quote": "The Public Service Commission is a Constitutional Commission established under Article 233(1) of the Constitution.",
    "quote_check": "ok"
   }
  ]

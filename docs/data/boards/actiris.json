@@ -23,15 +23,15 @@
  "business_model": "",
  "api_status": "unknown",
  "api_docs_url": "",
- "partner_program": "unknown",
- "partner_url": "",
+ "partner_program": "yes",
+ "partner_url": "https://www.actiris.brussels/fr/partenaires/",
  "ingest_methods": [
   "manual posting"
  ],
- "notes": "Employer page describes posting vacancies through My Actiris. No prices, parent company or API statement was found on the pages read.",
+ "notes": "Employer page describes posting vacancies through My Actiris. No prices, parent company or API statement was found on the pages read. Employer page describes publishing offers in My Actiris. Partner page describes a partner network. No price, parent or head office statement found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/actiris/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Small",
   "label": "Small",
@@ -45,15 +45,16 @@
   "government-operated",
   "government-service",
   "job-board",
+  "partner-program",
   "public-sector"
  ],
  "connections": [],
  "review": {
   "board_id": "actiris",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;business_model;api_status;partner_program",
-  "note": "Homepage, employer and partner pages read; language links found; no prices or API statement found.",
+  "fields_not_found": "hq_country;parent;business_model;api_status;founded",
+  "note": "Home, employer, partner and about pages state languages, posting in My Actiris and partner benefits; no price, parent or head office statement found.",
   "method": "browser"
  },
  "owners": [],
@@ -89,6 +90,38 @@
    "title": "Employeurs",
    "accessed": "2026-11-09",
    "quote": "Publiez votre offre d’emploi en quelques clics",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.actiris.brussels/fr/citoyens/",
+   "title": "Citoyens (French homepage cookie notice)",
+   "accessed": "2026-12-08",
+   "quote": "Actiris utilise des cookies pour améliorer votre expérience en ligne.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.actiris.brussels/nl/burgers/",
+   "title": "Burgers (Dutch homepage cookie notice)",
+   "accessed": "2026-12-08",
+   "quote": "Actiris gebruikt cookies voor een betere surfervaring op onze website.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.actiris.brussels/en/citizens/",
+   "title": "Citizens (English homepage cookie notice)",
+   "accessed": "2026-12-08",
+   "quote": "Actiris uses cookies to optimise your visit to our web site.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.actiris.brussels/fr/partenaires/",
+   "title": "Partenaires",
+   "accessed": "2026-12-08",
+   "quote": "En échange, les partenaires ont accès à des avantages intéressants.",
    "quote_check": "ok"
   }
  ]

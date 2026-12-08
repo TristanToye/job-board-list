@@ -10,7 +10,7 @@
  "countries_served": [
   "AE"
  ],
- "primary_language": "",
+ "primary_language": "en",
  "languages_supported": [
   "en",
   "ar"
@@ -25,7 +25,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Employer portal of the Dubai government. Business model, API and partner options were not stated on the pages read.",
+ "notes": "Employer portal of the Dubai government. Business model, API and partner options were not stated on the pages read. Footer names Smart Dubai Government Est and Government of Dubai. The English homepage has an Arabic toggle, but no Arabic sentence was available to quote, so languages_supported is omitted. Pages read state no posting fee, ingest method or API.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/dubai-careers/",
  "indexable": false,
@@ -46,11 +46,11 @@
  "connections": [],
  "review": {
   "board_id": "dubai-careers",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;business_model;api_status;partner_program;ingest_methods",
-  "note": "Government of Dubai portal with English and Arabic language links; no employer pricing or API stated on pages read.",
-  "method": "browser"
+  "fields_not_found": "hq_country;founded;business_model;api_status;partner_program;ingest_methods",
+  "note": "Homepage, employers and contact pages read; footer names the Government of Dubai operator, and no fee, API or ingest method appeared.",
+  "method": "mixed"
  },
  "owners": [],
  "scale": [],
@@ -77,6 +77,22 @@
    "title": "Footer copyright",
    "accessed": "2026-11-09",
    "quote": "@2026 Smart Dubai Government Est, Government Of Dubai.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "parent",
+   "url": "https://dubaicareers.ae/en/pages/default.aspx",
+   "title": "Homepage footer",
+   "accessed": "2026-12-08",
+   "quote": "@2026 Smart Dubai Government Est, Government Of Dubai. All rights reserved.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://dubaicareers.ae/en/pages/default.aspx",
+   "title": "Homepage",
+   "accessed": "2026-12-08",
+   "quote": "Download Dubai Careers and be able to access, search and apply for jobs from 45+ entities and much more to come.",
    "quote_check": "ok"
   }
  ]

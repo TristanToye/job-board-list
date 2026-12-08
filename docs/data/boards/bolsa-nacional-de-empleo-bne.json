@@ -42,7 +42,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "bolsa-nacional-de-empleo-bne",
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "Browser reader returned HTTP 403 Forbidden from an Azure gateway; the fetch tool returned only a summary with no quotable operator, pricing or API statement.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [

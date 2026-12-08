@@ -10,19 +10,21 @@
  "countries_served": [
   "AE"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "en",
+ "languages_supported": [
+  "en"
+ ],
  "region": "Middle East",
  "niche": "public-sector",
  "segment": "",
- "parent": "",
+ "parent": "Government of Sharjah, Department of Human Resources",
  "business_model": "",
  "api_status": "unknown",
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Footer names the Government of Sharjah, Department of Human Resources. English page with an Arabic version link. Business model, API and ingest methods not stated on the page read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/sharjah-department-of-human-resources-job-seekers-service/",
  "indexable": false,
@@ -41,7 +43,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "sharjah-department-of-human-resources-job-seekers-service",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;business_model;api_status;ingest_methods;languages",
+  "note": "Browser reader timed out once, then returned HTTP 200 on retry. Footer names the Government of Sharjah Department of Human Resources; no employer fees, API or head office found.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -51,6 +60,22 @@
    "title": "Services for job seekers, Sharjah DHR",
    "accessed": "2026-11-09",
    "quote": "Government of Sharjah, Department of Human Resources.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "parent",
+   "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers",
+   "title": "Footer copyright",
+   "accessed": "2026-12-08",
+   "quote": "All rights reserved to the Government of Sharjah, Department of Human Resources",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers",
+   "title": "Job seekers services page",
+   "accessed": "2026-12-08",
+   "quote": "If you have any questions about the service, please contact info@hr.sharjah.ae or call 065078806",
    "quote_check": "ok"
   }
  ]

@@ -16,9 +16,27 @@
       "parent": "Servicio Nacional de Empleo",
       "notes": "Operated by the Servicio Nacional de Empleo (SNE). Employer vacancy publishing is stated as free. No API, partner program or ingest method stated on pages read; no head office labelled.",
       "sources": [
-        {"field": "parent", "url": "https://www.empleo.gob.mx/acerca-sne", "title": "Acerca del SNE", "quote": "El Servicio Nacional de Empleo (SNE) se constituye en México en 1978."},
-        {"field": "business_model", "url": "https://www.empleo.gob.mx/vacantes-gratis", "title": "Publica vacantes gratis", "quote": "Conoce los servicios GRATUITOS que el SNE tiene para tu empresa"},
-        {"field": "languages", "url": "https://www.empleo.gob.mx", "title": "Portal del Empleo homepage", "quote": "Te invitamos a nuestras ferias de empleo"}
+        {
+          "field": "parent",
+          "url": "https://www.empleo.gob.mx/acerca-sne",
+          "title": "Acerca del SNE",
+          "quote": "El Servicio Nacional de Empleo (SNE) se constituye en México en 1978.",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://www.empleo.gob.mx/vacantes-gratis",
+          "title": "Publica vacantes gratis",
+          "quote": "Conoce los servicios GRATUITOS que el SNE tiene para tu empresa",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://www.empleo.gob.mx",
+          "title": "Portal del Empleo homepage",
+          "quote": "Te invitamos a nuestras ferias de empleo",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -27,7 +45,13 @@
       "primary_language": "en",
       "notes": "The homepage only redirects to the ESSA application page, which has no other text or links. Only the page language could be checked.",
       "sources": [
-        {"field": "languages", "url": "https://essa.labour.gov.za", "title": "Redirect page", "quote": "Please wait while you are directed to the ESSA Application page."}
+        {
+          "field": "languages",
+          "url": "https://essa.labour.gov.za",
+          "title": "Redirect page",
+          "quote": "Please wait while you are directed to the ESSA Application page.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -36,28 +60,105 @@
       "primary_language": "fi",
       "notes": "Homepage is in Finnish and links to English and Swedish job pages, but those labels are not quoted as sentences. No operating ministry or agency name, employer fees, API or partner program stated on pages read.",
       "sources": [
-        {"field": "languages", "url": "https://valtiolle.fi/", "title": "Homepage", "quote": "Valtiolle.fi kokoaa yhteen kaikki avoimet valtion työpaikat."}
+        {
+          "field": "languages",
+          "url": "https://valtiolle.fi/",
+          "title": "Homepage",
+          "quote": "Valtiolle.fi kokoaa yhteen kaikki avoimet valtion työpaikat.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Public Service Commission of Kenya portal",
       "url": "https://www.publicservice.go.ke",
       "parent": "Public Service Commission",
-      "partner_program": "yes",
-      "partner_url": "https://www.publicservice.go.ke/partner-with-us",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Operated by the Public Service Commission, a constitutional commission with no parent ministry named. The address is under Contact Us, not labelled head office, so hq_country is not set. Fee wording seen in an earlier summary was not found verbatim on pages read, so business_model is not recorded.",
       "sources": [
-        {"field": "parent", "url": "https://publicservice.go.ke/about-us/", "title": "About Us", "quote": "The Public Service Commission is a Constitutional Commission established under Article 233(1) of the Constitution."},
-        {"field": "partner_program", "url": "https://www.publicservice.go.ke/", "title": "Our Partners section", "quote": "We value partnerships that drive innovation, collaboration and excellence in public service."}
+        {
+          "field": "parent",
+          "url": "https://publicservice.go.ke/about-us/",
+          "title": "About Us",
+          "quote": "The Public Service Commission is a Constitutional Commission established under Article 233(1) of the Constitution.",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "Alberta Job Banks (ALIS)", "url": "https://alis.alberta.ca/look-for-work/find-work/job-search-tools/", "outcome": "not-stated", "fields_not_found": ["languages", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "mixed", "note": "Homepage, job tools and contact pages were read; they state none of the missing facts, and the maintainer named in the footer differs from the recorded parent."},
-    {"name": "Portal del Empleo", "url": "https://www.empleo.gob.mx", "outcome": "partially-verified", "fields_not_found": ["hq_country", "api_status", "partner_program", "ingest_methods"], "method": "mixed", "note": "Homepage, free vacancy page and about page were read; they confirm the SNE as operator and free posting, but state no API, partner program or ingest method."},
-    {"name": "Employment Services of South Africa (ESSA)", "url": "https://essa.labour.gov.za", "outcome": "partially-verified", "fields_not_found": ["hq_country", "parent", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "mixed", "note": "The homepage redirects to the ESSA application page, which has no other text or links, so only the page language was confirmed."},
-    {"name": "Valtiolle.fi", "url": "https://www.valtiolle.fi", "outcome": "partially-verified", "fields_not_found": ["hq_country", "parent", "business_model", "api_status", "partner_program", "ingest_methods"], "method": "mixed", "note": "Homepage is in Finnish and describes itself as the Finnish state job service, but no agency, pricing, API or partner program is stated on the pages read."},
-    {"name": "Public Service Commission of Kenya portal", "url": "https://www.publicservice.go.ke", "outcome": "partially-verified", "fields_not_found": ["hq_country", "business_model", "api_status", "ingest_methods", "languages"], "method": "mixed", "note": "Home, about, jobs, partner and FAQ pages were read; they confirm the Commission as operator and a partnership contact, but state no head office label, fee, API, ingest method or language option."}
+    {
+      "name": "Alberta Job Banks (ALIS)",
+      "url": "https://alis.alberta.ca/look-for-work/find-work/job-search-tools/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "languages",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "mixed",
+      "note": "Homepage, job tools and contact pages were read; they state none of the missing facts, and the maintainer named in the footer differs from the recorded parent."
+    },
+    {
+      "name": "Portal del Empleo",
+      "url": "https://www.empleo.gob.mx",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "mixed",
+      "note": "Homepage, free vacancy page and about page were read; they confirm the SNE as operator and free posting, but state no API, partner program or ingest method."
+    },
+    {
+      "name": "Employment Services of South Africa (ESSA)",
+      "url": "https://essa.labour.gov.za",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "parent",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "mixed",
+      "note": "The homepage redirects to the ESSA application page, which has no other text or links, so only the page language was confirmed."
+    },
+    {
+      "name": "Valtiolle.fi",
+      "url": "https://www.valtiolle.fi",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "parent",
+        "business_model",
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "mixed",
+      "note": "Homepage is in Finnish and describes itself as the Finnish state job service, but no agency, pricing, API or partner program is stated on the pages read."
+    },
+    {
+      "name": "Public Service Commission of Kenya portal",
+      "url": "https://www.publicservice.go.ke",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "business_model",
+        "api_status",
+        "ingest_methods",
+        "languages"
+      ],
+      "method": "mixed",
+      "note": "Home, about, jobs, partner and FAQ pages were read; they confirm the Commission as operator and a partnership contact, but state no head office label, fee, API, ingest method or language option."
+    }
   ],
   "blocked": []
 }

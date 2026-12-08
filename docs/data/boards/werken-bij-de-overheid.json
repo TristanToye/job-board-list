@@ -10,22 +10,24 @@
  "countries_served": [
   "NL"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "nl",
+ "languages_supported": [
+  "nl"
+ ],
  "region": "Europe",
  "niche": "government",
  "segment": "",
- "parent": "",
+ "parent": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
  "business_model": "per post",
  "api_status": "unknown",
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Over deze site says posting costs are per vacancy placement, with no amounts shown. Only government organisations may post. No headquarters, parent, language options or API stated.",
+ "notes": "Over deze site says posting costs are per vacancy placement, with no amounts shown. Only government organisations may post. No headquarters, parent, language options or API stated. Site says: \"Alleen overheidsorganisaties kunnen vacatures en stages plaatsen op deze website.\" Run by the Dutch Ministry of the Interior and Kingdom Relations. Only government bodies may post. Pages read: home, over deze site, contact. No API or partner page was checked.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/werken-bij-de-overheid/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Small",
   "label": "Small",
@@ -44,11 +46,11 @@
  "connections": [],
  "review": {
   "board_id": "werken-bij-de-overheid",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;parent;api_status;partner_program;ingest_methods",
-  "note": "Over deze site states per-vacancy costs without amounts; no headquarters, language options or API stated.",
-  "method": "mixed"
+  "fields_not_found": "hq_country;founded;api_status;partner_program;ingest_methods",
+  "note": "Home, about and contact pages returned HTTP 200; about page names the ministry and per-posting cost; no head office, API or partner page found.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -67,6 +69,30 @@
    "title": "Over deze site",
    "accessed": "2026-11-09",
    "quote": "Gegarandeerd een groot bereik tegen aantrekkelijke kosten per vacatureplaatsing.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "parent",
+   "url": "https://www.werkenbijdeoverheid.nl/over-deze-site",
+   "title": "Over deze site",
+   "accessed": "2026-12-08",
+   "quote": "Werkenbijdeoverheid.nl wordt beheerd en ontwikkeld door het ministerie van Binnenlandse Zaken en Koninkrijksrelaties.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.werkenbijdeoverheid.nl/over-deze-site",
+   "title": "Over deze site",
+   "accessed": "2026-12-08",
+   "quote": "Werkenbijdeoverheid.nl is het startpunt van jouw carrière bij de overheid.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://www.werkenbijdeoverheid.nl/over-deze-site",
+   "title": "Over deze site",
+   "accessed": "2026-12-08",
+   "quote": "Alleen overheidsorganisaties kunnen vacatures en stages plaatsen op deze website.",
    "quote_check": "ok"
   }
  ]

@@ -10,8 +10,10 @@
  "countries_served": [
   "UK"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "en",
+ "languages_supported": [
+  "en"
+ ],
  "region": "Europe",
  "niche": "general",
  "segment": "",
@@ -22,7 +24,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Terms page names the DfE as operator. Homepage is in English and shows no language options. No head office, posting fee, API or ingest method was stated on the pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/find-an-apprenticeship/",
  "indexable": false,
@@ -44,11 +46,11 @@
  "connections": [],
  "review": {
   "board_id": "find-an-apprenticeship",
-  "reviewed": "2026-11-06",
-  "outcome": "not-stated",
-  "fields_not_found": "languages",
-  "note": "Header, footer and body show no language option, including Welsh.",
-  "method": "fetch"
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;business_model;api_status;partner_program;ingest_methods",
+  "note": "Homepage and terms page read; terms state the DfE runs the service, and no HQ, fee, API or ingest method appeared.",
+  "method": "mixed"
  },
  "owners": [],
  "scale": [],
@@ -67,6 +69,14 @@
    "title": "Terms and conditions",
    "accessed": "2026-11-06",
    "quote": "This service is run by the Department for Education (DfE).",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.findapprenticeship.service.gov.uk/",
+   "title": "Homepage",
+   "accessed": "2026-12-08",
+   "quote": "Get an extra £3,000 if you are or have been in care.",
    "quote_check": "ok"
   }
  ]

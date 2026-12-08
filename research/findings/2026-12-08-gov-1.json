@@ -6,57 +6,200 @@
       "name": "jobs.govt.nz",
       "url": "https://jobs.govt.nz/",
       "primary_language": "en",
-      "languages_supported": ["en", "mi"],
+      "languages_supported": [
+        "en",
+        "mi"
+      ],
       "business_model": "free",
       "notes": "About page says most public service agencies can advertise vacancies for free. No API, partner program or head office statement found.",
       "sources": [
-        {"field": "languages", "url": "https://jobs.govt.nz/", "title": "Home", "quote": "Our Public Service works together to make a meaningful difference for New Zealanders"},
-        {"field": "languages", "url": "https://jobs.govt.nz/", "title": "Home (Maori heading)", "quote": "Ka mahi tōpū tā tātou Ratonga Tūmatanui kia whai tikanga ai te noho a ngā tāngata o Aotearoa"},
-        {"field": "business_model", "url": "https://jobs.govt.nz/portal/about.html?v=2020", "title": "About jobs.govt.nz", "quote": "Most New Zealand public service organisations can advertise vacancies for free on jobs.govt.nz."}
+        {
+          "field": "languages",
+          "url": "https://jobs.govt.nz/",
+          "title": "Home",
+          "quote": "Our Public Service works together to make a meaningful difference for New Zealanders",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://jobs.govt.nz/",
+          "title": "Home (Maori heading)",
+          "quote": "Ka mahi tōpū tā tātou Ratonga Tūmatanui kia whai tikanga ai te noho a ngā tāngata o Aotearoa",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://jobs.govt.nz/portal/about.html?v=2020",
+          "title": "About jobs.govt.nz",
+          "quote": "Most New Zealand public service organisations can advertise vacancies for free on jobs.govt.nz.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Actiris",
       "url": "https://www.actiris.brussels",
       "primary_language": "fr",
-      "languages_supported": ["fr", "nl", "en"],
+      "languages_supported": [
+        "fr",
+        "nl",
+        "en"
+      ],
       "partner_program": "yes",
       "partner_url": "https://www.actiris.brussels/fr/partenaires/",
       "ingest_methods": "manual posting",
       "notes": "Employer page describes publishing offers in My Actiris. Partner page describes a partner network. No price, parent or head office statement found.",
       "sources": [
-        {"field": "languages", "url": "https://www.actiris.brussels/fr/citoyens/", "title": "Citoyens (French homepage cookie notice)", "quote": "Actiris utilise des cookies pour améliorer votre expérience en ligne."},
-        {"field": "languages", "url": "https://www.actiris.brussels/nl/burgers/", "title": "Burgers (Dutch homepage cookie notice)", "quote": "Actiris gebruikt cookies voor een betere surfervaring op onze website."},
-        {"field": "languages", "url": "https://www.actiris.brussels/en/citizens/", "title": "Citizens (English homepage cookie notice)", "quote": "Actiris uses cookies to optimise your visit to our web site."},
-        {"field": "partner_program", "url": "https://www.actiris.brussels/fr/partenaires/", "title": "Partenaires", "quote": "En échange, les partenaires ont accès à des avantages intéressants."},
-        {"field": "ingest_methods", "url": "https://www.actiris.brussels/fr/employeurs/", "title": "Employeurs", "quote": "Publiez votre offre d’emploi en quelques clics, recevez automatiquement les profils les plus pertinents et gagnez un temps précieux."}
+        {
+          "field": "languages",
+          "url": "https://www.actiris.brussels/fr/citoyens/",
+          "title": "Citoyens (French homepage cookie notice)",
+          "quote": "Actiris utilise des cookies pour améliorer votre expérience en ligne.",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://www.actiris.brussels/nl/burgers/",
+          "title": "Burgers (Dutch homepage cookie notice)",
+          "quote": "Actiris gebruikt cookies voor een betere surfervaring op onze website.",
+          "check": "ok"
+        },
+        {
+          "field": "languages",
+          "url": "https://www.actiris.brussels/en/citizens/",
+          "title": "Citizens (English homepage cookie notice)",
+          "quote": "Actiris uses cookies to optimise your visit to our web site.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.actiris.brussels/fr/partenaires/",
+          "title": "Partenaires",
+          "quote": "En échange, les partenaires ont accès à des avantages intéressants.",
+          "check": "ok"
+        },
+        {
+          "field": "ingest_methods",
+          "url": "https://www.actiris.brussels/fr/employeurs/",
+          "title": "Employeurs",
+          "quote": "Publiez votre offre d’emploi en quelques clics, recevez automatiquement les profils les plus pertinents et gagnez un temps précieux.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Karirhub (Kemnaker)",
       "url": "https://karirhub.kemnaker.go.id",
       "primary_language": "id",
-      "languages_supported": ["id"],
+      "languages_supported": [
+        "id"
+      ],
       "business_model": "free",
       "ingest_methods": "manual posting",
       "notes": "Employer page says companies register with a SIAPkerja ID account and then upload vacancies. No API, partner or parent sentence found on the board's pages.",
       "sources": [
-        {"field": "languages", "url": "https://karirhub.kemnaker.go.id/", "title": "Homepage", "quote": "Temukan lowongan pekerjaan teratas yang banyak dilamar oleh para pencari kerja."},
-        {"field": "business_model", "url": "https://karirhub.kemnaker.go.id/pemberi-kerja", "title": "Pemberi Kerja (employers)", "quote": "Publikasi lowongan kerja dan temukan talenta muda dengan mesin pencocokan canggih Karirhub secara gratis dan tanpa batas."},
-        {"field": "ingest_methods", "url": "https://karirhub.kemnaker.go.id/pemberi-kerja", "title": "Pemberi Kerja (employers)", "quote": "Setelah berhasil melakukan pendaftaran Anda dapat mulai mengungang lowongan pekerjaan dan melakukan talent match."}
+        {
+          "field": "languages",
+          "url": "https://karirhub.kemnaker.go.id/",
+          "title": "Homepage",
+          "quote": "Temukan lowongan pekerjaan teratas yang banyak dilamar oleh para pencari kerja.",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://karirhub.kemnaker.go.id/pemberi-kerja",
+          "title": "Pemberi Kerja (employers)",
+          "quote": "Publikasi lowongan kerja dan temukan talenta muda dengan mesin pencocokan canggih Karirhub secara gratis dan tanpa batas.",
+          "check": "ok"
+        },
+        {
+          "field": "ingest_methods",
+          "url": "https://karirhub.kemnaker.go.id/pemberi-kerja",
+          "title": "Pemberi Kerja (employers)",
+          "quote": "Setelah berhasil melakukan pendaftaran Anda dapat mulai mengungang lowongan pekerjaan dan melakukan talent match.",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "jobs.govt.nz", "url": "https://jobs.govt.nz/", "outcome": "partially-verified", "fields_not_found": ["hq_country", "api_status", "ingest_methods", "partner_program", "founded"], "method": "browser", "note": "Home and about pages state free advertising for agencies and bilingual labels; contact and about pages show no API, partner or head office statement."},
-    {"name": "Actiris", "url": "https://www.actiris.brussels", "outcome": "partially-verified", "fields_not_found": ["hq_country", "parent", "business_model", "api_status", "founded"], "method": "browser", "note": "Home, employer, partner and about pages state languages, posting in My Actiris and partner benefits; no price, parent or head office statement found."},
-    {"name": "Karirhub (Kemnaker)", "url": "https://karirhub.kemnaker.go.id", "outcome": "partially-verified", "fields_not_found": ["hq_country", "parent", "api_status", "partner_program", "founded"], "method": "browser", "note": "Homepage and employer page state free posting and vacancy upload; the footer names Kementerian Ketenagakerjaan RI but no quotable parent sentence was found."},
-    {"name": "jobtechdev.se (JobTech)", "url": "https://jobtechdev.se", "outcome": "unreachable", "fields_not_found": [], "method": "mixed", "note": "Browser reader failed with ERR_TUNNEL_CONNECTION_FAILED and the fetch tool could not resolve the host (ENOTFOUND)."},
-    {"name": "publicjobs.ie", "url": "https://publicjobs.ie", "outcome": "blocked", "fields_not_found": [], "method": "mixed", "note": "Browser reader returned HTTP 403 with a Web Page Blocked notice; the fetch tool returned only a summary with no quotable operator, pricing or API statement."},
-    {"name": "Bolsa Nacional de Empleo (BNE)", "url": "https://www.bne.cl", "outcome": "blocked", "fields_not_found": [], "method": "mixed", "note": "Browser reader returned HTTP 403 Forbidden from an Azure gateway; the fetch tool returned only a summary with no quotable operator, pricing or API statement."}
+    {
+      "name": "jobs.govt.nz",
+      "url": "https://jobs.govt.nz/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "api_status",
+        "ingest_methods",
+        "partner_program",
+        "founded"
+      ],
+      "method": "browser",
+      "note": "Home and about pages state free advertising for agencies and bilingual labels; contact and about pages show no API, partner or head office statement."
+    },
+    {
+      "name": "Actiris",
+      "url": "https://www.actiris.brussels",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "parent",
+        "business_model",
+        "api_status",
+        "founded"
+      ],
+      "method": "browser",
+      "note": "Home, employer, partner and about pages state languages, posting in My Actiris and partner benefits; no price, parent or head office statement found."
+    },
+    {
+      "name": "Karirhub (Kemnaker)",
+      "url": "https://karirhub.kemnaker.go.id",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "parent",
+        "api_status",
+        "partner_program",
+        "founded"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer page state free posting and vacancy upload; the footer names Kementerian Ketenagakerjaan RI but no quotable parent sentence was found."
+    },
+    {
+      "name": "jobtechdev.se (JobTech)",
+      "url": "https://jobtechdev.se",
+      "outcome": "unreachable",
+      "fields_not_found": [],
+      "method": "mixed",
+      "note": "Browser reader failed with ERR_TUNNEL_CONNECTION_FAILED and the fetch tool could not resolve the host (ENOTFOUND)."
+    },
+    {
+      "name": "publicjobs.ie",
+      "url": "https://publicjobs.ie",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "mixed",
+      "note": "Browser reader returned HTTP 403 with a Web Page Blocked notice; the fetch tool returned only a summary with no quotable operator, pricing or API statement."
+    },
+    {
+      "name": "Bolsa Nacional de Empleo (BNE)",
+      "url": "https://www.bne.cl",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "mixed",
+      "note": "Browser reader returned HTTP 403 Forbidden from an Azure gateway; the fetch tool returned only a summary with no quotable operator, pricing or API statement."
+    }
   ],
   "blocked": [
-    {"name": "publicjobs.ie", "url": "https://publicjobs.ie", "reason": "HTTP 403 Web Page Blocked in browser reader"},
-    {"name": "Bolsa Nacional de Empleo (BNE)", "url": "https://www.bne.cl", "reason": "HTTP 403 Forbidden in browser reader"}
+    {
+      "name": "publicjobs.ie",
+      "url": "https://publicjobs.ie",
+      "reason": "HTTP 403 Web Page Blocked in browser reader"
+    },
+    {
+      "name": "Bolsa Nacional de Empleo (BNE)",
+      "url": "https://www.bne.cl",
+      "reason": "HTTP 403 Forbidden in browser reader"
+    }
   ]
 }

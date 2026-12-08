@@ -10,22 +10,25 @@
  "countries_served": [
   "MY"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "en",
+ "languages_supported": [
+  "en",
+  "ms"
+ ],
  "region": "SEA",
  "niche": "general",
  "segment": "",
- "parent": "",
- "business_model": "",
+ "parent": "PERKESO",
+ "business_model": "free",
  "api_status": "unknown",
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Portal was developed by the Ministry of Human Resources and is run by PERKESO. Employer posting is stated as free. The employer pages do not say how vacancies are entered, so ingest_methods is not set. No head office address is labelled on the pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/myfuturejobs/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Small",
   "label": "Small",
@@ -35,6 +38,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "free-to-post",
   "general",
   "government-operated",
   "government-service",
@@ -42,7 +46,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "myfuturejobs",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;api_status;partner_program;ingest_methods",
+  "note": "About Us page states PERKESO runs the portal and employers can advertise for free; no head office, API, partner or ingest statement was found on the pages read.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -52,6 +63,38 @@
    "title": "MYFutureJobs homepage",
    "accessed": "2026-11-09",
    "quote": "Your Career Starts Here",
+   "quote_check": "ok"
+  },
+  {
+   "field": "parent",
+   "url": "https://myfuturejobs.gov.my/about-us/",
+   "title": "About Us",
+   "accessed": "2026-12-08",
+   "quote": "As moving forward in 2020 MYFutureJobs was single-handled by PERKESO and proclaimed as the National Employment Services Provider’s role.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://myfuturejobs.gov.my/about-us/",
+   "title": "About Us",
+   "accessed": "2026-12-08",
+   "quote": "Advertise job vacancies, locate future workers with MYFutureJobs’ job match indicator, receive applicant matches through email, and manage interviews for free.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://myfuturejobs.gov.my/about-us/",
+   "title": "About Us",
+   "accessed": "2026-12-08",
+   "quote": "To secure the accuracy of the match, we also provided free career counsellor services and assistance from the officers to the job seeker.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://myfuturejobs.gov.my/bm/laman-utama-pencari-kerja/",
+   "title": "BM homepage",
+   "accessed": "2026-12-08",
+   "quote": "Perkhidmatan sokongan percuma untuk semua pencari kerja.",
    "quote_check": "ok"
   }
  ]

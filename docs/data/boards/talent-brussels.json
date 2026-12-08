@@ -10,8 +10,11 @@
  "countries_served": [
   "BE"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "fr",
+ "languages_supported": [
+  "fr",
+  "nl"
+ ],
  "region": "Europe",
  "niche": "public-sector",
  "segment": "",
@@ -22,7 +25,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Publisher is talent.brussels, described as a public authority. The legal page gives an operating seat (Siège d'exploitation) in Brussels, which is not labelled as head office, so hq_country is not set. The parent and founding sentence on the About page is longer than the 25-word quote limit, so parent and founded are not set. The My Talent link leads to a Cornerstone careers site; no ingest method",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/talent-brussels/",
  "indexable": false,
@@ -41,7 +44,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "talent-brussels",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+  "note": "Legal page states the publisher and French text, Dutch homepage confirms NL; employer and partner pages state no fee, API or integration terms, and the operating seat is not labelled head office.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -51,6 +61,22 @@
    "title": "talent.brussels homepage",
    "accessed": "2026-11-09",
    "quote": "Trouvez un emploi porteur de sens au service de la Région de Bruxelles-Capitale",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.talent.brussels/fr/candidats/mentions-legales-8625",
+   "title": "Mentions légales",
+   "accessed": "2026-12-08",
+   "quote": "En accédant et en utilisant le site web, vous acceptez expressément les conditions générales suivantes.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://www.talent.brussels/nl",
+   "title": "Dutch homepage",
+   "accessed": "2026-12-08",
+   "quote": "Een zinvolle job vinden ten dienste van het Brussels Hoofdstedelijk Gewest",
    "quote_check": "ok"
   }
  ]

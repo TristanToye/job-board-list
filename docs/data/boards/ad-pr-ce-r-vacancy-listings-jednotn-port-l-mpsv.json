@@ -10,8 +10,10 @@
  "countries_served": [
   "CZ"
  ],
- "primary_language": "",
- "languages_supported": [],
+ "primary_language": "cs",
+ "languages_supported": [
+  "cs"
+ ],
  "region": "Europe",
  "niche": "general",
  "segment": "",
@@ -22,7 +24,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Only Czech is offered on this page. The service body text did not appear in the browser reader output, so the operating office could not be quoted and parent is omitted. The footer names Digitální a informační agentura as the portal provider, not the vacancy service. No fee, API or ingest method was quoted.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/ad-pr-ce-r-vacancy-listings-jednotn-port-l-mpsv/",
  "indexable": false,
@@ -42,7 +44,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "ad-pr-ce-r-vacancy-listings-jednotn-port-l-mpsv",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+  "note": "Service page read in fetch and browser reader; body text did not render in the browser reader, so only the Czech-only interface and footer were quoted.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -52,6 +61,14 @@
    "title": "Zveřejnění volných pracovních míst úřadem (portal.gov.cz)",
    "accessed": "2026-11-09",
    "quote": "Úřad práce ČR zveřejňuje volná pracovní místa (dále jen \"VPM\" na Jednotném portálu Ministerstva práce a sociálních věcí).",
+   "quote_check": "ok"
+  },
+  {
+   "field": "languages",
+   "url": "https://portal.gov.cz/sluzby-vs/zverejneni-volnych-pracovnich-mist-uradem-S14470",
+   "title": "Page footer",
+   "accessed": "2026-12-08",
+   "quote": "Informace jsou poskytovány v souladu se zákonem č. 106/1999 Sb., o svobodném přístupu k informacích.",
    "quote_check": "ok"
   }
  ]

@@ -25,7 +25,7 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Job portal listing jobs from employers in Ras Al Khaimah. The language menu offers English (United Kingdom) and Arabic. No employer pricing, API, parent company or ingest method stated on the home and contact pages read.",
+ "notes": "Job portal listing jobs from employers in Ras Al Khaimah. The language menu offers English (United Kingdom) and Arabic. No employer pricing, API, parent company or ingest method stated on the home and contact pages read. Job board with English and Arabic interfaces. Operator, pricing, API and ingest method not stated on the pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/ras-al-khaimah-careers/",
  "indexable": false,
@@ -46,10 +46,10 @@
  "connections": [],
  "review": {
   "board_id": "ras-al-khaimah-careers",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;business_model;api_status;partner_program;ingest_methods",
-  "note": "Home and contact pages read in the browser reader; the page states no employer terms, API or parent company.",
+  "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
+  "note": "Home, contact and Arabic home pages returned HTTP 200 and state the two languages; no operator statement, pricing or API found.",
   "method": "browser"
  },
  "owners": [],
