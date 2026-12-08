@@ -1,0 +1,203 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "ADP Recruiting Management",
+      "url": "https://www.adp.com",
+      "api_status": "public-key",
+      "api_docs_url": "https://www.adp.com/what-we-offer/integrations/api-central",
+      "partner_program": "yes",
+      "partner_url": "https://www.adp.com/what-we-offer/marketplace",
+      "ingest_methods": [
+        "API"
+      ],
+      "notes": "API Central covers ADP platform APIs and can be bought online and activated within minutes. The ADP Marketplace takes partner applications. API Central is listed on the ADP site, not only on the Recruiting Management page.",
+      "sources": [
+        {
+          "field": "api_status",
+          "url": "https://www.adp.com/what-we-offer/integrations/api-central",
+          "title": "ADP API Central",
+          "quote": "Rapid access to APIs: API Central can be purchased online and digitally activated within minutes."
+        },
+        {
+          "field": "api_status",
+          "url": "https://www.adp.com/what-we-offer/integrations/api-central",
+          "title": "ADP API Central",
+          "quote": "Immediately after activation, developers can create integration projects and security certificates and add development team members."
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.adp.com/what-we-offer/marketplace",
+          "title": "ADP Marketplace",
+          "quote": "Apply to become an ADP Marketplace partner to reach new clients and help current clients get more value from your product."
+        },
+        {
+          "field": "ingest_methods",
+          "url": "https://www.adp.com/what-we-offer/integrations/api-central",
+          "title": "ADP API Central",
+          "quote": "With API Central, developers can instantly access ADP APIs and resources to initiate and orchestrate integration projects."
+        }
+      ]
+    },
+    {
+      "name": "Gupy",
+      "url": "https://www.gupy.io/",
+      "partner_program": "yes",
+      "partner_url": "https://info.gupy.io/programa-de-parcerias",
+      "notes": "The partner page recruits partners for referral, resale, marketplace and strategic partnership models, paid by commission. No developer or API page was found in the homepage links.",
+      "sources": [
+        {
+          "field": "partner_program",
+          "url": "https://info.gupy.io/programa-de-parcerias",
+          "title": "Programa de Parcerias",
+          "quote": "Indicação, revenda, marketplace ou parceria estratégica: escolha o modelo ideal e cresça junto com a maior HR Tech do Brasil."
+        },
+        {
+          "field": "partner_program",
+          "url": "https://info.gupy.io/programa-de-parcerias",
+          "title": "Programa de Parcerias",
+          "quote": "Aumente seu faturamento e receba comissões por cada negócio fechado."
+        }
+      ]
+    },
+    {
+      "name": "JobDiva",
+      "url": "https://www.jobdiva.com",
+      "api_status": "partner-only",
+      "partner_program": "yes",
+      "partner_url": "https://www.jobdiva.com/recruiting-software-third-party-integrations",
+      "notes": "The integrations page says approved partners get a sandbox to build and test integrations. The public API documentation was not read.",
+      "sources": [
+        {
+          "field": "api_status",
+          "url": "https://www.jobdiva.com/recruiting-software-third-party-integrations",
+          "title": "Recruiting Software Third Party Integrations",
+          "quote": "Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system."
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.jobdiva.com/recruiting-software-third-party-integrations",
+          "title": "Recruiting Software Third Party Integrations",
+          "quote": "Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system."
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "name": "ADP Recruiting Management",
+      "url": "https://www.adp.com",
+      "outcome": "verified",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "API Central and Marketplace pages state how to get API access and how to apply as a partner."
+    },
+    {
+      "name": "Gupy",
+      "url": "https://www.gupy.io/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner page states the commission-based partner models; no API or developer page found on the homepage."
+    },
+    {
+      "name": "Enhancv",
+      "url": "https://enhancv.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and AI job board page state no API, partner or feed access."
+    },
+    {
+      "name": "National Career Service",
+      "url": "https://www.ncs.gov.in",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer job posting page state no API, partner or feed access."
+    },
+    {
+      "name": "JobDiva",
+      "url": "https://www.jobdiva.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Integrations page states partner-only sandbox access; public API documentation was not read."
+    },
+    {
+      "name": "Rozee.pk",
+      "url": "http://www.rozee.pk/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, employer hiring page and FAQ state no API, partner or feed access."
+    },
+    {
+      "name": "Gradireland",
+      "url": "https://gradireland.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer page state no API, partner or feed access."
+    },
+    {
+      "name": "Workeer",
+      "url": "https://workeer.de/de",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer page state no API, partner or feed access."
+    },
+    {
+      "name": "Gezondheidszorgbanen.nl",
+      "url": "https://www.gezondheidszorgbanen.nl",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, employers and contact pages state no API, partner or feed access."
+    },
+    {
+      "name": "Empleo Leon (Chambamodulo)",
+      "url": "https://empleo.leon.gob.mx",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, employer registration and contact pages state no API, partner or feed access."
+    }
+  ],
+  "blocked": []
+}

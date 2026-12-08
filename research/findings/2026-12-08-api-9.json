@@ -1,0 +1,252 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Idealist",
+      "url": "https://www.idealist.org",
+      "api_status": "on-request",
+      "api_docs_url": "https://www.idealist.org/en/open-network-api",
+      "partner_program": "yes",
+      "partner_url": "https://www.idealist.org/csr-services",
+      "notes": "Open Network API page directs integrators to an inquiry form; developer docs are hosted on a sandbox subdomain and were not opened.",
+      "sources": [
+        {
+          "field": "api_status",
+          "url": "https://www.idealist.org/csr-services",
+          "title": "CSR partners page",
+          "quote": "Contact us to explore which of our trusted collaborators can support your impact goals."
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.idealist.org/csr-services",
+          "title": "CSR partners page",
+          "quote": "Explore our curated network of partners who share our mission of connecting people and organizations to opportunities for good."
+        }
+      ]
+    },
+    {
+      "name": "eRecruiter",
+      "url": "https://erecruiter.pl",
+      "api_status": "on-request",
+      "partner_program": "yes",
+      "partner_url": "https://erecruiter.pl/oferta/",
+      "notes": "Offer page says the system integrates with other HR tools via API; the stated route to details is through the account manager. No API docs page was found.",
+      "sources": [
+        {
+          "field": "api_status",
+          "url": "https://erecruiter.pl/oferta/",
+          "title": "Offer page, marketplace tools",
+          "quote": "Po wejściu w wizytówkę wybranego narzędzia, kliknij buton „zapytaj o szczegóły”, aby dowiedzieć się o nim więcej od swojego opiekuna eRecruiter."
+        },
+        {
+          "field": "partner_program",
+          "url": "https://erecruiter.pl/oferta/",
+          "title": "Offer page, HR Marketplace",
+          "quote": "Tworzysz technologię i chciałbyś zostać Partnerem eRecruiter HR Marketplace?"
+        }
+      ]
+    },
+    {
+      "name": "bdjobs.com",
+      "url": "https://bdjobs.com",
+      "ingest_methods": [
+        "manual posting"
+      ],
+      "notes": "Employers post jobs through the recruiter portal; no API, feed or partner program page was found.",
+      "sources": [
+        {
+          "field": "ingest_methods",
+          "url": "https://recruiter.bdjobs.com/RecruiterAccount/faq",
+          "title": "Recruiter FAQ, job posting",
+          "quote": "Post jobs and reach the right candidates fast."
+        }
+      ]
+    },
+    {
+      "name": "Japan Dev",
+      "url": "https://japan-dev.com",
+      "ingest_methods": [
+        "ATS integration"
+      ],
+      "notes": "Employer page says job listings can be imported from the employer's ATS; no public API or partner program was found.",
+      "sources": [
+        {
+          "field": "ingest_methods",
+          "url": "https://japan-dev.com/hire?fLang=jp",
+          "title": "Employer page, ATS integration",
+          "quote": "ATS（人事管理）システムに直接連携いたします。"
+        }
+      ]
+    },
+    {
+      "name": "The Wheel",
+      "url": "https://www.wheel.ie",
+      "ingest_methods": [
+        "manual posting"
+      ],
+      "notes": "Jobs board offers free posting for members only; no API or feed was found on the jobs board page.",
+      "sources": [
+        {
+          "field": "ingest_methods",
+          "url": "https://www.wheel.ie/jobs-board/",
+          "title": "Jobs board",
+          "quote": "Post a job for free (only for members of The Wheel)."
+        }
+      ]
+    },
+    {
+      "name": "Jobstoday Ltd.",
+      "url": "https://www.jobstoday.world",
+      "ingest_methods": [
+        "XML feed",
+        "ATS integration"
+      ],
+      "notes": "For-employers page describes XML feed and ATS integrations, and a Harvest API with no stated access route. No access route for the API was stated.",
+      "sources": [
+        {
+          "field": "ingest_methods",
+          "url": "https://www.jobstoday.world/en/for-employers/",
+          "title": "For employers page, XML feed",
+          "quote": "Import and update your jobs instantly via XML feed, no manual effort needed."
+        },
+        {
+          "field": "ingest_methods",
+          "url": "https://www.jobstoday.world/en/for-employers/",
+          "title": "For employers page, integrations",
+          "quote": "ATS sync, candidate & job data, real-time pipeline updates."
+        }
+      ]
+    },
+    {
+      "name": "Karirhub (Kemnaker)",
+      "url": "https://karirhub.kemnaker.go.id",
+      "ingest_methods": [
+        "manual posting"
+      ],
+      "notes": "Employers post vacancies after registering on the portal; no API, feed or partner page was found.",
+      "sources": [
+        {
+          "field": "ingest_methods",
+          "url": "https://karirhub.kemnaker.go.id/pemberi-kerja",
+          "title": "Employer page",
+          "quote": "Setelah berhasil melakukan pendaftaran Anda dapat mulai mengungang lowongan pekerjaan dan melakukan talent match."
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Idealist",
+      "url": "https://www.idealist.org",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, Open Network API page and CSR partners page read; API docs are on a sandbox subdomain and were not opened."
+    },
+    {
+      "name": "Hellowork",
+      "url": "https://www.hellowork.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage read in the browser reader; no API, developer or partner link was found and the recruiter link had no href."
+    },
+    {
+      "name": "eRecruiter",
+      "url": "https://erecruiter.pl",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and offer page read; offer page describes API integration and an HR Marketplace partner route."
+    },
+    {
+      "name": "bdjobs.com",
+      "url": "https://bdjobs.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Homepage, recruiter homepage, recruiter FAQ and service packages read; no API or partner program stated."
+    },
+    {
+      "name": "Meteojob",
+      "url": "https://www.meteojob.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage read in the browser reader; recruiter link had no href and no API or partner page was linked."
+    },
+    {
+      "name": "Japan Dev",
+      "url": "https://japan-dev.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer page read; employer page states ATS integration but no API or partner program."
+    },
+    {
+      "name": "Empregos.com.br",
+      "url": "https://www.empregos.com.br",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer page read; no API, feed or partner program is stated."
+    },
+    {
+      "name": "The Wheel",
+      "url": "https://www.wheel.ie",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Homepage and jobs board page read; free posting for members is stated, no API or feed."
+    },
+    {
+      "name": "Jobstoday Ltd.",
+      "url": "https://www.jobstoday.world",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Homepage, for-employers and recruiter pro pages read; XML feed and ATS integrations stated, Harvest API access route not stated."
+    },
+    {
+      "name": "Karirhub (Kemnaker)",
+      "url": "https://karirhub.kemnaker.go.id",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer page read; posting after registration is stated, no API or partner page."
+    }
+  ],
+  "blocked": []
+}
