@@ -1,0 +1,102 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Coresignal",
+      "url": "https://coresignal.com",
+      "founded": "2016",
+      "business_model": "free trial, then monthly subscription plans from $49",
+      "api_status": "public-key",
+      "api_docs_url": "https://docs.coresignal.com/",
+      "notes": "Multi-source company, employee and jobs data; job listings can be delivered via API, flat files to S3 or Snowflake tables.",
+      "sources": [
+        {"field": "existence", "url": "https://coresignal.com/about-us/", "title": "About us", "quote": "Founded in 2016, Coresignal now employs over 80 technology specialists."},
+        {"field": "business_model", "url": "https://coresignal.com/integrations/", "title": "Integrations", "quote": "Plans start at $49 per month"},
+        {"field": "business_model", "url": "https://coresignal.com/pricing/", "title": "Pricing", "quote": "Pay for what you need, scale when you're ready."},
+        {"field": "api_status", "url": "https://docs.coresignal.com/api-introduction/authorization", "title": "Authorization", "quote": "You can get the API Key from Coresignal's self-service platform."},
+        {"field": "note", "url": "https://coresignal.com/", "title": "Homepage", "quote": "Deduplicated active and historical job listings from multiple sources for HR tech, sales tech, and market research"},
+        {"field": "note", "url": "https://coresignal.com/integrations/", "title": "Integrations", "quote": "Query fresh company, employee, and jobs data as native Snowflake tables."}
+      ]
+    },
+    {
+      "name": "TheirStack",
+      "url": "https://theirstack.com",
+      "founded": "2021",
+      "business_model": "free plan, then credit-based subscription plans",
+      "api_status": "public-key",
+      "api_docs_url": "https://theirstack.com/en/docs/api-reference",
+      "notes": "Claims to read 287M+ job posts; API, webhooks and MCP access; exports capped at 200 jobs per company.",
+      "sources": [
+        {"field": "existence", "url": "https://theirstack.com/en/about-us.md", "title": "About us", "quote": "TheirStack was born in 2021 from the work of its founding partners, Xoel López and Christian Palou."},
+        {"field": "business_model", "url": "https://theirstack.com/en/pricing", "title": "Pricing", "quote": "One credit type for everything: app, API, webhooks and MCP."},
+        {"field": "business_model", "url": "https://theirstack.com/en/pricing", "title": "Pricing", "quote": "Estimate how many records you need every month and we'll point you at the right plan."},
+        {"field": "api_status", "url": "https://theirstack.com/en/docs/api-reference/authentication.md", "title": "Authentication", "quote": "Copy your API key and store it somewhere safe."},
+        {"field": "note", "url": "https://theirstack.com/en", "title": "Homepage", "quote": "TheirStack reads 287M+ of them and turns them into data you can act on."},
+        {"field": "note", "url": "https://theirstack.com/en/pricing", "title": "Pricing", "quote": "Each export is capped at 200 jobs per company."}
+      ]
+    },
+    {
+      "name": "Techmap",
+      "url": "https://techmap.io",
+      "hq_country": "DE",
+      "business_model": "free tier, then pay per job and per-country feeds and datasets",
+      "api_status": "public-key",
+      "api_docs_url": "https://jobdatafeeds.com/job-api",
+      "notes": "Job posting API covers 270+ sources in 250 countries and territories; bulk files are re-exported hourly.",
+      "sources": [
+        {"field": "existence", "url": "https://techmap.io/about-us", "title": "About us", "quote": "Our headquarters is located in Germany's IT-Metropole Karlsruhe in the South-West of Germany"},
+        {"field": "business_model", "url": "https://jobdatafeeds.com/pricing", "title": "Data pricing", "quote": "Start small, scale fast - use only what you need and pay by the job, or bundle coverage by country."},
+        {"field": "business_model", "url": "https://jobdatafeeds.com/job-api", "title": "Job Posting API", "quote": "Less than $1 per 1,000 jobs, billed through RapidAPI's monthly plans:"},
+        {"field": "api_status", "url": "https://jobdatafeeds.com/job-api", "title": "Job Posting API", "quote": "No sales call - start with the free tier that fits how you want to use the data."},
+        {"field": "note", "url": "https://jobdatafeeds.com/job-api", "title": "Job Posting API", "quote": "Real-time API access to 270+ job sources across 250 countries and territories (incl. Remote)."},
+        {"field": "note", "url": "https://jobdatafeeds.com/job-api", "title": "Job Posting API", "quote": "Bulk data files for the datafeeds and dataset products are re-exported from that same index hourly."}
+      ]
+    },
+    {
+      "name": "JobsPikr",
+      "url": "https://www.jobspikr.com",
+      "founded": "2017",
+      "parent": "PromptCloud",
+      "business_model": "subscription plans with a bespoke enterprise plan",
+      "notes": "Job signals from 100+ countries and 70K+ sources; search results delivered as JSON or XML. Page says the product was launched in 2017.",
+      "sources": [
+        {"field": "existence", "url": "https://www.jobspikr.com/about-us/", "title": "About us", "quote": "JobsPikr was launched in 2017 with its powerful search competency to search data for specific job listings"},
+        {"field": "parent", "url": "https://www.jobspikr.com/about-us/", "title": "About us", "quote": "One of the pioneers of Data-as-a-Service, PromptCloud is the parent company of JobsPikr"},
+        {"field": "business_model", "url": "https://www.jobspikr.com/jobspikr-data-pricing/", "title": "Data pricing", "quote": "Kickstart your business with our affordable Plan."},
+        {"field": "business_model", "url": "https://www.jobspikr.com/jobspikr-data-pricing/", "title": "Data pricing", "quote": "Tailored to meet the demands of large enterprises and organizations with complex job data requirements."},
+        {"field": "note", "url": "https://www.jobspikr.com/", "title": "Homepage", "quote": "Job signals from 100+ countries and 70K+ sources, refreshed daily."},
+        {"field": "note", "url": "https://www.jobspikr.com/jobspikr-api/", "title": "JobsPikr API", "quote": "Search results are delivered in JSON or XML format, facilitating easy integration and display in your application."}
+      ]
+    },
+    {
+      "name": "Apify",
+      "url": "https://apify.com",
+      "business_model": "free plan, then monthly plans from $19 with pay-as-you-go usage",
+      "api_status": "public-key",
+      "api_docs_url": "https://docs.apify.com/api/v2",
+      "partner_program": "yes",
+      "partner_url": "https://apify.com/partners",
+      "notes": "Marketplace of ready-to-run scraping tools (Actors) with REST API access; partner program for developers and integrators.",
+      "sources": [
+        {"field": "business_model", "url": "https://apify.com/pricing", "title": "Pricing", "quote": "Every Actor in Apify Store uses one of these pricing models."},
+        {"field": "business_model", "url": "https://apify.com/pricing", "title": "Pricing", "quote": "Enjoy $500 worth of free usage to build your own Actors and AI agents along with other benefits for 6 months."},
+        {"field": "api_status", "url": "https://docs.apify.com/platform/integrations/api", "title": "API integration", "quote": "To access the Apify API in your integrations, you need to authenticate using your secret API token."},
+        {"field": "api_status", "url": "https://docs.apify.com/platform/integrations/api", "title": "API integration", "quote": "To create a token, set its expiration, rotate it, or limit its permissions, see API tokens."},
+        {"field": "api_status", "url": "https://docs.apify.com/platform/integrations/api", "title": "API integration", "quote": "All aspects of the Apify platform can be controlled via a REST API, which is described in detail in the API Reference."},
+        {"field": "partner_program", "url": "https://apify.com/partners", "title": "Apify partners", "quote": "Interested in becoming an Apify partner?"},
+        {"field": "partner_program", "url": "https://apify.com/partners", "title": "Apify partners", "quote": "Integration partners work with us to build reliable connections between their tools and the Apify platform."},
+        {"field": "note", "url": "https://apify.com", "title": "Homepage", "quote": "Apify is the largest marketplace of trusted tools for AI."}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "Coresignal", "url": "https://coresignal.com", "outcome": "partially-verified", "fields_not_found": ["hq_country", "parent", "languages", "partner_program"], "method": "mixed", "note": "Pages state founding year, plans and API key access but no headquarters, parent company or language options."},
+    {"name": "TheirStack", "url": "https://theirstack.com", "outcome": "partially-verified", "fields_not_found": ["hq_country", "parent", "languages", "partner_program"], "method": "mixed", "note": "Pages state founding year, credit-based plans and API key access but no headquarters, parent company or language options."},
+    {"name": "Techmap", "url": "https://techmap.io", "outcome": "partially-verified", "fields_not_found": ["founded", "parent", "languages"], "method": "mixed", "note": "Imprint and about pages state a German headquarters; pricing and API pages state access terms; no founding year or parent named."},
+    {"name": "JobsPikr", "url": "https://www.jobspikr.com", "outcome": "partially-verified", "fields_not_found": ["hq_country", "languages", "api_status", "partner_program"], "method": "mixed", "note": "About page names parent company and launch year; contact page lists an address without a headquarters label."},
+    {"name": "Apify", "url": "https://apify.com", "outcome": "partially-verified", "fields_not_found": ["hq_country", "founded", "parent", "languages"], "method": "mixed", "note": "Pricing, API and partner pages state access terms; about page gives Founded in 2015, too short to quote as a sentence."},
+    {"name": "Bright Data", "url": "https://brightdata.com", "outcome": "blocked", "fields_not_found": [], "method": "mixed", "note": "Headless browser reader returned blocked: true, so no facts were recorded."}
+  ],
+  "blocked": [{"name": "Bright Data", "url": "https://brightdata.com", "reason": "Headless browser reader reported blocked: true"}]
+}
