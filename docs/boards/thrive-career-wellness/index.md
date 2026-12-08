@@ -11,7 +11,7 @@ Thrive Career Wellness is an outplacement firm based in Canada, focused on outpl
 - Partner program: yes
 - Prominence: Not in top 1M
 - Tags: Outplacement, Partner program
-- Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: owner, founding year, languages, pricing and business model, API access, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -11,7 +11,7 @@ Kleinanzeigen is a job board. It was founded in 2009.
 - Partner program: unknown
 - Prominence: Site-wide
 - Tags: Free to post, Job board, Subscription
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters, partner program.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in, languages.
 - Data status: partly verified against its own site
 
 ## Quick answers

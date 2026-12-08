@@ -11,7 +11,7 @@ apna is a job board based in India, focused on blue-collar/gig.
 - Partner program: unknown
 - Prominence: #218,451 globally, tier Small
 - Tags: Freemium, Job board, Pay per click, Trades and labour
-- Review: Reviewed 2026-11-09. The board's own pages were read, but they do not state: headquarters, owner, languages, pricing and business model, API access, partner program, how jobs get in.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

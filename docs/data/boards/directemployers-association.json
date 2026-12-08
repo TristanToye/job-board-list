@@ -116,11 +116,11 @@
  ],
  "review": {
   "board_id": "directemployers-association",
-  "reviewed": "2026-11-12",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;api_status;ingest_methods",
-  "note": "Homepage and partnerships page state membership pricing stance, partner program and VEVRAA compliance offers; no headquarters address or API stated.",
-  "method": "mixed"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partnerships page confirmed; no API, XML feed or developer documentation was found, and the become-a-partner page is a form.",
+  "method": "fetch"
  },
  "owners": [],
  "scale": [],
@@ -187,6 +187,14 @@
    "title": "OFCCP Compliance Professional • DirectEmployers Association",
    "accessed": "2026-11-20",
    "quote": "Recruitment partners & applicant tracking systems",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://directemployers.org/become-a-partner/",
+   "title": "Become a partner page",
+   "accessed": "2026-12-08",
+   "quote": "Fill out the form and someone from our partnerships team will review your request.",
    "quote_check": "ok"
   }
  ]

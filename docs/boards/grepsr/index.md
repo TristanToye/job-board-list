@@ -11,7 +11,7 @@ Grepsr is a job data provider, focused on managed web scraping service with jobs
 - Partner program: yes
 - Prominence: Not in top 1M
 - Tags: Partner program
-- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: headquarters, founding year, owner, languages.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -1,9 +1,9 @@
 # Partner program
 
-Has a partner or integration program. 130 entries in the directory.
+Has a partner or integration program. 132 entries in the directory.
 
 - [Indeed](https://jobboardlist.com/boards/indeed/): aggregator+board, Partner-only API
-- [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats
+- [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats, Self-serve API key
 - [Monster](https://jobboardlist.com/boards/monster/): board, Partner-only API
 - [Jooble](https://jobboardlist.com/boards/jooble/): aggregator, API key on request
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
@@ -38,7 +38,7 @@ Has a partner or integration program. 130 entries in the directory.
 - [Talent.com](https://jobboardlist.com/boards/talent-com/): aggregator, Partner-only API
 - [Cornerstone OnDemand](https://jobboardlist.com/boards/cornerstone-ondemand/): ats
 - [SAP SuccessFactors Recruiting](https://jobboardlist.com/boards/successfactors/): ats, Self-serve API key
-- [ApplicantPro](https://jobboardlist.com/boards/applicantpro/): ats
+- [ApplicantPro](https://jobboardlist.com/boards/applicantpro/): ats, API key on request
 - [Eightfold AI](https://jobboardlist.com/boards/eightfold-ai/): hr-tech
 - [Greenhouse](https://jobboardlist.com/boards/greenhouse/): ats, Open API (no key)
 - [JobStreet](https://jobboardlist.com/boards/jobstreet/): board, Partner-only API
@@ -53,6 +53,7 @@ Has a partner or integration program. 130 entries in the directory.
 - [CV-Library](https://jobboardlist.com/boards/cv-library/): board, Partner-only API
 - [Checkr](https://jobboardlist.com/boards/checkr/): hr-tech, API key on request
 - [Employment Hero](https://jobboardlist.com/boards/employment-hero/): hr-tech
+- [eRecruiter](https://jobboardlist.com/boards/erecruiter/): multiposting
 - [jobs.ch](https://jobboardlist.com/boards/jobs-ch/): board, Partner-only API
 - [ClearCompany](https://jobboardlist.com/boards/clearcompany/): ats
 - [Rezi](https://jobboardlist.com/boards/rezi/): career-services, Self-serve API key
@@ -70,17 +71,16 @@ Has a partner or integration program. 130 entries in the directory.
 - [Jobware](https://jobboardlist.com/boards/jobware/): board
 - [Jobindex](https://jobboardlist.com/boards/jobindex/): board, Partner-only API
 - [Lemon.io](https://jobboardlist.com/boards/lemon-io/): freelance-platform
+- [JobAdder](https://jobboardlist.com/boards/jobadder/): ats, API key on request
 - [Codility](https://jobboardlist.com/boards/codility/): hr-tech, API key on request
 - [Careerminds](https://jobboardlist.com/boards/careerminds/): outplacement
-- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech
+- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech, API key on request
 - [Bizneo HR](https://jobboardlist.com/boards/bizneo-hr/): ats
-- [JobDiva](https://jobboardlist.com/boards/jobdiva/): ats
+- [JobDiva](https://jobboardlist.com/boards/jobdiva/): ats, Partner-only API
 - [Appcast](https://jobboardlist.com/boards/appcast/): programmatic-distribution, Partner-only API
-- [Crelate](https://jobboardlist.com/boards/crelate/): ats
+- [Crelate](https://jobboardlist.com/boards/crelate/): ats, Self-serve API key
 - [Jobijoba](https://jobboardlist.com/boards/jobijoba/): aggregator, API key on request
 - [Recruitics](https://jobboardlist.com/boards/recruitics/): programmatic-distribution, Partner-only API
-- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats
-- [SeekOut](https://jobboardlist.com/boards/seekout/): hr-tech
-- [Sterling](https://jobboardlist.com/boards/sterling/): hr-tech, API key on request
+- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats, API key on request
 
 Canonical page: https://jobboardlist.com/tags/partner-program/

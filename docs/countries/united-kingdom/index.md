@@ -13,7 +13,7 @@
 - [CharityJob](https://jobboardlist.com/boards/charityjob/): niche-board, Established tier
 - [JobServe](https://jobboardlist.com/boards/jobserve/): board, Small tier
 - [iAgora](https://jobboardlist.com/boards/iagora/): niche-board, Small tier
-- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats, Small tier
+- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats, Small tier, API key on request
 - [Flexa](https://jobboardlist.com/boards/flexa/): board, Small tier
 - [Firefish](https://jobboardlist.com/boards/firefish/): ats, Small tier
 - [Broadbean](https://jobboardlist.com/boards/broadbean/): multiposting, Small tier, Partner-only API

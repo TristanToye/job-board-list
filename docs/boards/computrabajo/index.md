@@ -11,7 +11,7 @@ Computrabajo is a job board based in Colombia.
 - Partner program: unknown
 - Prominence: #48,457 globally, tier Established
 - Tags: Freemium, General, Job board, Subscription
-- Review: Reviewed 2026-11-06. Checked against the board's own site.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

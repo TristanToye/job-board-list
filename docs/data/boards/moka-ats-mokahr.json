@@ -22,7 +22,7 @@
  "partner_program": "yes",
  "partner_url": "https://www.mokahr.io/partner/",
  "ingest_methods": [],
- "notes": "Pages show Singapore and Hong Kong offices and a copyright line naming ALPHASTAR TECHNOLOGY (SINGAPORE) PTE. LTD.; no headquarters, parent, API or language switcher stated.",
+ "notes": "Pages show Singapore and Hong Kong offices and a copyright line naming ALPHASTAR TECHNOLOGY (SINGAPORE) PTE. LTD.; no headquarters, parent, API or language switcher stated. Moka has a partner network that invites integrations. No API access route or job intake method is stated on the pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/moka-ats-mokahr/",
  "indexable": true,
@@ -43,11 +43,11 @@
  "connections": [],
  "review": {
   "board_id": "moka-ats-mokahr",
-  "reviewed": "2026-11-23",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;api_status",
-  "note": "Homepage, partner, about and free job posting pages read; no headquarters, parent, language switcher or API page stated.",
-  "method": "mixed"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partner page confirms a partner program; no API access route or job intake method is stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

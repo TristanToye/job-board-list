@@ -11,6 +11,7 @@ Zoho Recruit is an applicant tracking system, focused on staffing agency ATS (Zo
 - Partner program: yes
 - Prominence: Not comparable
 - Tags: Applicant tracking system, Partner program
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -23,8 +23,10 @@
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
- "ingest_methods": [],
- "notes": "Homepage fetch returned an empty body, so the browser reader was used. Prices shown are in USD on the US site. No language options, API or partner program found.",
+ "ingest_methods": [
+  "manual posting"
+ ],
+ "notes": "Homepage fetch returned an empty body, so the browser reader was used. Prices shown are in USD on the US site. No language options, API or partner program found. Employers post jobs through the products page. The partners page lists partner job sites but states no route for new partners.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/jobserve/",
  "indexable": true,
@@ -44,11 +46,11 @@
  "connections": [],
  "review": {
   "board_id": "jobserve",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "languages;api_status;partner_program;ingest_methods",
-  "note": "Fetch returned an empty body; browser reader confirmed UK headquarters, Aspire Media Group parent and per-post prices.",
-  "method": "mixed"
+  "fields_not_found": "api_status;partner_program",
+  "note": "Products page states how employers post jobs; partners page gives no route to become a partner and no API is stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -83,6 +85,14 @@
    "title": "Our Products",
    "accessed": "2026-11-06",
    "quote": "Option 1: Post a job 7 days for $75 30 days for $240",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://www.jobserve.com/gb/en/employers/products",
+   "title": "Our Products",
+   "accessed": "2026-12-08",
+   "quote": "For the employer, the simplest and most effective way to find staff is to post a job advertisement.",
    "quote_check": "ok"
   }
  ]

@@ -21,8 +21,10 @@
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
- "ingest_methods": [],
- "notes": "According to its owner's page: \"This includes brands like Yacht (Netherlands) and Expectra (France).\" yacht.nl (301) redirects to this site, which states that Yacht is a former brand now operating as Randstad Professional. The same site is also listed as Randstad Professional. Headquarters address on the site is in Diemen, Netherlands. Parent is Randstad as stated by the site's Randstad reference. N Same site as the Yacht entry. Headquarters address is in Diemen, Netherlands. Parent is Randstad. No language switcher, pricing, API or partner program found on the homepage. Yacht continues under the Randstad Professional brand. The brand name is a registered trademark of Randstad N.V. Head office is in Diemen. No pricing, API or partner program was stated on the pages checked.",
+ "ingest_methods": [
+  "manual posting"
+ ],
+ "notes": "According to its owner's page: \"This includes brands like Yacht (Netherlands) and Expectra (France).\" yacht.nl (301) redirects to this site, which states that Yacht is a former brand now operating as Randstad Professional. The same site is also listed as Randstad Professional. Headquarters address on the site is in Diemen, Netherlands. Parent is Randstad as stated by the site's Randstad reference. N Same site as the Yacht entry. Headquarters address is in Diemen, Netherlands. Parent is Randstad. No language switcher, pricing, API or partner program found on the homepage. Yacht continues under the Randstad Professional brand. The brand name is a registered trademark of Randstad N.V. Head office is in Diemen. No pricing, API or partner program was stated on the pages checked. Vacancies are s",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/yacht/",
  "indexable": true,
@@ -40,10 +42,10 @@
  "connections": [],
  "review": {
   "board_id": "yacht",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "languages;business_model;api_status;partner_program;ingest_methods",
-  "note": "Over ons page names Randstad N.V. as owner and Diemen as head office; posting page shows no prices; no API or partner page found.",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Vacancy form confirmed; no API or partner route stated.",
   "method": "browser"
  },
  "owners": [
@@ -105,6 +107,14 @@
    "title": "Homepage",
    "accessed": "2026-11-09",
    "quote": "vacature plaatsen",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://www.randstadprofessional.nl/opdrachtgevers/vacature-plaatsen",
+   "title": "Vacature plaatsen",
+   "accessed": "2026-12-08",
+   "quote": "Geef via onderstaand formulier jouw vacature aan ons door.",
    "quote_check": "ok"
   }
  ]

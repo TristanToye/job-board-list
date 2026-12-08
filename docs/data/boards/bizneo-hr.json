@@ -22,7 +22,7 @@
  "partner_program": "yes",
  "partner_url": "https://www.bizneo.com/partners/",
  "ingest_methods": [],
- "notes": "Site says: \"Planes y Precios de herramientas para RR. HH. de Bizneo HR\" Pricing page lists plans from 6 euro. Partners page mentions documented APIs but does not say how to get access. Homepage shows Spanish site with a language selector showing ES.",
+ "notes": "Site says: \"Planes y Precios de herramientas para RR. HH. de Bizneo HR\" Pricing page lists plans from 6 euro. Partners page mentions documented APIs but does not say how to get access. Homepage shows Spanish site with a language selector showing ES. The partner page offers a Partner Tecnologico track that lists documented APIs as a benefit. The pricing page lists API as a feature of a higher plan with contact buttons, without a sign-up method.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/bizneo-hr/",
  "indexable": true,
@@ -43,10 +43,10 @@
  "connections": [],
  "review": {
   "board_id": "bizneo-hr",
-  "reviewed": "2026-11-26",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;api_status;parent;ingest_methods",
-  "note": "Homepage, pricing and partners pages read; plans and partner program confirmed, API mentioned without access route.",
+  "fields_not_found": "ingest_methods",
+  "note": "Partner page states the partner program and documented APIs for technology partners; no ingest method stated.",
   "method": "browser"
  },
  "owners": [],

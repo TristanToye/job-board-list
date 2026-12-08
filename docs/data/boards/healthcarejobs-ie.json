@@ -24,9 +24,10 @@
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [
-  "ATS integration"
+  "ATS integration",
+  "manual posting"
  ],
- "notes": "Parent company address is in the United Kingdom (Hailsham, East Sussex). Products page shows single job ads at EUR 295 (Bronze), EUR 495 (Silver) and EUR 595 (Gold), a basic 10-job bundle at EUR 750, and a multiple-job account with automated posting and ATS option on request. No language switcher, API or partner program found.",
+ "notes": "Parent company address is in the United Kingdom (Hailsham, East Sussex). Products page shows single job ads at EUR 295 (Bronze), EUR 495 (Silver) and EUR 595 (Gold), a basic 10-job bundle at EUR 750, and a multiple-job account with automated posting and ATS option on request. No language switcher, API or partner program found. Recruiters post jobs on the site through the recruiter page. No API or partner program is stated on the pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/healthcarejobs-ie/",
  "indexable": true,
@@ -47,11 +48,11 @@
  "connections": [],
  "review": {
   "board_id": "healthcarejobs-ie",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "languages;api_status;partner_program",
-  "note": "Homepage and products page read; parent company, UK address and per-job prices confirmed. No language switcher, API or partner program found.",
-  "method": "mixed"
+  "fields_not_found": "api_status;partner_program",
+  "note": "Recruiter page confirms posting jobs on the site; no API or partner program is stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -102,6 +103,14 @@
    "title": "Products page multiple job ad option",
    "accessed": "2026-11-09",
    "quote": "Automated job posting, ATS, Multiposters",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://www.healthcarejobs.ie/recruiter",
+   "title": "For recruiters",
+   "accessed": "2026-12-08",
+   "quote": "Connect with our targeted audience by posting jobs, searching our database & promoting your brand.",
    "quote_check": "ok"
   }
  ]

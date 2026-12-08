@@ -7,11 +7,11 @@ Recruiterflow is an applicant tracking system, focused on AI-native ATS and CRM 
 - Founded: not recorded
 - Owner: not recorded
 - Languages: not recorded
-- API status: API status unknown
+- API status: API status unknown (https://recruiterflow.com/api)
 - Partner program: yes
 - Prominence: #59,519 globally, tier Established
 - Tags: Applicant tracking system, Partner program, Subscription
-- Review: Reviewed 2026-11-23. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -26,6 +26,7 @@ Recruiterflow is an applicant tracking system, focused on AI-native ATS and CRM 
 - [Applicant Tracking Software (ATS) for Recruiting & Staffing Agencies | Recruiterflow](https://recruiterflow.com/applicant-tracking-software) (How jobs get in, checked 2026-11-20): "Promote your job across major job boards effortlessly"
 - [Pricing](https://recruiterflow.com/pricing) (Business model and pricing, checked 2026-11-23): "USD $119 per user / month"
 - [Referral program](https://recruiterflow.com/referral-program) (Partner program, checked 2026-11-23): "Become a Recruiterflow referral partner"
+- [Homepage API link](https://recruiterflow.com/) (API access, checked 2026-12-08): "Open API to ensure you never work in silos"
 
 Canonical page: https://jobboardlist.com/boards/recruiterflow/
-Last updated: 2026-11-23
+Last updated: 2026-12-08

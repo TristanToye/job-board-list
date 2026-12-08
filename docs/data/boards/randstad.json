@@ -43,11 +43,11 @@
  "connections": [],
  "review": {
   "board_id": "randstad",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "languages;parent;business_model;partner_program;ingest_methods",
-  "note": "Homepage and footer state the Netherlands registered office; no language options, pricing or partner program in the text read.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods;languages",
+  "note": "Homepage footer has no API, developer or partner links; the /developers path returned HTTP 404.",
+  "method": "fetch"
  },
  "owners": [],
  "scale": [],

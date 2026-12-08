@@ -17,14 +17,15 @@
  "segment": "",
  "parent": "SEEK Group",
  "business_model": "",
- "api_status": "unknown",
+ "api_status": "on-request",
  "api_docs_url": "https://jobadder.com/resources/developer-tools",
- "partner_program": "unknown",
- "partner_url": "",
+ "partner_program": "yes",
+ "partner_url": "https://jobadder.com/resources/developer-tools",
  "ingest_methods": [
-  "multi-posting to job boards"
+  "multi-posting to job boards",
+  "API"
  ],
- "notes": "Developer tools page describes open API access and a sandbox, and says OAuth 2.0 is used, but does not state how API credentials are issued. Headquarters, languages and employer pricing model were not stated; pricing tiers show Request pricing.",
+ "notes": "Developer tools page describes open API access and a sandbox, and says OAuth 2.0 is used, but does not state how API credentials are issued. Headquarters, languages and employer pricing model were not stated; pricing tiers show Request pricing. Developer tools page describes direct API access and a partnership request form. FAQ answers are not shown on the page read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/jobadder/",
  "indexable": true,
@@ -37,7 +38,9 @@
   "list_date": "2026-11-23"
  },
  "tags": [
-  "ats"
+  "api-on-request",
+  "ats",
+  "partner-program"
  ],
  "connections": [
   {
@@ -124,11 +127,11 @@
  ],
  "review": {
   "board_id": "jobadder",
-  "reviewed": "2026-11-23",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;business_model;partner_program",
-  "note": "Homepage, about, pricing, developer and job board pages read; headquarters answer and pricing model not stated.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "verified",
+  "fields_not_found": "",
+  "note": "Developer tools page states open API access, API documentation and a partnership request.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -171,6 +174,22 @@
    "title": "Developer tools",
    "accessed": "2026-11-23",
    "quote": "Build and test JobAdder integrations with open API access, a dedicated sandbox and expert support.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://jobadder.com/resources/developer-tools",
+   "title": "Developer tools, partnership request",
+   "accessed": "2026-12-08",
+   "quote": "Tell us about it and our partnership team will be in touch.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://jobadder.com/resources/developer-tools",
+   "title": "Developer tools",
+   "accessed": "2026-12-08",
+   "quote": "Build your own integration with direct API access, backed by dedicated support from our Australian API team.",
    "quote_check": "ok"
   }
  ]

@@ -11,7 +11,7 @@ Eploy is an applicant tracking system, focused on talent acquisition ATS and rec
 - Partner program: yes
 - Prominence: #356,836 globally, tier Small
 - Tags: Applicant tracking system, Partner program
-- Review: Reviewed 2026-11-23. Some facts checked against the board's own site. Not stated there: headquarters, languages, pricing and business model, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -30,6 +30,8 @@ Eploy is an applicant tracking system, focused on talent acquisition ATS and rec
 - [Developers](https://www.eploy.com/resources/developers/) (API access, checked 2026-11-23): "View Eploy's API endpoint documentation"
 - [Developers](https://www.eploy.com/resources/developers/) (Partner program, checked 2026-11-23): "Join the Eploy Partner programme and get listed in the Eploy Marketplace"
 - [Homepage](https://www.eploy.com/) (How jobs get in, checked 2026-11-23): "Seamless career site integration"
+- [Eploy's Developer Portal](https://www.eploy.com/resources/developers/) (How jobs get in, checked 2026-12-08): "Discover Eploy's complete RESTfulAPI, build integrations and connect your Eploy with your tech stack."
+- [Partner with Eploy](https://www.eploy.com/partner/) (Partner program, checked 2026-12-08): "We work closely with our approved partners to deliver value-added solutions for customers, enhancing the Eploy platform and providing wider choice."
 
 Canonical page: https://jobboardlist.com/boards/eploy/
-Last updated: 2026-11-23
+Last updated: 2026-12-08

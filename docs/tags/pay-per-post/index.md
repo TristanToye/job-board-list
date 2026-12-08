@@ -39,7 +39,7 @@ Employers pay for each job posting. 49 entries in the directory.
 - [IamExpat Jobs](https://jobboardlist.com/boards/iamexpat-jobs/): niche-board
 - [Career Poster](https://jobboardlist.com/boards/career-poster/): multiposting
 - [Careers.Indigenous.Link](https://jobboardlist.com/boards/careers-indigenous-link/): niche-board, No known API
-- [CuratorSearch](https://jobboardlist.com/boards/curatorsearch/): board
+- [CuratorSearch](https://jobboardlist.com/boards/curatorsearch/): board, Open API (no key)
 - [Fantastic.jobs](https://jobboardlist.com/boards/fantastic-jobs/): job-data, Self-serve API key
 - [Gippslander](https://jobboardlist.com/boards/gippslander/): board
 - [Go Zambia Jobs](https://jobboardlist.com/boards/go-zambia-jobs/): board

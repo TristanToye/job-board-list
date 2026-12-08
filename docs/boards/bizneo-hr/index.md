@@ -11,7 +11,7 @@ Bizneo HR is an applicant tracking system, focused on HR software with AI, inclu
 - Partner program: yes
 - Prominence: #100,255 globally, tier Small
 - Tags: Applicant tracking system, Partner program, Subscription, Technology
-- Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: headquarters, languages, API access, owner, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

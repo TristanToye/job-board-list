@@ -23,7 +23,7 @@
  "partner_program": "yes",
  "partner_url": "https://www.firefishsoftware.com/product/integrations",
  "ingest_methods": [],
- "notes": "Site says: \"If you can’t find the integration you’re looking for, we also offer an open API.\"",
+ "notes": "Site says: \"If you can’t find the integration you’re looking for, we also offer an open API.\" Integration partner programme with no partnership fees. The linked developer documentation page loaded without readable access terms.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/firefish/",
  "indexable": true,
@@ -51,7 +51,14 @@
    "quote": "WhatsApp for Business Indeed Liquid Friday"
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "firefish",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partner page read; developer documentation page text did not load, so no access terms were recorded.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -85,6 +92,14 @@
    "title": "Firefish integrations",
    "accessed": "2026-11-23",
    "quote": "If you can’t find the integration you’re looking for, we also offer an open API.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.firefishsoftware.com/integration/partner-with-us",
+   "title": "Integration partner page",
+   "accessed": "2026-12-08",
+   "quote": "Grow your user base and become a Firefish Integration Partner",
    "quote_check": "ok"
   }
  ]

@@ -11,7 +11,7 @@ Hireserve is an applicant tracking system, focused on in-house recruitment ATS w
 - Partner program: yes
 - Prominence: Not in top 1M
 - Tags: Applicant tracking system, Partner program
-- Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: headquarters, languages, pricing and business model, API access, owner.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

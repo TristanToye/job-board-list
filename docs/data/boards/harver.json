@@ -24,7 +24,7 @@
  "ingest_methods": [
   "ATS integration"
  ],
- "notes": "Integrations page describes ATS partners and lists partner logos. No API, pricing or job posting method stated. Homepage banner says Outmatch is now part of Harver, which does not name a parent.",
+ "notes": "Integrations page describes ATS partners and lists partner logos. No API, pricing or job posting method stated. Homepage banner says Outmatch is now part of Harver, which does not name a parent. The integrations page describes ATS integrations with partner providers. It does not describe a public API or a partner program.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/harver/",
  "indexable": true,
@@ -44,11 +44,11 @@
  "connections": [],
  "review": {
   "board_id": "harver",
-  "reviewed": "2026-11-06",
-  "outcome": "not-stated",
-  "fields_not_found": "parent;api_status",
-  "note": "About Us has founding year 2015 but no parent company. The banner 'Outmatch is now part of Harver' describes Outmatch joining Harver, not a parent. Integrations page and home page footer show no API or Developers link and no API wording. /d",
-  "method": "fetch"
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Integrations page read; it describes ATS partner integrations only.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -82,6 +82,14 @@
    "url": "https://harver.com/integrations/",
    "title": "Integrations",
    "accessed": "2026-11-06",
+   "quote": "That’s why we partner with leading ATS and TM providers to make integration simple and seamless.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://harver.com/integrations",
+   "title": "ATS Integrations",
+   "accessed": "2026-12-08",
    "quote": "That’s why we partner with leading ATS and TM providers to make integration simple and seamless.",
    "quote_check": "ok"
   }

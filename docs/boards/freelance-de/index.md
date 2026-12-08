@@ -11,7 +11,7 @@ freelance.de is a freelance marketplace, focused on freelancer and project platf
 - Partner program: unknown
 - Prominence: #202,761 globally, tier Small
 - Tags: Freelance marketplace
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters, languages, owner, API access, partner program.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

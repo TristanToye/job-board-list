@@ -11,7 +11,7 @@ alle jobs (AMS public job search) is a government job site.
 - Partner program: unknown
 - Prominence: Not comparable
 - Tags: Crawl sourced, General, Government operated, Public employment service, Job board, Public sector
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, pricing and business model, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -17,12 +17,14 @@
  "segment": "",
  "parent": "ADP, Inc.",
  "business_model": "",
- "api_status": "unknown",
- "api_docs_url": "",
+ "api_status": "public-key",
+ "api_docs_url": "https://www.adp.com/what-we-offer/integrations/api-central",
  "partner_program": "yes",
  "partner_url": "https://www.adp.com/what-we-offer/marketplace",
- "ingest_methods": [],
- "notes": "Site says: \"Instantly access secure APIs, tools and resources that can help you build custom integrations for your company.\" Site footer and About ADP page name ADP, Inc. as the trademark owner. Get Pricing links appear without prices shown. Language switcher lists Canada (English).",
+ "ingest_methods": [
+  "API"
+ ],
+ "notes": "Site says: \"Instantly access secure APIs, tools and resources that can help you build custom integrations for your company.\" Site footer and About ADP page name ADP, Inc. as the trademark owner. Get Pricing links appear without prices shown. Language switcher lists Canada (English). API Central covers ADP platform APIs and can be bought online and activated within minutes. The ADP Marketplace takes partner applications. API Central is listed on the ADP site, not only on the Recruiting Management page.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/adp-recruiting-management/",
  "indexable": true,
@@ -35,6 +37,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-self-serve",
   "ats",
   "partner-program"
  ],
@@ -78,10 +81,10 @@
  ],
  "review": {
   "board_id": "adp-recruiting-management",
-  "reviewed": "2026-11-26",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;business_model;api_status;ingest_methods",
-  "note": "Homepage and About ADP read; parent company confirmed, pricing shown only as Get Pricing links.",
+  "reviewed": "2026-12-08",
+  "outcome": "verified",
+  "fields_not_found": "",
+  "note": "API Central and Marketplace pages state how to get API access and how to apply as a partner.",
   "method": "browser"
  },
  "owners": [],
@@ -117,6 +120,22 @@
    "title": "About ADP",
    "accessed": "2026-11-26",
    "quote": "ADP and the ADP logo are registered trademarks of ADP, Inc.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://www.adp.com/what-we-offer/integrations/api-central",
+   "title": "ADP API Central",
+   "accessed": "2026-12-08",
+   "quote": "Rapid access to APIs: API Central can be purchased online and digitally activated within minutes.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://www.adp.com/what-we-offer/integrations/api-central",
+   "title": "ADP API Central",
+   "accessed": "2026-12-08",
+   "quote": "With API Central, developers can instantly access ADP APIs and resources to initiate and orchestrate integration projects.",
    "quote_check": "ok"
   }
  ]

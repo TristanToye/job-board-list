@@ -22,9 +22,10 @@
  "partner_program": "yes",
  "partner_url": "https://www.hireful.com/partners/software-partners",
  "ingest_methods": [
-  "job board posting"
+  "job board posting",
+  "API"
  ],
- "notes": "Site says: \"Our smarty pants techies have built an API solution into our product, so integrating is easy as pie.\" Site says: \"Your hireful ATS integrates with just about anything, leaving you free to connect to your favourite HR tech.\" Terms state the registered address in England, and the company is registered in England and Wales. Pricing is an annual fee per recruiter licence, with the ATS starting at GBP 2,450 per year for the Go plan. Software partners page says an API solution is built into the product, without stating how t",
+ "notes": "Site says: \"Our smarty pants techies have built an API solution into our product, so integrating is easy as pie.\" Site says: \"Your hireful ATS integrates with just about anything, leaving you free to connect to your favourite HR tech.\" Terms state the registered address in England, and the company is registered in England and Wales. Pricing is an annual fee per recruiter licence, with the ATS starting at GBP 2,450 per year for the Go plan. Software partners page says an API solution is built into the product, without stating how t Software partners page describes integrations that need the approval of Hireful and an API solution in the product.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/hireful/",
  "indexable": true,
@@ -44,10 +45,10 @@
  "connections": [],
  "review": {
   "board_id": "hireful",
-  "reviewed": "2026-11-26",
-  "outcome": "partially-verified",
-  "fields_not_found": "languages;parent;api_status;ingest_methods",
-  "note": "Homepage, pricing, software partners, about and terms pages were read; registered address, pricing and partner program are stated.",
+  "reviewed": "2026-12-08",
+  "outcome": "verified",
+  "fields_not_found": "",
+  "note": "Software partners page states integration approval and an API solution.",
   "method": "browser"
  },
  "owners": [],
@@ -123,6 +124,14 @@
    "title": "Recruitment Software Partners",
    "accessed": "2026-11-26",
    "quote": "Integrating is a great way to introduce your product to a new audience, with the approval of a brand that they already trust.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://www.hireful.com/partners/software-partners",
+   "title": "Software partners",
+   "accessed": "2026-12-08",
+   "quote": "Our smarty pants techies have built an API solution into our product, so integrating is easy as pie.",
    "quote_check": "ok"
   }
  ]

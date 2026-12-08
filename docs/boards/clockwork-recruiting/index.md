@@ -7,14 +7,16 @@ Clockwork Recruiting is an applicant tracking system, focused on executive searc
 - Founded: not recorded
 - Owner: not recorded
 - Languages: not recorded
-- API status: API status unknown
+- API status: API key on request
 - Partner program: yes
 - Prominence: Not in top 1M
-- Tags: Applicant tracking system, Executive, Partner program, Subscription, Technology
-- Review: Reviewed 2026-11-23. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, how jobs get in.
+- Tags: API on request, Applicant tracking system, Executive, Partner program, Subscription, Technology
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
+
+**Does Clockwork Recruiting have an API?** According to this directory, Clockwork Recruiting issues API keys or feeds on request. Documentation: https://www.clockworkrecruiting.com/partners-integrations.
 
 **Which platforms does Clockwork Recruiting connect to?** According to this directory, Clockwork Recruiting integrates with Rolebot.
 

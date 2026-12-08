@@ -7,12 +7,18 @@
       "url": "https://www.vagas.com.br",
       "api_status": "on-request",
       "api_docs_url": "https://ajuda-forbusiness.vagas.com.br/portal/pt-br/kb/articles/vaas-integracao-da-vaga-inteligente-a-outros-sistemas",
-      "partner_program": "yes",
+      "partner_program": null,
       "notes": "VaaS API access is requested through the company's sales or support contacts. The help centre describes a partner hub for integrations.",
       "sources": [
-        {"field": "api_status", "url": "https://ajuda-forbusiness.vagas.com.br/portal/pt-br/kb/articles/vaas-integracao-da-vaga-inteligente-a-outros-sistemas", "title": "VaaS integration article", "quote": "Se tiver interesse em conhecer as condições comerciais para liberação do VaaS, entre em contato com seu Gerente de Sucesso do Cliente ou com nosso Suporte."},
-        {"field": "partner_program", "url": "https://ajuda-forbusiness.vagas.com.br/portal/pt-br/kb", "title": "Help centre home", "quote": "Utilize avaliações comportamentais, games, admissão digital e outras soluções do nosso hub de parceiros."}
-      ]
+        {
+          "field": "api_status",
+          "url": "https://ajuda-forbusiness.vagas.com.br/portal/pt-br/kb/articles/vaas-integracao-da-vaga-inteligente-a-outros-sistemas",
+          "title": "VaaS integration article",
+          "quote": "Se tiver interesse em conhecer as condições comerciais para liberação do VaaS, entre em contato com seu Gerente de Sucesso do Cliente ou com nosso Suporte.",
+          "check": "ok"
+        }
+      ],
+      "partner_url": null
     },
     {
       "name": "Phenom",
@@ -21,18 +27,22 @@
       "partner_url": "https://www.phenom.com/marketplace",
       "notes": "Partner marketplace with partner tiers. No developer or API page was linked from the homepage.",
       "sources": [
-        {"field": "partner_program", "url": "https://www.phenom.com/marketplace", "title": "Phenom Partner Marketplace", "quote": "Join a global community of partners and help ambitious businesses with industry-leading talent experience infrastructure."}
+        {
+          "field": "partner_program",
+          "url": "https://www.phenom.com/marketplace",
+          "title": "Phenom Partner Marketplace",
+          "quote": "Join a global community of partners and help ambitious businesses with industry-leading talent experience infrastructure.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "AgCareers",
       "url": "https://www.agcareers.com",
-      "partner_program": "yes",
-      "partner_url": "https://www.agcareers.com/employer-partners.cfm",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Employer partner network, joined by requesting the media kit. No API or job feed page was found in the links read.",
-      "sources": [
-        {"field": "partner_program", "url": "https://www.agcareers.com/employer-partners.cfm", "title": "Employer partners", "quote": "Interested in joining our network of employer partners?"}
-      ]
+      "sources": []
     },
     {
       "name": "Zorgwerk",
@@ -41,40 +51,165 @@
       "api_docs_url": "https://www.zorgwerk.nl/koppeling-api",
       "partner_program": "yes",
       "partner_url": "https://www.zorgwerk.nl/platform-partners",
-      "ingest_methods": ["API"],
+      "ingest_methods": [
+        "API"
+      ],
       "notes": "API integrations with scheduling systems are offered free of charge after contacting the company. The partner page is for staffing suppliers.",
       "sources": [
-        {"field": "api_status", "url": "https://www.zorgwerk.nl/koppeling-api", "title": "API integraties", "quote": "Neem contact op voor meer informatie"},
-        {"field": "ingest_methods", "url": "https://www.zorgwerk.nl/koppeling-api", "title": "API integraties", "quote": "De API-koppeling zorgt voor het ophalen van flexaanvragen, het automatisch aanmaken van medewerkers en het toewijzen van de diensten in het rooster."},
-        {"field": "partner_program", "url": "https://www.zorgwerk.nl/platform-partners", "title": "Platform partners", "quote": "Word partner van Zorgwerk en krijg toegang."}
+        {
+          "field": "api_status",
+          "url": "https://www.zorgwerk.nl/koppeling-api",
+          "title": "API integraties",
+          "quote": "Neem contact op voor meer informatie",
+          "check": "ok"
+        },
+        {
+          "field": "ingest_methods",
+          "url": "https://www.zorgwerk.nl/koppeling-api",
+          "title": "API integraties",
+          "quote": "De API-koppeling zorgt voor het ophalen van flexaanvragen, het automatisch aanmaken van medewerkers en het toewijzen van de diensten in het rooster.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.zorgwerk.nl/platform-partners",
+          "title": "Platform partners",
+          "quote": "Word partner van Zorgwerk en krijg toegang.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Jobiqo",
       "url": "https://www.jobiqo.com",
-      "api_status": "partner-only",
+      "api_status": null,
       "partner_program": "yes",
       "partner_url": "https://www.jobiqo.com/products/partners-integration/",
       "notes": "Integrated partner network is open to customers of the platform. The homepage describes its service as API-based but does not state a public API key process.",
       "sources": [
-        {"field": "api_status", "url": "https://www.jobiqo.com/products/partners-integration/", "title": "Partners and integrations", "quote": "Join our ecosystem as a customer and benefit from our integrated partner network"},
-        {"field": "partner_program", "url": "https://www.jobiqo.com/products/partners-integration/", "title": "Partners and integrations", "quote": "Join our ecosystem as a customer and benefit from our integrated partner network"}
+        {
+          "field": "partner_program",
+          "url": "https://www.jobiqo.com/products/partners-integration/",
+          "title": "Partners and integrations",
+          "quote": "Join our ecosystem as a customer and benefit from our integrated partner network",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "Ontario Public Service Careers", "url": "https://www.gojobs.gov.on.ca", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "Browser reader returned a bot challenge page with blocked set to true, so the site was not retried."},
-    {"name": "Prospects", "url": "https://www.prospects.ac.uk", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, footer and the post-a-job page show no developer, API, partner or feed link."},
-    {"name": "Vagas.com", "url": "https://www.vagas.com.br", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "Help centre states VaaS API access is requested through sales or support, and the help centre page mentions solutions from its partner hub."},
-    {"name": "Phenom", "url": "https://www.phenom.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Homepage and partner marketplace state a partner program but no API access route was found."},
-    {"name": "Recruit Group", "url": "https://www.recruit-holdings.com/en/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage links only to an RSS page for corporate news, not to job data or an API."},
-    {"name": "AgCareers", "url": "https://www.agcareers.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Employer partner page states how to join the network, but no API or job feed access was stated; the footer RSS Feeds link could not be followed."},
-    {"name": "Randstad RiseSmart", "url": "https://www.randstadenterprise.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage describes talent services and an AI integration advisory service, with no developer, API or partner access page linked."},
-    {"name": "Zorgwerk", "url": "https://www.zorgwerk.nl", "outcome": "verified", "fields_not_found": [], "method": "browser", "note": "API integration page states contact is needed for more information, and the partner page states how to become a partner."},
-    {"name": "Jobiqo", "url": "https://www.jobiqo.com", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "Partners and integrations page states the partner network is for customers; no job ingest method was stated."},
-    {"name": "Portal del Empleo", "url": "https://www.empleo.gob.mx", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, free vacancy posting page and other-platforms page state no API, developer or feed access."}
+    {
+      "name": "Ontario Public Service Careers",
+      "url": "https://www.gojobs.gov.on.ca",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "Browser reader returned a bot challenge page with blocked set to true, so the site was not retried."
+    },
+    {
+      "name": "Prospects",
+      "url": "https://www.prospects.ac.uk",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, footer and the post-a-job page show no developer, API, partner or feed link."
+    },
+    {
+      "name": "Vagas.com",
+      "url": "https://www.vagas.com.br",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Help centre states VaaS API access is requested through sales or support, and the help centre page mentions solutions from its partner hub."
+    },
+    {
+      "name": "Phenom",
+      "url": "https://www.phenom.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and partner marketplace state a partner program but no API access route was found."
+    },
+    {
+      "name": "Recruit Group",
+      "url": "https://www.recruit-holdings.com/en/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage links only to an RSS page for corporate news, not to job data or an API."
+    },
+    {
+      "name": "AgCareers",
+      "url": "https://www.agcareers.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Employer partner page states how to join the network, but no API or job feed access was stated; the footer RSS Feeds link could not be followed."
+    },
+    {
+      "name": "Randstad RiseSmart",
+      "url": "https://www.randstadenterprise.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage describes talent services and an AI integration advisory service, with no developer, API or partner access page linked."
+    },
+    {
+      "name": "Zorgwerk",
+      "url": "https://www.zorgwerk.nl",
+      "outcome": "verified",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "API integration page states contact is needed for more information, and the partner page states how to become a partner."
+    },
+    {
+      "name": "Jobiqo",
+      "url": "https://www.jobiqo.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partners and integrations page states the partner network is for customers; no job ingest method was stated."
+    },
+    {
+      "name": "Portal del Empleo",
+      "url": "https://www.empleo.gob.mx",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, free vacancy posting page and other-platforms page state no API, developer or feed access."
+    }
   ],
   "blocked": [
-    {"name": "Ontario Public Service Careers", "url": "https://www.gojobs.gov.on.ca", "reason": "Bot challenge page in the browser reader (blocked true)"}
+    {
+      "name": "Ontario Public Service Careers",
+      "url": "https://www.gojobs.gov.on.ca",
+      "reason": "Bot challenge page in the browser reader (blocked true)"
+    }
   ]
 }

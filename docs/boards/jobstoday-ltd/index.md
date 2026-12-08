@@ -11,7 +11,7 @@ Jobstoday Ltd. is a job board. It was founded in 2018.
 - Partner program: unknown
 - Prominence: Not in top 1M
 - Tags: ATS integration, Free to post, Job board, Subscription, XML feed
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

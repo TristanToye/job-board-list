@@ -23,7 +23,7 @@
   "XML feed",
   "ATS integration"
  ],
- "notes": "Homepage lists a 'Recruiter Pro' plan at EUR 89.99 a month, while the employer page says 'No subscriptions.' Employer page names Bullhorn and SAP HCM integrations and a Harvest API, but no public API documentation was found (/en/api returned HTTP 404). Language selector links were seen (en, es, pl, de) but no verbatim quote was captured.",
+ "notes": "Homepage lists a 'Recruiter Pro' plan at EUR 89.99 a month, while the employer page says 'No subscriptions.' Employer page names Bullhorn and SAP HCM integrations and a Harvest API, but no public API documentation was found (/en/api returned HTTP 404). Language selector links were seen (en, es, pl, de) but no verbatim quote was captured. For-employers page describes XML feed and ATS integrations, and a Harvest API with no stated access route. No access route for the API was stated.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/jobstoday-ltd/",
  "indexable": true,
@@ -45,11 +45,11 @@
  "connections": [],
  "review": {
   "board_id": "jobstoday-ltd",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;api_status;partner_program",
-  "note": "Pricing and XML feed or ATS integrations stated; homepage and employer page conflict on subscriptions; /en/api returned HTTP 404 and no headquarters or parent is stated.",
-  "method": "fetch"
+  "fields_not_found": "api_status;partner_program",
+  "note": "Homepage, for-employers and recruiter pro pages read; XML feed and ATS integrations stated, Harvest API access route not stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

@@ -42,11 +42,11 @@
  "connections": [],
  "review": {
   "board_id": "techgo",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "parent;languages;business_model;api_status;partner_program;ingest_methods",
-  "note": "Footer gives a Tokyo operator address; no language switcher, employer pricing, API or partner page found. /company/ returned HTTP 404.",
-  "method": "fetch"
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "Vercel security checkpoint, HTTP 429 in the browser reader; blocked.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

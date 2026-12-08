@@ -28,7 +28,7 @@ Employers can post jobs without paying. 64 entries in the directory.
 - [Tecnoempleo](https://jobboardlist.com/boards/tecnoempleo/): niche-board
 - [Trabajos.com](https://jobboardlist.com/boards/trabajos-com/): board
 - [Empregos.com.br](https://jobboardlist.com/boards/empregos-com-br/): board
-- [Torre.ai](https://jobboardlist.com/boards/torre-ai/): board
+- [Torre.ai](https://jobboardlist.com/boards/torre-ai/): board, Self-serve API key
 - [TheirStack](https://jobboardlist.com/boards/theirstack/): job-data, Self-serve API key
 - [StudentJob FR](https://jobboardlist.com/boards/studentjob-fr/): niche-board
 - [Freelancer.nl](https://jobboardlist.com/boards/freelancer-nl/): board

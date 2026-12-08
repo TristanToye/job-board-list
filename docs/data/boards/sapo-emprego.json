@@ -25,9 +25,10 @@
  "partner_url": "",
  "ingest_methods": [
   "manual posting",
-  "apply redirect"
+  "apply redirect",
+  "API"
  ],
- "notes": "Employers can publish free job ads; the page also mentions premium solutions without prices. The employer page says a free API exists for publishing ads, but the key or access route is not stated. SAPO's about page says it was bought by the former Portugal Telecom, now MEO. Headquarters, language options and partner program not found.",
+ "notes": "Employers can publish free job ads; the page also mentions premium solutions without prices. The employer page says a free API exists for publishing ads, but the key or access route is not stated. SAPO's about page says it was bought by the former Portugal Telecom, now MEO. Headquarters, language options and partner program not found. The employer registration page says a free API is provided for publishing job ads. The page does not say how to obtain access or where its documentation is.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/sapo-emprego/",
  "indexable": true,
@@ -48,10 +49,10 @@
  "connections": [],
  "review": {
   "board_id": "sapo-emprego",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;partner_program",
-  "note": "Home, employer registration and SAPO about pages read in the browser reader; no language switcher found.",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Employer registration page says a free API exists, but no page found says how access is obtained; homepage links show no developer page.",
   "method": "browser"
  },
  "owners": [],

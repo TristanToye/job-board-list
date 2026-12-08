@@ -11,6 +11,7 @@ SimplyHired is a job aggregator based in the United States. It was founded in 20
 - Partner program: unknown
 - Prominence: #9,831 globally, tier Large
 - Tags: General, Job aggregator, Pay per click
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 with a Cloudflare Attention Required page in the browser reader; not retried.
 - Data status: secondary sources only
 
 ## Quick answers

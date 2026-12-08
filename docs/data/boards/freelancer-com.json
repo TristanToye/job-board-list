@@ -26,7 +26,7 @@
  "ingest_methods": [
   "api"
  ],
- "notes": "Homepage footer language selector shows only US (International) / English. The API page says posting is free and describes a 3% charge on accepted jobs. The API page does not state whether a key is needed. The /partners page returned 404. No headquarters or parent is stated on the pages read.",
+ "notes": "Homepage footer language selector shows only US (International) / English. The API page says posting is free and describes a 3% charge on accepted jobs. The API page does not state whether a key is needed. The /partners page returned 404. No headquarters or parent is stated on the pages read. API page links to a documentation site. Access steps were not quoted because the docs subpages returned HTTP 404 with a blocked flag in the browser reader.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/freelancer-com/",
  "indexable": true,
@@ -46,11 +46,11 @@
  "connections": [],
  "review": {
   "board_id": "freelancer-com",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "founded;api_status",
-  "note": "Registered office in Sydney, Australia found on the About page. No founding year on the About or media pages. Developer root (headless reader) describes the API and documentation but states no key or access terms. Docs and authentication pa",
-  "method": "mixed"
+  "fields_not_found": "api_status",
+  "note": "API page links to developer docs, but the docs subpages returned HTTP 404 with a blocked flag, so no access quote was taken.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

@@ -11,6 +11,7 @@ CareerBeacon is a job board based in Canada, focused on general (Atlantic Canada
 - Partner program: unknown
 - Prominence: #180,850 globally, tier Small
 - Tags: General, Job board
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 Cloudflare security challenge in fetch; browser reader also reported blocked.
 - Data status: partly verified against its own site
 
 ## Quick answers

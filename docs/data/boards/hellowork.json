@@ -55,11 +55,11 @@
  ],
  "review": {
   "board_id": "hellowork",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;api_status;partner_program;ingest_methods",
-  "note": "Employer page states free and subscription pricing, footer names the Advenn group, no API page found.",
-  "method": "fetch"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Homepage read in the browser reader; no API, developer or partner link was found and the recruiter link had no href.",
+  "method": "browser"
  },
  "owners": [
   {

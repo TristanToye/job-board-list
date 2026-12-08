@@ -26,7 +26,7 @@
 - [Rippling Recruiting](https://jobboardlist.com/boards/rippling/): ats, Established tier, Self-serve API key
 - [We Work Remotely](https://jobboardlist.com/boards/weworkremotely/): niche-board, Established tier, Open API (no key)
 - [Cornerstone OnDemand](https://jobboardlist.com/boards/cornerstone-ondemand/): ats, Established tier
-- [ApplicantPro](https://jobboardlist.com/boards/applicantpro/): ats, Established tier
+- [ApplicantPro](https://jobboardlist.com/boards/applicantpro/): ats, Established tier, API key on request
 - [Greenhouse](https://jobboardlist.com/boards/greenhouse/): ats, Established tier, Open API (no key)
 - [Snagajob](https://jobboardlist.com/boards/snagajob/): board, Established tier
 - [Remote OK](https://jobboardlist.com/boards/remoteok/): niche-board, Established tier, Open API (no key)
@@ -40,7 +40,7 @@
 - [Adzuna](https://jobboardlist.com/boards/adzuna/): aggregator, Established tier, Self-serve API key
 - [Phenom](https://jobboardlist.com/boards/phenom/): ats, Established tier
 - [Lemon.io](https://jobboardlist.com/boards/lemon-io/): freelance-platform, Established tier
-- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech, Established tier
+- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech, Established tier, API key on request
 - [Michael Page](https://jobboardlist.com/boards/michael-page/): recruiting-services, Established tier
 - [JobServe](https://jobboardlist.com/boards/jobserve/): board, Small tier
 - [iAgora](https://jobboardlist.com/boards/iagora/): niche-board, Small tier

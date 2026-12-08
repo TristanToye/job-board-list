@@ -8,10 +8,10 @@ eRecruiter is a job multiposting and distribution service based in Poland.
 - Owner: Grupa Pracuj
 - Languages: Polish, English
 - API status: API status unknown
-- Partner program: unknown
+- Partner program: yes
 - Prominence: #47,385 globally, tier Established
-- Tags: General, Job distribution, Subscription
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: API access.
+- Tags: General, Job distribution, Partner program, Subscription
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -32,6 +32,7 @@ eRecruiter is a job multiposting and distribution service based in Poland.
 - [Oferta pricing](https://erecruiter.pl/oferta/) (Business model and pricing, checked 2026-11-09): "Dla Ciebie i Twojej firmy już od 249 zł"
 - [Oferta integrations](https://erecruiter.pl/oferta/) (API access, checked 2026-11-09): "eRecruiter umożliwia integrację za pomocą API z innymi narzędziami i systemami HR-owymi"
 - [Oferta integrations](https://erecruiter.pl/oferta/) (How jobs get in, checked 2026-11-09): "Bezpośrednia integracja z portalami pracy i stroną Kariera"
+- [Offer page, HR Marketplace](https://erecruiter.pl/oferta/) (Partner program, checked 2026-12-08): "Tworzysz technologię i chciałbyś zostać Partnerem eRecruiter HR Marketplace?"
 
 Canonical page: https://jobboardlist.com/boards/erecruiter/
-Last updated: 2026-11-09
+Last updated: 2026-12-08

@@ -11,7 +11,7 @@ Workinitiatives is a job board based in Australia.
 - Partner program: yes
 - Prominence: Not in top 1M
 - Tags: Job board, Partner program
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: owner, languages, pricing and business model, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access.
 - Data status: partly verified against its own site
 
 ## Quick answers

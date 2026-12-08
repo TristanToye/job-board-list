@@ -11,10 +11,10 @@ Multiposting and programmatic platforms that push one job to many boards. 25 ent
 - [Joveo](https://jobboardlist.com/boards/joveo/): programmatic-distribution, Partner-only API
 - [Broadbean](https://jobboardlist.com/boards/broadbean/): multiposting, Partner-only API
 - [PandoLogic](https://jobboardlist.com/boards/pandologic/): programmatic-distribution
-- [VONQ](https://jobboardlist.com/boards/vonq/): programmatic-distribution
+- [VONQ](https://jobboardlist.com/boards/vonq/): programmatic-distribution, Partner-only API
 - [LogicMelon](https://jobboardlist.com/boards/logicmelon/): multiposting
 - [DirectEmployers Association](https://jobboardlist.com/boards/directemployers-association/): multiposting
-- [Talroo](https://jobboardlist.com/boards/talroo/): programmatic-distribution
+- [Talroo](https://jobboardlist.com/boards/talroo/): programmatic-distribution, Self-serve API key
 - [Jobiqo](https://jobboardlist.com/boards/jobiqo/): programmatic-distribution
 - [Circa](https://jobboardlist.com/boards/circa/): multiposting
 - [Teamio](https://jobboardlist.com/boards/teamio/): multiposting

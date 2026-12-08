@@ -11,7 +11,7 @@ SAPO Emprego is a job board.
 - Partner program: unknown
 - Prominence: Not comparable
 - Tags: Apply integration, Free to post, General, Job board
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, languages, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

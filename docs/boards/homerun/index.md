@@ -11,7 +11,7 @@ Homerun is an applicant tracking system, focused on applicant tracking for small
 - Partner program: yes
 - Prominence: #58,115 globally, tier Established
 - Tags: Applicant tracking system, Partner program, Subscription
-- Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: headquarters, languages, API access, owner, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

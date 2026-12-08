@@ -51,10 +51,10 @@
  "connections": [],
  "review": {
   "board_id": "alle-jobs-ams-public-job-search",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;business_model;api_status;partner_program",
-  "note": "AMS help page states the operator, an English version and the crawler and HR-API intake; no employer pricing, public API docs or partner programme found.",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Help page describes employer postings sent to AMS through an HR-API, but states no developer or partner access route.",
   "method": "browser"
  },
  "owners": [],

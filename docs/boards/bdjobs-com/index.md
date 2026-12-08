@@ -11,7 +11,7 @@ bdjobs.com is a job board. It was founded in 2000.
 - Partner program: unknown
 - Prominence: #82,246 globally, tier Established
 - Tags: Job board
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters, owner, pricing and business model, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -25,6 +25,7 @@ bdjobs.com is a job board. It was founded in 2000.
 - [Wikidata: bdjobs.com](https://www.wikidata.org/wiki/Q104636786) (Existence and description, checked 2026-11-05): "Wikidata: instance of employment website"
 - [Homepage language menu](https://bdjobs.com/h/) (Languages, checked 2026-11-06): "ENG বাংলা"
 - [Homepage employer link](https://bdjobs.com/h/) (How jobs get in, checked 2026-11-06): "Post a Job"
+- [Recruiter FAQ, job posting](https://recruiter.bdjobs.com/RecruiterAccount/faq) (How jobs get in, checked 2026-12-08): "Post jobs and reach the right candidates fast."
 
 Canonical page: https://jobboardlist.com/boards/bdjobs-com/
-Last updated: 2026-11-06
+Last updated: 2026-12-08

@@ -11,7 +11,7 @@ Hotelcareer is a job board based in Germany.
 - Partner program: yes
 - Prominence: #228,012 globally, tier Small
 - Tags: Job board, Partner program, Pay per post
-- Review: Reviewed 2026-11-06. Checked against the board's own site.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

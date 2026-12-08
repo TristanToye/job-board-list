@@ -7,14 +7,16 @@ Banco Nacional de Empregos is a job board.
 - Founded: not recorded
 - Owner: not recorded
 - Languages: Portuguese
-- API status: API status unknown
+- API status: API key on request
 - Partner program: yes
 - Prominence: #284,156 globally, tier Small
-- Tags: Job board, Partner program
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, languages, owner, pricing and business model, how jobs get in.
+- Tags: API on request, Job board, Partner program
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
+
+**Does Banco Nacional de Empregos have an API?** According to this directory, Banco Nacional de Empregos issues API keys or feeds on request. Documentation: https://www.bne.com.br/seja-parceiro.
 
 **Which languages does Banco Nacional de Empregos support?** This directory records Banco Nacional de Empregos as supporting Portuguese.
 

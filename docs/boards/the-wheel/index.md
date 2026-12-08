@@ -11,7 +11,7 @@ The Wheel is a niche job board, focused on nonprofit.
 - Partner program: unknown
 - Prominence: #553,654 globally, tier Small
 - Tags: Free to post, Job board, Nonprofit
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

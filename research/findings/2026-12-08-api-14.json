@@ -5,29 +5,37 @@
     {
       "name": "Mediabistro",
       "url": "https://www.mediabistro.com/",
-      "notes": "Homepage, About and Post Jobs pages were read. No API, developer or partner page was found. The Post Jobs plans list Auto-Sync from an ATS, and the Post Jobs page says to contact us for programmatic distribution."
+      "notes": "Homepage, About and Post Jobs pages were read. No API, developer or partner page was found. The Post Jobs plans list Auto-Sync from an ATS, and the Post Jobs page says to contact us for programmatic distribution.",
+      "sources": []
     },
     {
       "name": "Bayt",
       "url": "https://www.bayt.com",
-      "notes": "Blocked: HTTP 403 in fetch and in the browser reader, so no pages were read."
+      "notes": "Blocked: HTTP 403 in fetch and in the browser reader, so no pages were read.",
+      "sources": []
     },
     {
       "name": "Beamery",
       "url": "https://beamery.com",
       "partner_url": "https://beamery.com/partners/",
-      "notes": "Blocked: HTTP 403 in the browser reader, so no pages were read."
+      "notes": "Blocked: HTTP 403 in the browser reader, so no pages were read.",
+      "sources": []
     },
     {
       "name": "Bizneo HR",
       "url": "https://www.bizneo.com/",
-      "api_status": "partner-only",
+      "api_status": null,
       "partner_program": "yes",
       "partner_url": "https://www.bizneo.com/partners/",
       "notes": "The partner page offers a Partner Tecnologico track that lists documented APIs as a benefit. The pricing page lists API as a feature of a higher plan with contact buttons, without a sign-up method.",
       "sources": [
-        {"field": "api_status", "url": "https://www.bizneo.com/partners/", "title": "Partner program", "quote": "Integra tu tecnología con Bizneo HR y crea una propuesta conjunta de mayor valor."},
-        {"field": "partner_program", "url": "https://www.bizneo.com/partners/", "title": "Programa de Partners", "quote": "Haz crecer tu negocio ofreciendo una solución líder en gestión de RR. HH."}
+        {
+          "field": "partner_program",
+          "url": "https://www.bizneo.com/partners/",
+          "title": "Programa de Partners",
+          "quote": "Haz crecer tu negocio ofreciendo una solución líder en gestión de RR. HH.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -37,7 +45,13 @@
       "partner_url": "https://www.actiris.brussels/fr/partenaires/",
       "notes": "The partners page describes a partner network for employment services. It says nothing about an API or a job feed. Employer and partner pages were read.",
       "sources": [
-        {"field": "partner_program", "url": "https://www.actiris.brussels/fr/partenaires/", "title": "Nos partenaires", "quote": "Actiris fait appel à des partenaires pour répondre efficacement à la diversité des besoins du marché de l’emploi bruxellois."}
+        {
+          "field": "partner_program",
+          "url": "https://www.actiris.brussels/fr/partenaires/",
+          "title": "Nos partenaires",
+          "quote": "Actiris fait appel à des partenaires pour répondre efficacement à la diversité des besoins du marché de l’emploi bruxellois.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -48,31 +62,44 @@
       "partner_url": "https://www.bne.com.br/seja-parceiro",
       "notes": "The partner page says job sites can receive BNE jobs as an XML feed on request by email. The XML feed is outbound to partners, so ingest_methods is not set.",
       "sources": [
-        {"field": "api_status", "url": "https://www.bne.com.br/seja-parceiro", "title": "Seja parceiro do BNE", "quote": "Receba nossas vagas em XML para publicar no seu site. Para saber como, entre em contato:"},
-        {"field": "partner_program", "url": "https://www.bne.com.br/seja-parceiro", "title": "Seja parceiro do BNE", "quote": "Tenha anúncios de vagas do BNE em seus canais de divulgação (sites, blogs e aplicações)"}
+        {
+          "field": "api_status",
+          "url": "https://www.bne.com.br/seja-parceiro",
+          "title": "Seja parceiro do BNE",
+          "quote": "Receba nossas vagas em XML para publicar no seu site. Para saber como, entre em contato:",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.bne.com.br/seja-parceiro",
+          "title": "Seja parceiro do BNE",
+          "quote": "Tenha anúncios de vagas do BNE em seus canais de divulgação (sites, blogs e aplicações)",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "ApplyToEducation",
       "url": "https://www.applytoeducation.com",
-      "notes": "Homepage, Solutions and About pages were read. No API, developer or partner program is mentioned."
+      "notes": "Homepage, Solutions and About pages were read. No API, developer or partner program is mentioned.",
+      "sources": []
     },
     {
       "name": "Expresso Emprego",
       "url": "https://www.expressoemprego.pt",
-      "notes": "Homepage, the employer page and the contacts page were read. They state no API, partner or feed information. The employer page text returned only footer links."
+      "notes": "Homepage, the employer page and the contacts page were read. They state no API, partner or feed information. The employer page text returned only footer links.",
+      "sources": []
     },
     {
       "name": "Workinitiatives",
       "url": "https://workinitiatives.com.au/",
-      "ingest_methods": ["manual posting"],
-      "partner_program": "yes",
-      "partner_url": "https://workinitiatives.com.au/contact-us",
+      "ingest_methods": [
+        "manual posting"
+      ],
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Partners build their own jobs and skills platforms and contact the company through a form. The Post a job page is rendered by script and returned little text, and no API is mentioned.",
-      "sources": [
-        {"field": "partner_program", "url": "https://workinitiatives.com.au/", "title": "Partner with us", "quote": "Build a jobs and skills platform for your industry, region or community."},
-        {"field": "ingest_methods", "url": "https://workinitiatives.com.au/", "title": "Homepage", "quote": "Post your job ad once and we'll publish it throughout our network of jobs and skills platforms."}
-      ]
+      "sources": []
     },
     {
       "name": "Hireserve",
@@ -81,24 +108,132 @@
       "partner_url": "https://hireserve.com/integrations/",
       "notes": "The integrations page invites partners to contact the company about joining its ecosystem. The job board pages describe outbound posting to job boards. No API is mentioned.",
       "sources": [
-        {"field": "partner_program", "url": "https://hireserve.com/integrations/", "title": "Integration partners", "quote": "Or if you’re looking to expand your partner network or would like to discuss opportunities to join our ecosystem, please contact us."}
+        {
+          "field": "partner_program",
+          "url": "https://hireserve.com/integrations/",
+          "title": "Integration partners",
+          "quote": "Or if you’re looking to expand your partner network or would like to discuss opportunities to join our ecosystem, please contact us.",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "Mediabistro", "url": "https://www.mediabistro.com/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, About and Post Jobs pages state no API, developer or partner information."},
-    {"name": "Bayt", "url": "https://www.bayt.com", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "HTTP 403 in fetch and in the browser reader."},
-    {"name": "Beamery", "url": "https://beamery.com", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "HTTP 403 in the browser reader."},
-    {"name": "Bizneo HR", "url": "https://www.bizneo.com/", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "Partner page states the partner program and documented APIs for technology partners; no ingest method stated."},
-    {"name": "Actiris", "url": "https://www.actiris.brussels", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partners page confirms a partner network; no API or job feed stated on employer or partner pages."},
-    {"name": "Banco Nacional de Empregos", "url": "https://www.bne.com.br/", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "Partner page states XML job feed on request and a partner channel program; no inbound intake method stated."},
-    {"name": "ApplyToEducation", "url": "https://www.applytoeducation.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, Solutions and About pages state no API, partner or feed information."},
-    {"name": "Expresso Emprego", "url": "https://www.expressoemprego.pt", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, employer and contacts pages state no API, partner or feed information."},
-    {"name": "Workinitiatives", "url": "https://workinitiatives.com.au/", "outcome": "partially-verified", "fields_not_found": ["api_status"], "method": "browser", "note": "Homepage, contact, find-talent and post-a-job pages state the partner program and posting; no API stated."},
-    {"name": "Hireserve", "url": "https://hireserve.com/", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Integrations page states how to discuss partnering; no API or inbound intake method stated."}
+    {
+      "name": "Mediabistro",
+      "url": "https://www.mediabistro.com/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, About and Post Jobs pages state no API, developer or partner information."
+    },
+    {
+      "name": "Bayt",
+      "url": "https://www.bayt.com",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "HTTP 403 in fetch and in the browser reader."
+    },
+    {
+      "name": "Beamery",
+      "url": "https://beamery.com",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "HTTP 403 in the browser reader."
+    },
+    {
+      "name": "Bizneo HR",
+      "url": "https://www.bizneo.com/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner page states the partner program and documented APIs for technology partners; no ingest method stated."
+    },
+    {
+      "name": "Actiris",
+      "url": "https://www.actiris.brussels",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partners page confirms a partner network; no API or job feed stated on employer or partner pages."
+    },
+    {
+      "name": "Banco Nacional de Empregos",
+      "url": "https://www.bne.com.br/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner page states XML job feed on request and a partner channel program; no inbound intake method stated."
+    },
+    {
+      "name": "ApplyToEducation",
+      "url": "https://www.applytoeducation.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, Solutions and About pages state no API, partner or feed information."
+    },
+    {
+      "name": "Expresso Emprego",
+      "url": "https://www.expressoemprego.pt",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, employer and contacts pages state no API, partner or feed information."
+    },
+    {
+      "name": "Workinitiatives",
+      "url": "https://workinitiatives.com.au/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status"
+      ],
+      "method": "browser",
+      "note": "Homepage, contact, find-talent and post-a-job pages state the partner program and posting; no API stated."
+    },
+    {
+      "name": "Hireserve",
+      "url": "https://hireserve.com/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Integrations page states how to discuss partnering; no API or inbound intake method stated."
+    }
   ],
   "blocked": [
-    {"name": "Bayt", "url": "https://www.bayt.com", "reason": "HTTP 403 in fetch and in the browser reader"},
-    {"name": "Beamery", "url": "https://beamery.com", "reason": "HTTP 403 in the browser reader"}
+    {
+      "name": "Bayt",
+      "url": "https://www.bayt.com",
+      "reason": "HTTP 403 in fetch and in the browser reader"
+    },
+    {
+      "name": "Beamery",
+      "url": "https://beamery.com",
+      "reason": "HTTP 403 in the browser reader"
+    }
   ]
 }

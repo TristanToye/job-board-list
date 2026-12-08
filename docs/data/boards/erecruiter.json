@@ -22,13 +22,13 @@
  "business_model": "subscription (monthly net prices)",
  "api_status": "unknown",
  "api_docs_url": "",
- "partner_program": "unknown",
- "partner_url": "",
+ "partner_program": "yes",
+ "partner_url": "https://erecruiter.pl/oferta/",
  "ingest_methods": [
   "multiposting to job portals via integration",
   "career site integration"
  ],
- "notes": "Homepage and pages state PL and EN options, monthly prices from 249 zl net, membership of Grupa Pracuj and an API integration mention. API access terms are not stated.",
+ "notes": "Homepage and pages state PL and EN options, monthly prices from 249 zl net, membership of Grupa Pracuj and an API integration mention. API access terms are not stated. Offer page says the system integrates with other HR tools via API; the stated route to details is through the account manager. No API docs page was found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/erecruiter/",
  "indexable": true,
@@ -43,6 +43,7 @@
  "tags": [
   "general",
   "job-distribution",
+  "partner-program",
   "subscription"
  ],
  "connections": [
@@ -58,11 +59,11 @@
  ],
  "review": {
   "board_id": "erecruiter",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "api_status",
-  "note": "Pages state PL and EN options, monthly prices, Grupa Pracuj membership and an API integration mention, but not how API access is obtained.",
-  "method": "mixed"
+  "fields_not_found": "ingest_methods",
+  "note": "Homepage and offer page read; offer page describes API integration and an HR Marketplace partner route.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -113,6 +114,14 @@
    "title": "Oferta integrations",
    "accessed": "2026-11-09",
    "quote": "Bezpośrednia integracja z portalami pracy i stroną Kariera",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://erecruiter.pl/oferta/",
+   "title": "Offer page, HR Marketplace",
+   "accessed": "2026-12-08",
+   "quote": "Tworzysz technologię i chciałbyś zostać Partnerem eRecruiter HR Marketplace?",
    "quote_check": "ok"
   }
  ]

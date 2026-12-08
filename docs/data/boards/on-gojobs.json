@@ -47,7 +47,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "on-gojobs",
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "Browser reader returned a bot challenge page with blocked set to true, so the site was not retried.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [

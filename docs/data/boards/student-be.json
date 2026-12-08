@@ -30,7 +30,7 @@
   "ATS integration",
   "manual posting"
  ],
- "notes": "Employer site shows NL, FR and EN; the main site footer shows only NL. Credits from €60 per vacancy (€30 each at 10 credits) or a licence from €104 per month. API V3 docs require a Bearer key but do not say how keys are issued. Headquarters and parent not stated.",
+ "notes": "Employer site shows NL, FR and EN; the main site footer shows only NL. Credits from €60 per vacancy (€30 each at 10 credits) or a licence from €104 per month. API V3 docs require a Bearer key but do not say how keys are issued. Headquarters and parent not stated. API V3 documentation lists endpoints and Bearer token authentication. It does not say how API keys are obtained.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/student-be/",
  "indexable": true,
@@ -52,10 +52,10 @@
  "connections": [],
  "review": {
   "board_id": "student-be",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;partner_program",
-  "note": "Employer, pricing, API documentation and about pages read; the about page lists offices but no headquarters.",
+  "fields_not_found": "api_status;partner_program",
+  "note": "API V3 documentation is confirmed; it does not say how API keys are obtained.",
   "method": "browser"
  },
  "owners": [],

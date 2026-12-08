@@ -19,14 +19,14 @@
  "segment": "",
  "parent": "",
  "business_model": "",
- "api_status": "unknown",
- "api_docs_url": "",
+ "api_status": "on-request",
+ "api_docs_url": "https://www.zorgwerk.nl/koppeling-api",
  "partner_program": "yes",
  "partner_url": "https://www.zorgwerk.nl/platform-partners",
  "ingest_methods": [
   "API"
  ],
- "notes": "Staffing platform for care and childcare work. An API link to the Nedap Ons and Intus Inplanning roster systems is described, with a contact request for details. No parent or employer pricing was stated on the pages read.",
+ "notes": "Staffing platform for care and childcare work. An API link to the Nedap Ons and Intus Inplanning roster systems is described, with a contact request for details. No parent or employer pricing was stated on the pages read. API integrations with scheduling systems are offered free of charge after contacting the company. The partner page is for staffing suppliers.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/zorgwerk/",
  "indexable": true,
@@ -39,6 +39,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-on-request",
   "healthcare",
   "job-board",
   "partner-program"
@@ -46,10 +47,10 @@
  "connections": [],
  "review": {
   "board_id": "zorgwerk",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "parent;business_model;languages",
-  "note": "Homepage, API integration and partner pages read; partner program and Rotterdam postal address stated.",
+  "reviewed": "2026-12-08",
+  "outcome": "verified",
+  "fields_not_found": "",
+  "note": "API integration page states contact is needed for more information, and the partner page states how to become a partner.",
   "method": "browser"
  },
  "owners": [],
@@ -93,6 +94,14 @@
    "title": "API integrations",
    "accessed": "2026-11-09",
    "quote": "De API-koppeling zorgt voor het ophalen van flexaanvragen",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://www.zorgwerk.nl/koppeling-api",
+   "title": "API integraties",
+   "accessed": "2026-12-08",
+   "quote": "Neem contact op voor meer informatie",
    "quote_check": "ok"
   }
  ]

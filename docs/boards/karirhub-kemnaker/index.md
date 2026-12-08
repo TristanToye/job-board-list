@@ -11,7 +11,7 @@ Karirhub (Kemnaker) is a government job site.
 - Partner program: unknown
 - Prominence: Not in top 1M
 - Tags: Free to post, General, Government operated, Public employment service, Job board, Public sector
-- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: headquarters, owner, API access, partner program, founding year.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

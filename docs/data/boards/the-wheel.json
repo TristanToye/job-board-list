@@ -26,7 +26,7 @@
  "ingest_methods": [
   "manual posting"
  ],
- "notes": "Jobs board lists paid and voluntary roles. Posting is free for members. No HQ, parent, API or partner program was stated on the pages read.",
+ "notes": "Jobs board lists paid and voluntary roles. Posting is free for members. No HQ, parent, API or partner program was stated on the pages read. Jobs board offers free posting for members only; no API or feed was found on the jobs board page.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/the-wheel/",
  "indexable": true,
@@ -46,10 +46,10 @@
  "connections": [],
  "review": {
   "board_id": "the-wheel",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;api_status;partner_program",
-  "note": "Homepage, jobs board and about pages read; free member posting stated, no HQ or API.",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Homepage and jobs board page read; free posting for members is stated, no API or feed.",
   "method": "browser"
  },
  "owners": [],

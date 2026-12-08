@@ -7,13 +7,16 @@ JobDiva is an applicant tracking system, focused on staffing agency ATS and back
 - Founded: not recorded
 - Owner: not recorded
 - Languages: not recorded
-- API status: API status unknown
+- API status: Partner-only API
 - Partner program: yes
 - Prominence: #129,136 globally, tier Small
-- Tags: Applicant tracking system, Partner program
+- Tags: Partner-only API, Applicant tracking system, Partner program
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
+
+**Does JobDiva have an API?** According to this directory, JobDiva restricts programmatic access to approved partners. Documentation: https://www.jobdiva.com/recruiting-software-third-party-integrations.
 
 **How large is JobDiva?** JobDiva ranks #129,136 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Small tier. This measures how widely the site is linked to, not traffic or job volume.
 
@@ -28,6 +31,7 @@ JobDiva is an applicant tracking system, focused on staffing agency ATS and back
 - [JobDiva homepage](https://www.jobdiva.com) (Note, checked 2026-11-23): "Development teams looking to extend functionality even further can use our comprehensive open API suite to explore endless possibilities."
 - [JobDiva integrations](https://www.jobdiva.com/recruiting-software-third-party-integrations) (Partner program, checked 2026-11-23): "Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system."
 - [Recruiting Software Third Party Integrations](https://www.jobdiva.com/recruiting-software-third-party-integrations) (Note, checked 2026-11-23): "Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system."
+- [Recruiting Software Third Party Integrations](https://www.jobdiva.com/recruiting-software-third-party-integrations) (API access, checked 2026-12-08): "Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system."
 
 Canonical page: https://jobboardlist.com/boards/jobdiva/
-Last updated: 2026-11-23
+Last updated: 2026-12-08

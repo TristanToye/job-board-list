@@ -135,7 +135,14 @@
    "quote": "Get in front of the best and brightest job candidates with CareerBuilder’s Job Postings. Post from ApplicantStack with a Careerbuilder account."
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "careerbuilder",
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "HTTP 403 in the browser reader, marked blocked; not retried.",
+  "method": "browser"
+ },
  "owners": [
   {
    "id": "bold",

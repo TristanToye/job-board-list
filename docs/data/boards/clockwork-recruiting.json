@@ -17,12 +17,12 @@
  "segment": "",
  "parent": "",
  "business_model": "subscription",
- "api_status": "unknown",
+ "api_status": "on-request",
  "api_docs_url": "",
  "partner_program": "yes",
  "partner_url": "https://www.clockworkrecruiting.com/partners-integrations",
  "ingest_methods": [],
- "notes": "Partners page invites integration builders to contact the company to learn about its partnerships program, API documentation and integration process. Platform pricing page states only 'One plan. All the features.' with no prices. No headquarters, parent company or language options were stated. Executive search software sold as one plan; prices are not shown. API documentation is available by contacting the company about its partnership program. No headquarters, parent or language options stated on the pages read.",
+ "notes": "Partners page invites integration builders to contact the company to learn about its partnerships program, API documentation and integration process. Platform pricing page states only 'One plan. All the features.' with no prices. No headquarters, parent company or language options were stated. Executive search software sold as one plan; prices are not shown. API documentation is available by contacting the company about its partnership program. No headquarters, parent or language options stated on the pages read. The partners page says to get in touch to become a partner or build an integration. It links an MCP connector for Claude and ChatGPT.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/clockwork-recruiting/",
  "indexable": true,
@@ -35,6 +35,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-on-request",
   "ats",
   "executive",
   "partner-program",
@@ -54,10 +55,10 @@
  ],
  "review": {
   "board_id": "clockwork-recruiting",
-  "reviewed": "2026-11-23",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;ingest_methods",
-  "note": "Homepage, pricing, partners, about and MCP pages loaded with HTTP 200; no address, parent or language options stated.",
+  "fields_not_found": "ingest_methods",
+  "note": "Homepage and partners page read, HTTP 200; partner and integration access by contact confirmed.",
   "method": "browser"
  },
  "owners": [],

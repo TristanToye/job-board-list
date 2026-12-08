@@ -11,7 +11,7 @@ Trabajos.com is a job board based in Spain.
 - Partner program: unknown
 - Prominence: #271,283 globally, tier Small
 - Tags: Free to post, General, Job board
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: languages, partner program, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -31,6 +31,7 @@ Trabajos.com is a job board based in Spain.
 - [Quiénes somos](https://www.trabajos.com/quienes-somos/) (Languages, checked 2026-11-09): "DESDE 1996, TRABAJOS.COM ES EL PORTAL DE EMPLEO PIONERO DE LA RED EN ESPAÑA"
 - [Employer posting page](https://www.trabajos.com/empresas/) (Business model and pricing, checked 2026-11-09): "Publica gratis y contrata sólo si los candidatos te interesan."
 - [Homepage footer](https://www.trabajos.com/) (API access, checked 2026-11-09): "Ayuda Aviso legal Condiciones de uso Política de cookies Política de privacidad"
+- [Employer services](https://www.trabajos.com/empresas/servicios/) (How jobs get in, checked 2026-12-08): "Publica GRATIS tus ofertas de empleo."
 
 Canonical page: https://jobboardlist.com/boards/trabajos-com/
-Last updated: 2026-11-09
+Last updated: 2026-12-08

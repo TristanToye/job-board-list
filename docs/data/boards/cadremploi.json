@@ -26,7 +26,7 @@
  "ingest_methods": [
   "manual posting"
  ],
- "notes": "Fetch tool could not reach the site; the browser reader loaded it without a block. The footer links Groupe Figaro, but the page does not state the relationship. Employer area offers posting a job; no prices or API are stated. Page is in French with no language selector shown. Legal notice names FIGARO CLASSIFIEDS (Paris) as the publisher. Footer shows the Groupe Figaro label. Prices are on the recruiter tariff page. No language switcher, API or partner page found in the links read.",
+ "notes": "Fetch tool could not reach the site; the browser reader loaded it without a block. The footer links Groupe Figaro, but the page does not state the relationship. Employer area offers posting a job; no prices or API are stated. Page is in French with no language selector shown. Legal notice names FIGARO CLASSIFIEDS (Paris) as the publisher. Footer shows the Groupe Figaro label. Prices are on the recruiter tariff page. No language switcher, API or partner page found in the links read. Recruiters post offers themselves through the recruiter space. No API or partner program is stated on the pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/cadremploi/",
  "indexable": true,
@@ -45,10 +45,10 @@
  "connections": [],
  "review": {
   "board_id": "cadremploi",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "languages;api_status;partner_program",
-  "note": "Homepage, legal notice, about, recruiter homepage and tariff pages read; no language options, API or partner page found.",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Recruiter pages describe posting offers online; no API or partner program is stated.",
   "method": "browser"
  },
  "owners": [],

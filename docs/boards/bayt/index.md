@@ -11,7 +11,7 @@ Bayt is a job board based in the United Arab Emirates. It was founded in 2000.
 - Partner program: unknown
 - Prominence: #23,784 globally, tier Established
 - Tags: General, Job board, Subscription
-- Review: Reviewed 2026-11-09. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 in fetch and a Cloudflare security challenge in the browser reader.
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 in fetch and in the browser reader.
 - Data status: secondary sources only
 
 ## Quick answers

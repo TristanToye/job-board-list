@@ -24,7 +24,7 @@
  "ingest_methods": [
   "job board posting"
  ],
- "notes": "Site says: \"dados de diversidade e acesso a API pública\" Brazilian recruiting and HR platform. Pricing page lists plans without prices. Partnership page invites partners and the integrations hub lists certified partner tools. No developer or API page was linked from the header or footer, so no api_status is recorded. Headquarters and parent company are no",
+ "notes": "Site says: \"dados de diversidade e acesso a API pública\" Brazilian recruiting and HR platform. Pricing page lists plans without prices. Partnership page invites partners and the integrations hub lists certified partner tools. No developer or API page was linked from the header or footer, so no api_status is recorded. Headquarters and parent company are no The partner page recruits partners for referral, resale, marketplace and strategic partnership models, paid by commission. No developer or API page was found in the homepage links.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/gupy/",
  "indexable": true,
@@ -55,11 +55,11 @@
  ],
  "review": {
   "board_id": "gupy",
-  "reviewed": "2026-11-26",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;api_status;ingest_methods",
-  "note": "Homepage, pricing, about, partnership and integrations hub read; no developer or API page linked and no headquarters stated.",
-  "method": "mixed"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partner page states the commission-based partner models; no API or developer page found on the homepage.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

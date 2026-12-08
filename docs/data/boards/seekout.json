@@ -44,10 +44,10 @@
  "connections": [],
  "review": {
   "board_id": "seekout",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "parent;languages;api_status",
-  "note": "Homepage, pricing, partners, about and MCP pages read; docs.seekout.com returned an HTTP 403 challenge page in the browser reader and was not retried.",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partners page read; docs.seekout.com returned HTTP 403 bot challenge and was not retried, so no API access route was confirmed.",
   "method": "browser"
  },
  "owners": [],

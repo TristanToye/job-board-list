@@ -11,7 +11,7 @@ Healthcarejobs.ie is a niche job board, focused on healthcare.
 - Partner program: unknown
 - Prominence: Not in top 1M
 - Tags: ATS integration, Healthcare, Job board, Pay per post
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: languages, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -28,6 +28,7 @@ Healthcarejobs.ie is a niche job board, focused on healthcare.
 - [Homepage about text](https://www.healthcarejobs.ie/) (Languages, checked 2026-11-09): "Healthcarejobs.ie is Ireland's longest running independent job board for in healthcare."
 - [Products page bulk offer](https://www.healthcarejobs.ie/products) (Business model and pricing, checked 2026-11-09): "Save 60% when you buy in bulk."
 - [Products page multiple job ad option](https://www.healthcarejobs.ie/products) (How jobs get in, checked 2026-11-09): "Automated job posting, ATS, Multiposters"
+- [For recruiters](https://www.healthcarejobs.ie/recruiter) (How jobs get in, checked 2026-12-08): "Connect with our targeted audience by posting jobs, searching our database & promoting your brand."
 
 Canonical page: https://jobboardlist.com/boards/healthcarejobs-ie/
-Last updated: 2026-11-09
+Last updated: 2026-12-08

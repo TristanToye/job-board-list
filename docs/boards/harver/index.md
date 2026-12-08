@@ -11,7 +11,7 @@ Harver is an HR technology vendor, focused on pre-employment assessment for high
 - Partner program: yes
 - Prominence: #58,904 globally, tier Established
 - Tags: ATS integration, HR and recruiting technology, Partner program
-- Review: Reviewed 2026-11-06. The board's own pages were read, but they do not state: owner, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -24,6 +24,7 @@ Harver is an HR technology vendor, focused on pre-employment assessment for high
 - [Integrations page](https://harver.com/integrations) (Partner program, checked 2026-11-06): "That's why we partner with leading ATS and TM providers to make integration simple and seamless."
 - [About Harver | Science-Backed Talent Decision Platform](https://harver.com/about-us/) (Existence and description, checked 2026-11-06): "Founded in 2015, Harver empowers talent teams to make better-informed hiring decisions using science and data."
 - [Integrations](https://harver.com/integrations/) (How jobs get in, checked 2026-11-06): "That’s why we partner with leading ATS and TM providers to make integration simple and seamless."
+- [ATS Integrations](https://harver.com/integrations) (How jobs get in, checked 2026-12-08): "That’s why we partner with leading ATS and TM providers to make integration simple and seamless."
 
 Canonical page: https://jobboardlist.com/boards/harver/
-Last updated: 2026-11-06
+Last updated: 2026-12-08

@@ -42,7 +42,14 @@
   "pay-per-click"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "simplyhired",
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "HTTP 403 with a Cloudflare Attention Required page in the browser reader; not retried.",
+  "method": "browser"
+ },
  "owners": [
   {
    "id": "recruit",

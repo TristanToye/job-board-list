@@ -41,17 +41,10 @@
     {
       "name": "Textkernel",
       "url": "https://www.textkernel.com",
-      "partner_program": "yes",
-      "partner_url": "https://www.textkernel.com/become-a-partner/",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "A become-a-partner page with a sign-up form exists. It does not state how API access is obtained.",
-      "sources": [
-        {
-          "field": "partner_program",
-          "url": "https://www.textkernel.com/become-a-partner/",
-          "title": "Become a partner",
-          "quote": "ACQUIRE CUSTOMERS AND FOSTER LOYALTY WITH SEAMLESS INTEGRATION OF OUR PROVEN, AI-POWERED TECHNOLOGY."
-        }
-      ]
+      "sources": []
     },
     {
       "name": "Yacht",
@@ -65,24 +58,18 @@
           "field": "ingest_methods",
           "url": "https://www.randstadprofessional.nl/opdrachtgevers/vacature-plaatsen",
           "title": "Vacature plaatsen",
-          "quote": "Geef via onderstaand formulier jouw vacature aan ons door."
+          "quote": "Geef via onderstaand formulier jouw vacature aan ons door.",
+          "check": "ok"
         }
       ]
     },
     {
       "name": "Randstad Digital",
       "url": "https://www.randstaddigital.com/",
-      "partner_program": "yes",
-      "partner_url": "https://www.randstaddigital.com/about/partnerships/",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "A partnerships page invites technology providers to partner. No API route was stated.",
-      "sources": [
-        {
-          "field": "partner_program",
-          "url": "https://www.randstaddigital.com/about/partnerships/",
-          "title": "Partnerships",
-          "quote": "ready to partner with randstad digital?"
-        }
-      ]
+      "sources": []
     },
     {
       "name": "Thrive Career Wellness",
@@ -95,7 +82,8 @@
           "field": "partner_program",
           "url": "https://thrivemycareer.com/",
           "title": "Home page partnerships pane",
-          "quote": "Explore opportunities to join our partner ecosystem."
+          "quote": "Explore opportunities to join our partner ecosystem.",
+          "check": "ok"
         }
       ]
     }

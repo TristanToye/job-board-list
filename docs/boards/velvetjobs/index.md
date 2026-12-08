@@ -11,7 +11,7 @@ VelvetJobs is an outplacement firm based in the United States, focused on outpla
 - Partner program: unknown
 - Prominence: #50,433 globally, tier Established
 - Tags: Free to post, Outplacement
-- Review: Reviewed 2026-11-06. Checked against the board's own site.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

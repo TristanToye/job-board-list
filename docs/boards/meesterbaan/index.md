@@ -11,7 +11,7 @@ MeesterBaan is a niche job board, focused on education.
 - Partner program: unknown
 - Prominence: #233,743 globally, tier Small
 - Tags: ATS integration, Education, Job board, Pay per post
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -11,6 +11,7 @@ CareerBuilder is a job board based in Puerto Rico. It was founded in 1995.
 - Partner program: unknown
 - Prominence: #3,703 globally, tier Large
 - Tags: General, Job board, Subscription
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 in the browser reader, marked blocked; not retried.
 - Data status: secondary sources only
 
 ## Quick answers

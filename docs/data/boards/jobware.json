@@ -22,7 +22,7 @@
  "partner_program": "yes",
  "partner_url": "https://www.jobware.de/fuer-arbeitgeber/jobboard-solutions",
  "ingest_methods": [],
- "notes": "",
+ "notes": "Job board solutions page (in German) describes partner job market products. No API, developer portal or feed specification is stated.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/jobware/",
  "indexable": true,
@@ -42,11 +42,11 @@
  "connections": [],
  "review": {
   "board_id": "jobware",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;business_model",
-  "note": "Parent, founding and partner program found. Impressum gives a Paderborn address and GmbH, but no country is stated. Employer prices not shown; the solutions page only describes products sold by job boards and partner revenue share (50 %).",
-  "method": "fetch"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Homepage and job board solutions page read; partner program stated, no API or feed spec.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

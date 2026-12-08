@@ -11,7 +11,7 @@ HireVue is an HR technology vendor, focused on video interviewing and skills ass
 - Partner program: yes
 - Prominence: #25,537 globally, tier Established
 - Tags: ATS integration, HR and recruiting technology, Partner program
-- Review: Reviewed 2026-11-06. The board's own pages were read, but they do not state: API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -24,6 +24,8 @@ HireVue is an HR technology vendor, focused on video interviewing and skills ass
 - [Homepage integrations](https://www.hirevue.com) (How jobs get in, checked 2026-11-06): "integrates with many leading applicant tracking systems (ATS) and HR platforms"
 - [Integrations page](https://www.hirevue.com/integrations) (Partner program, checked 2026-11-06): "Certified Integration Partner Program"
 - [About](https://www.hirevue.com/about) (Existence and description, checked 2026-11-06): "Hirevue was founded in 2004 based on the idea that people are more than bullets on a resume."
+- [Certified integration partner program](https://www.hirevue.com/platform/integrations/partner-program) (Partner program, checked 2026-12-08): "Want to become a certified integration partner?"
+- [Integrations](https://www.hirevue.com/integrations) (How jobs get in, checked 2026-12-08): "Pre-built certified integration with 140+ live customers."
 
 Canonical page: https://jobboardlist.com/boards/hirevue/
-Last updated: 2026-11-06
+Last updated: 2026-12-08

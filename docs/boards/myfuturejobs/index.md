@@ -11,7 +11,7 @@ MYFutureJobs is a government job site.
 - Partner program: unknown
 - Prominence: #531,072 globally, tier Small
 - Tags: Free to post, General, Government operated, Public employment service, Job board, Public sector
-- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: headquarters, founding year, API access, partner program, how jobs get in.
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. Employer page returned HTTP 503 in fetch and in the browser reader; homepage (HTTP 200) states no API.
 - Data status: partly verified against its own site
 
 ## Quick answers

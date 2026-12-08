@@ -15,7 +15,7 @@ Employers pay for clicks or applications on sponsored jobs. 20 entries in the di
 - [apna](https://jobboardlist.com/boards/apna/): board
 - [Joveo](https://jobboardlist.com/boards/joveo/): programmatic-distribution, Partner-only API
 - [Xpatjobs](https://jobboardlist.com/boards/xpatjobs/): niche-board
-- [Talroo](https://jobboardlist.com/boards/talroo/): programmatic-distribution
+- [Talroo](https://jobboardlist.com/boards/talroo/): programmatic-distribution, Self-serve API key
 - [Glassdoor](https://jobboardlist.com/boards/glassdoor/): board+reviews, Partner-only API
 - [ESL Cafe](https://jobboardlist.com/boards/esl-cafe/): niche-board
 - [LinkedIn](https://jobboardlist.com/boards/linkedin/): social-network+board, Partner-only API

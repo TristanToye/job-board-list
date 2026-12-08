@@ -24,7 +24,7 @@
  "ingest_methods": [
   "job board posting"
  ],
- "notes": "",
+ "notes": "The marketplace page labels an 'APIs & Developer Resources' section but no link to it was found in the page links.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/paylocity-recruiting/",
  "indexable": true,
@@ -41,7 +41,14 @@
   "partner-program"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "paylocity-recruiting",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Marketplace and tech partner pages read; the developer resources link was not reachable and no API access route was stated.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -67,6 +74,14 @@
    "title": "HCM, Finance, and IT Integration Marketplace | Paylocity",
    "accessed": "2026-11-23",
    "quote": "Learn more about becoming a Marketplace Partner today.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.paylocity.com/who-we-serve/partners/tech-partners/",
+   "title": "Tech Partners",
+   "accessed": "2026-12-08",
+   "quote": "The Accelerate Partner Program enables technology providers to build, grow, and thrive within our ecosystem.",
    "quote_check": "ok"
   }
  ]

@@ -11,6 +11,7 @@ GC Jobs is a government job site based in Canada, focused on federal public serv
 - Partner program: unknown
 - Prominence: Not in top 1M
 - Tags: Government operated, Public employment service, Job board, Publicly funded, Public sector
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

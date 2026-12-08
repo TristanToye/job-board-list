@@ -19,7 +19,7 @@
  "segment": "",
  "parent": "",
  "business_model": "pay per applicant (CPA+ option) and software subscription for ATS users",
- "api_status": "unknown",
+ "api_status": "partner-only",
  "api_docs_url": "",
  "partner_program": "yes",
  "partner_url": "https://www.vonq.com/vonq-hapi-partner-support/",
@@ -27,7 +27,7 @@
   "ATS integration",
   "API"
  ],
- "notes": "Site says: \"giving customers access to 5.000+ job boards and media channels.\" Recruitment marketing and multiposting group with the EQO platform and EQO HAPI for ATS, CRM and HCM partners. Access to the API is described through joining the partner ecosystem; no public developer docs found. Headquarters and parent not stated on pages read.",
+ "notes": "Site says: \"giving customers access to 5.000+ job boards and media channels.\" Recruitment marketing and multiposting group with the EQO platform and EQO HAPI for ATS, CRM and HCM partners. Access to the API is described through joining the partner ecosystem; no public developer docs found. Headquarters and parent not stated on pages read. HAPI is offered through a partner contract. The HAPI pages send visitors to contact and demo requests.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/vonq/",
  "indexable": true,
@@ -40,6 +40,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-partner-only",
   "ats-integration",
   "job-distribution",
   "partner-program",
@@ -76,11 +77,11 @@
  ],
  "review": {
   "board_id": "vonq",
-  "reviewed": "2026-11-12",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages",
-  "note": "EQO HAPI page states CPA+ pricing, a partner ecosystem and a 5,000+ board marketplace; headquarters, parent and a language list beyond EN were not stated on pages read.",
-  "method": "mixed"
+  "fields_not_found": "ingest_methods",
+  "note": "HAPI partner support and HAPI pages read; no ingest method sentence found.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -139,6 +140,22 @@
    "title": "EQO HAPI",
    "accessed": "2026-11-12",
    "quote": "giving customers access to 5.000+ job boards and media channels.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://www.vonq.com/vonq-hapi-partner-support/",
+   "title": "HAPI partner support",
+   "accessed": "2026-12-08",
+   "quote": "As recruitment experts with real experience, we understand what our VONQ Hiring API (HAPI), partners are stepping into.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.vonq.com/vonq-hapi-partner-support/",
+   "title": "HAPI partner support",
+   "accessed": "2026-12-08",
+   "quote": "As recruitment experts with real experience, we understand what our VONQ Hiring API (HAPI), partners are stepping into.",
    "quote_check": "ok"
   }
  ]

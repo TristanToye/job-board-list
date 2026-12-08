@@ -49,10 +49,10 @@
  "connections": [],
  "review": {
   "board_id": "sheryan-dubai-health-authority",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;business_model;api_status;partner_program",
-  "note": "Opportunities page read; an alternate facilities path returned no content; no prices or API statement found.",
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "First read returned HTTP 502, retry returned HTTP 200 with no API or partner link.",
   "method": "browser"
  },
  "owners": [],

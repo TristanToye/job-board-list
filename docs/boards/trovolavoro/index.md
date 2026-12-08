@@ -11,7 +11,7 @@ Trovolavoro is a job board based in Switzerland. It was founded in 2007.
 - Partner program: unknown
 - Prominence: Not in top 1M
 - Tags: Free to post, General, Job board, Subscription
-- Review: Reviewed 2026-11-06. Checked against the board's own site.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -25,6 +25,7 @@ Trovolavoro is a job board based in Switzerland. It was founded in 2007.
 - [Chi siamo](https://trovolavoro.com/chi-siamo/) (Existence and description, checked 2026-11-06): "Trovolavoro nasce nel 2007"
 - [Chi siamo](https://trovolavoro.com/chi-siamo/) (Ownership, checked 2026-11-06): "oggi è parte di Arca24, azienda del gruppo TeamSystem."
 - [Pubblica offerte di lavoro | Primo annuncio Gratuito](https://trovolavoro.com/aziende/) (Business model and pricing, checked 2026-11-06): "Primo annuncio Gratuito"
+- [Companies page](https://trovolavoro.com/aziende/) (How jobs get in, checked 2026-12-08): "Pubblica offerte di lavoro oppure cerca direttamente nel nostro database di candidati qualificati."
 
 Canonical page: https://jobboardlist.com/boards/trovolavoro/
-Last updated: 2026-11-06
+Last updated: 2026-12-08

@@ -24,8 +24,10 @@
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
- "ingest_methods": [],
- "notes": "Parent not stated. A sister site for London is linked, and the relationship is not described. Developer, API and partner links on the homepage are skill-tag pages only. The basic package includes an email job alert listing and social posts.",
+ "ingest_methods": [
+  "manual posting"
+ ],
+ "notes": "Parent not stated. A sister site for London is linked, and the relationship is not described. Developer, API and partner links on the homepage are skill-tag pages only. The basic package includes an email job alert listing and social posts. Employers submit job posts through a submit-a-job form, and posts are published after payment. No API or feed page was found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/berlin-startup-jobs/",
  "indexable": true,
@@ -45,11 +47,11 @@
  "connections": [],
  "review": {
   "board_id": "berlin-startup-jobs",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country",
-  "note": "About page states founding year. It states jobs must be based in Berlin, but no headquarters statement was found.",
-  "method": "fetch"
+  "fields_not_found": "api_status;partner_program",
+  "note": "Submit-a-job page read; posts are submitted through a form. No API or feed stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -84,6 +86,14 @@
    "title": "About",
    "accessed": "2026-11-06",
    "quote": "It was founded in 2011",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://berlinstartupjobs.com/submit-a-job/",
+   "title": "Post a job",
+   "accessed": "2026-12-08",
+   "quote": "Reviewed and published upon receipt of payment.",
    "quote_check": "ok"
   }
  ]

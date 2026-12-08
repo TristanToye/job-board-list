@@ -60,7 +60,14 @@
    "quote": "Canada-Specific Job Boards CanadaJobs.com CareerBeacon Wow Jobs"
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "careerbeacon",
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "HTTP 403 Cloudflare security challenge in fetch; browser reader also reported blocked.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [

@@ -11,7 +11,7 @@ Randstad is a staffing agency based in the Netherlands, focused on general and s
 - Partner program: unknown
 - Prominence: #22,715 globally, tier Established
 - Tags: General, Staffing agency
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: languages, owner, pricing and business model, partner program, how jobs get in.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in, languages.
 - Data status: partly verified against its own site
 
 ## Quick answers

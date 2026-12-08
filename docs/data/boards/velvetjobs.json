@@ -24,7 +24,7 @@
  "ingest_methods": [
   "manual posting"
  ],
- "notes": "",
+ "notes": "Employers create an account and post jobs themselves. The post-a-job page mentions no API or feed.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/velvetjobs/",
  "indexable": true,
@@ -43,11 +43,11 @@
  "connections": [],
  "review": {
   "board_id": "velvetjobs",
-  "reviewed": "2026-11-06",
-  "outcome": "verified",
-  "fields_not_found": "",
-  "note": "Terms of use name VelvetJobs LLC and state operation from offices within the USA. About page gives Los Angeles only.",
-  "method": "fetch"
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Homepage and post-a-job page read, HTTP 200; employer self-posting confirmed, no API mentioned.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

@@ -11,7 +11,7 @@ TaskRabbit is a freelance marketplace, focused on local on-demand task and erran
 - Partner program: yes
 - Prominence: #15,164 globally, tier Established
 - Tags: Freelance marketplace, Partner program
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, languages, owner, pricing and business model, how jobs get in.
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. Homepage loaded; the partner page /blog/partner-lp returned HTTP 403 in the browser reader, marked blocked.
 - Data status: partly verified against its own site
 
 ## Quick answers

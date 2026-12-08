@@ -11,7 +11,7 @@ Gradireland is a niche job board, focused on graduates.
 - Partner program: unknown
 - Prominence: #336,145 globally, tier Small
 - Tags: Graduates and students, Job board, Subscription
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, languages.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

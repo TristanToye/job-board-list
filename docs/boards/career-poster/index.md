@@ -11,7 +11,7 @@ Career Poster is a job multiposting and distribution service based in the United
 - Partner program: unknown
 - Prominence: Not in top 1M
 - Tags: Job distribution, Pay per post, Subscription
-- Review: Reviewed 2026-11-12. Some facts checked against the board's own site. Not stated there: languages, API access, partner program, owner.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

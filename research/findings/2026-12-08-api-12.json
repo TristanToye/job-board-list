@@ -5,38 +5,60 @@
     {
       "name": "99designs",
       "url": "https://www.99designs.com",
-      "partner_program": "yes",
-      "partner_url": "https://www.99designs.com/affiliates",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Affiliate (referral) program only. The homepage and affiliates page show no developer, API or job feed access.",
-      "sources": [
-        {"field": "partner_program", "url": "https://www.99designs.com/affiliates", "title": "Become an affiliate", "quote": "Earn uncapped commissions when you refer new customers to 99designs."}
-      ]
+      "sources": []
     },
     {
       "name": "VelvetJobs",
       "url": "https://www.velvetjobs.com",
-      "ingest_methods": ["manual posting"],
+      "ingest_methods": [
+        "manual posting"
+      ],
       "notes": "Employers create an account and post jobs themselves. The post-a-job page mentions no API or feed.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://www.velvetjobs.com/post-a-job", "title": "Post a Job", "quote": "Create an Employer Account & Post Jobs for Free"}
+        {
+          "field": "ingest_methods",
+          "url": "https://www.velvetjobs.com/post-a-job",
+          "title": "Post a Job",
+          "quote": "Create an Employer Account & Post Jobs for Free",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Aplikuj.pl",
       "url": "https://www.aplikuj.pl",
-      "ingest_methods": ["ATS integration"],
+      "ingest_methods": [
+        "ATS integration"
+      ],
       "notes": "The employer page says it integrates with named recruitment systems. A page heading mentions an API but gives no access route.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://www.aplikuj.pl/dla-pracodawcow", "title": "For employers", "quote": "Aplikuj.pl zapewnia płynną integrację z najpopularniejszymi rozwiązaniami na rynku, takimi jak eRecruiter, Traffit, Elevato, Element czy Hrappka."}
+        {
+          "field": "ingest_methods",
+          "url": "https://www.aplikuj.pl/dla-pracodawcow",
+          "title": "For employers",
+          "quote": "Aplikuj.pl zapewnia płynną integrację z najpopularniejszymi rozwiązaniami na rynku, takimi jak eRecruiter, Traffit, Elevato, Element czy Hrappka.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Trabajos.com",
       "url": "https://www.trabajos.com/",
-      "ingest_methods": ["manual posting"],
+      "ingest_methods": [
+        "manual posting"
+      ],
       "notes": "Employer services page lists a free single posting and paid packs. It mentions no API or feed.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://www.trabajos.com/empresas/servicios/", "title": "Employer services", "quote": "Publica GRATIS tus ofertas de empleo."}
+        {
+          "field": "ingest_methods",
+          "url": "https://www.trabajos.com/empresas/servicios/",
+          "title": "Employer services",
+          "quote": "Publica GRATIS tus ofertas de empleo.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -46,7 +68,13 @@
       "api_docs_url": "https://www.jobspikr.com/jobspikr-api/",
       "notes": "Job Search, Expired Jobs and Aggregation APIs are described. The API page says to contact support for details, and shows a sign-up button and a Talk To Us button.",
       "sources": [
-        {"field": "api_status", "url": "https://www.jobspikr.com/jobspikr-api/", "title": "Job Search API", "quote": "For more details, explore our API documentation or reach out to our support team."}
+        {
+          "field": "api_status",
+          "url": "https://www.jobspikr.com/jobspikr-api/",
+          "title": "Job Search API",
+          "quote": "For more details, explore our API documentation or reach out to our support team.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -57,22 +85,137 @@
       "partner_url": "https://www.clockworkrecruiting.com/partners-integrations",
       "notes": "The partners page says to get in touch to become a partner or build an integration. It links an MCP connector for Claude and ChatGPT.",
       "sources": [
-        {"field": "api_status", "url": "https://www.clockworkrecruiting.com/partners-integrations", "title": "Partners and integrations", "quote": "If you are interested in becoming a Clockwork Partner or building an integration with Clockwork, get in touch with us."},
-        {"field": "partner_program", "url": "https://www.clockworkrecruiting.com/partners-integrations", "title": "Partners and integrations", "quote": "Click below to get in touch and learn more about our partnerships program, API documentation and integration process."}
+        {
+          "field": "api_status",
+          "url": "https://www.clockworkrecruiting.com/partners-integrations",
+          "title": "Partners and integrations",
+          "quote": "If you are interested in becoming a Clockwork Partner or building an integration with Clockwork, get in touch with us.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.clockworkrecruiting.com/partners-integrations",
+          "title": "Partners and integrations",
+          "quote": "Click below to get in touch and learn more about our partnerships program, API documentation and integration process.",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "99designs", "url": "https://www.99designs.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Homepage and affiliates page read, HTTP 200; partner program confirmed, no API or developer page linked."},
-    {"name": "Japan Institute for Labour Policy and Training", "url": "https://www.jil.go.jp/english/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and sitemap read, HTTP 200; neither states an API, developer or partner programme."},
-    {"name": "VelvetJobs", "url": "https://www.velvetjobs.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Homepage and post-a-job page read, HTTP 200; employer self-posting confirmed, no API mentioned."},
-    {"name": "AlmaLaurea", "url": "https://www.almalaurea.it/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and employer job-posting page read, HTTP 200; they describe a request form for posting, with no API or feed."},
-    {"name": "Aplikuj.pl", "url": "https://www.aplikuj.pl", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Homepage and employer page read, HTTP 200; ATS integration confirmed, API access route not stated."},
-    {"name": "Trabajos.com", "url": "https://www.trabajos.com/", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Homepage, employer page and services page read, HTTP 200; manual posting confirmed, no API or feed."},
-    {"name": "Werken bij de Overheid", "url": "https://www.werkenbijdeoverheid.nl", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and about page read, HTTP 200; they describe employer sign-up by helpdesk email, with no API or feed."},
-    {"name": "JobsPikr", "url": "https://www.jobspikr.com", "outcome": "partially-verified", "fields_not_found": ["partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and API page read, HTTP 200; API access by contacting support confirmed."},
-    {"name": "Yemplea", "url": "https://yemplea.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and employer hiring page read, HTTP 200; free posting described, no API or feed."},
-    {"name": "Clockwork Recruiting", "url": "https://www.clockworkrecruiting.com", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "Homepage and partners page read, HTTP 200; partner and integration access by contact confirmed."}
+    {
+      "name": "99designs",
+      "url": "https://www.99designs.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and affiliates page read, HTTP 200; partner program confirmed, no API or developer page linked."
+    },
+    {
+      "name": "Japan Institute for Labour Policy and Training",
+      "url": "https://www.jil.go.jp/english/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and sitemap read, HTTP 200; neither states an API, developer or partner programme."
+    },
+    {
+      "name": "VelvetJobs",
+      "url": "https://www.velvetjobs.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Homepage and post-a-job page read, HTTP 200; employer self-posting confirmed, no API mentioned."
+    },
+    {
+      "name": "AlmaLaurea",
+      "url": "https://www.almalaurea.it/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer job-posting page read, HTTP 200; they describe a request form for posting, with no API or feed."
+    },
+    {
+      "name": "Aplikuj.pl",
+      "url": "https://www.aplikuj.pl",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer page read, HTTP 200; ATS integration confirmed, API access route not stated."
+    },
+    {
+      "name": "Trabajos.com",
+      "url": "https://www.trabajos.com/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Homepage, employer page and services page read, HTTP 200; manual posting confirmed, no API or feed."
+    },
+    {
+      "name": "Werken bij de Overheid",
+      "url": "https://www.werkenbijdeoverheid.nl",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and about page read, HTTP 200; they describe employer sign-up by helpdesk email, with no API or feed."
+    },
+    {
+      "name": "JobsPikr",
+      "url": "https://www.jobspikr.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and API page read, HTTP 200; API access by contacting support confirmed."
+    },
+    {
+      "name": "Yemplea",
+      "url": "https://yemplea.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and employer hiring page read, HTTP 200; free posting described, no API or feed."
+    },
+    {
+      "name": "Clockwork Recruiting",
+      "url": "https://www.clockworkrecruiting.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and partners page read, HTTP 200; partner and integration access by contact confirmed."
+    }
   ],
   "blocked": []
 }

@@ -11,7 +11,7 @@ Hirebridge is an applicant tracking system, focused on applicant tracking for hi
 - Partner program: yes
 - Prominence: #235,544 globally, tier Small
 - Tags: Applicant tracking system, Partner program
-- Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: headquarters, languages, pricing and business model, API access, owner.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

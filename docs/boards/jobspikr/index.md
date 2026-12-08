@@ -7,16 +7,18 @@ JobsPikr is a job data provider, focused on real-time job posting data feeds and
 - Founded: 2017
 - Owner: PromptCloud
 - Languages: not recorded
-- API status: API status unknown
+- API status: API key on request (https://www.jobspikr.com/jobspikr-api/)
 - Partner program: unknown
 - Prominence: #604,036 globally, tier Small
-- Tags: Subscription
-- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: headquarters, languages, API access, partner program.
+- Tags: API on request, Subscription
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
 
 **Who owns JobsPikr?** This directory records the parent of JobsPikr as PromptCloud.
+
+**Does JobsPikr have an API?** According to this directory, JobsPikr issues API keys or feeds on request. Documentation: https://www.jobspikr.com/jobspikr-api/.
 
 **How large is JobsPikr?** JobsPikr ranks #604,036 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Small tier. This measures how widely the site is linked to, not traffic or job volume.
 
@@ -30,6 +32,7 @@ JobsPikr is a job data provider, focused on real-time job posting data feeds and
 - [Data pricing](https://www.jobspikr.com/jobspikr-data-pricing/) (Business model and pricing, checked 2026-12-08): "Kickstart your business with our affordable Plan."
 - [Homepage](https://www.jobspikr.com/) (Note, checked 2026-12-08): "Job signals from 100+ countries and 70K+ sources, refreshed daily."
 - [JobsPikr API](https://www.jobspikr.com/jobspikr-api/) (Note, checked 2026-12-08): "Search results are delivered in JSON or XML format, facilitating easy integration and display in your application."
+- [Job Search API](https://www.jobspikr.com/jobspikr-api/) (API access, checked 2026-12-08): "For more details, explore our API documentation or reach out to our support team."
 
 Canonical page: https://jobboardlist.com/boards/jobspikr/
 Last updated: 2026-12-08

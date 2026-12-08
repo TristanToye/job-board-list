@@ -5,10 +5,18 @@
     {
       "name": "SAPO Emprego",
       "url": "https://emprego.sapo.pt",
-      "ingest_methods": ["API"],
+      "ingest_methods": [
+        "API"
+      ],
       "notes": "The employer registration page says a free API is provided for publishing job ads. The page does not say how to obtain access or where its documentation is.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://emprego.sapo.pt/register/company", "title": "Registo de empresa no SAPO Emprego", "quote": "Disponibilizamos uma API gratuita para que possa publicar anúncios de forma mais simples."}
+        {
+          "field": "ingest_methods",
+          "url": "https://emprego.sapo.pt/register/company",
+          "title": "Registo de empresa no SAPO Emprego",
+          "quote": "Disponibilizamos uma API gratuita para que possa publicar anúncios de forma mais simples.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -20,45 +28,154 @@
       "partner_url": "https://www.crelate.com/marketplace",
       "notes": "API keys are self-provisioned from the user profile. The docs say an organization administrator must enable API access for non-admin users. The marketplace lists integration partners and a request form for new integrations.",
       "sources": [
-        {"field": "api_status", "url": "https://app.crelate.com/api3/docs/index.html", "title": "Crelate API v3 documentation", "quote": "An API key can be provisioned under Manage Your Profile and Preferences."},
-        {"field": "partner_program", "url": "https://www.crelate.com/marketplace", "title": "Crelate Partner Marketplace", "quote": "Choose from over 80 Crelate integration partners and assemble a recruitment tech stack that works for your business."}
+        {
+          "field": "api_status",
+          "url": "https://app.crelate.com/api3/docs/index.html",
+          "title": "Crelate API v3 documentation",
+          "quote": "An API key can be provisioned under Manage Your Profile and Preferences.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.crelate.com/marketplace",
+          "title": "Crelate Partner Marketplace",
+          "quote": "Choose from over 80 Crelate integration partners and assemble a recruitment tech stack that works for your business.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Hotelcareer",
       "url": "https://www.hotelcareer.de",
-      "partner_program": "yes",
-      "partner_url": "https://www.hotelcareer.de/arbeitgeber/kooperationen-partner",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "The partner page describes a reach network of partner job sites, media partners and training institutes. It does not describe an API or job feed.",
-      "sources": [
-        {"field": "partner_program", "url": "https://www.hotelcareer.de/arbeitgeber/kooperationen-partner", "title": "Reichweitenpartner", "quote": "Dazu benötigt es ein ausgedehntes Netzwerk an strategischen Kooperationspartnern."}
-      ]
+      "sources": []
     },
     {
       "name": "CareerJunction",
       "url": "https://www.careerjunction.co.za",
-      "partner_program": "yes",
-      "partner_url": "https://www.careerjunction.co.za/partners",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Jobs posted on CareerJunction are syndicated to a list of partner sites. The partners page does not describe an API or feed for employers.",
-      "sources": [
-        {"field": "partner_program", "url": "https://www.careerjunction.co.za/partners", "title": "Partners", "quote": "When your jobs are advertised on CareerJunction, they are automatically published to our partner sites below for additional exposure at no extra cost*."}
-      ]
+      "sources": []
     }
   ],
   "reviews": [
-    {"name": "SAPO Emprego", "url": "https://emprego.sapo.pt", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Employer registration page says a free API exists, but no page found says how access is obtained; homepage links show no developer page."},
-    {"name": "meinestadt.de", "url": "https://www.meinestadt.de", "outcome": "unreachable", "fields_not_found": [], "method": "browser", "note": "Browser reader timed out after 30 seconds on two attempts; no page could be read."},
-    {"name": "İŞKUR (Türkiye İş Kurumu)", "url": "https://www.iskur.gov.tr", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and its full link list (HTTP 200) show no API, developer, partner or feed page."},
-    {"name": "Praca.pl", "url": "https://www.praca.pl", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "HTTP 403 Cloudflare challenge page in the browser reader; not retried."},
-    {"name": "Crelate", "url": "https://www.crelate.com", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "API documentation states API key access; marketplace lists integration partners. No stated job ingest method."},
-    {"name": "Hotelcareer", "url": "https://www.hotelcareer.de", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner page (HTTP 200) describes a reach partner network. Employer booking page mentions no API or feed."},
-    {"name": "CareerJunction", "url": "https://www.careerjunction.co.za", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Homepage, partners and about pages (HTTP 200) state syndication to partner sites but no API or feed."},
-    {"name": "MYFutureJobs", "url": "https://myfuturejobs.gov.my", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "Employer page returned HTTP 503 in fetch and in the browser reader; homepage (HTTP 200) states no API."},
-    {"name": "CVMarket.lv", "url": "https://www.cvmarket.lv", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage (HTTP 200 on retry, one 502 before) and its links show employer login and job posting only; no API or partner page."},
-    {"name": "TopTrabajos", "url": "https://www.toptrabajos.com/mx", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and ATS page (HTTP 200) describe an AI ATS and free job posting; neither mentions an API, feed or partner program."}
+    {
+      "name": "SAPO Emprego",
+      "url": "https://emprego.sapo.pt",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Employer registration page says a free API exists, but no page found says how access is obtained; homepage links show no developer page."
+    },
+    {
+      "name": "meinestadt.de",
+      "url": "https://www.meinestadt.de",
+      "outcome": "unreachable",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "Browser reader timed out after 30 seconds on two attempts; no page could be read."
+    },
+    {
+      "name": "İŞKUR (Türkiye İş Kurumu)",
+      "url": "https://www.iskur.gov.tr",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and its full link list (HTTP 200) show no API, developer, partner or feed page."
+    },
+    {
+      "name": "Praca.pl",
+      "url": "https://www.praca.pl",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "HTTP 403 Cloudflare challenge page in the browser reader; not retried."
+    },
+    {
+      "name": "Crelate",
+      "url": "https://www.crelate.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "API documentation states API key access; marketplace lists integration partners. No stated job ingest method."
+    },
+    {
+      "name": "Hotelcareer",
+      "url": "https://www.hotelcareer.de",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner page (HTTP 200) describes a reach partner network. Employer booking page mentions no API or feed."
+    },
+    {
+      "name": "CareerJunction",
+      "url": "https://www.careerjunction.co.za",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, partners and about pages (HTTP 200) state syndication to partner sites but no API or feed."
+    },
+    {
+      "name": "MYFutureJobs",
+      "url": "https://myfuturejobs.gov.my",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "Employer page returned HTTP 503 in fetch and in the browser reader; homepage (HTTP 200) states no API."
+    },
+    {
+      "name": "CVMarket.lv",
+      "url": "https://www.cvmarket.lv",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage (HTTP 200 on retry, one 502 before) and its links show employer login and job posting only; no API or partner page."
+    },
+    {
+      "name": "TopTrabajos",
+      "url": "https://www.toptrabajos.com/mx",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and ATS page (HTTP 200) describe an AI ATS and free job posting; neither mentions an API, feed or partner program."
+    }
   ],
   "blocked": [
-    {"name": "Praca.pl", "url": "https://www.praca.pl", "reason": "HTTP 403 Cloudflare challenge"},
-    {"name": "MYFutureJobs", "url": "https://myfuturejobs.gov.my", "reason": "HTTP 503 on employer page"}
+    {
+      "name": "Praca.pl",
+      "url": "https://www.praca.pl",
+      "reason": "HTTP 403 Cloudflare challenge"
+    },
+    {
+      "name": "MYFutureJobs",
+      "url": "https://myfuturejobs.gov.my",
+      "reason": "HTTP 503 on employer page"
+    }
   ]
 }

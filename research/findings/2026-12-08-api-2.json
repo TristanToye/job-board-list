@@ -5,38 +5,60 @@
     {
       "name": "Codeable",
       "url": "https://codeable.io",
-      "partner_program": "yes",
-      "partner_url": "https://www.codeable.io/partner-program/",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Codeable runs a strategic partners program for referral partners. No API or job intake method is stated on the pages read.",
-      "sources": [
-        {"field": "partner_program", "url": "https://www.codeable.io/partner-program/", "title": "Strategic partners program", "quote": "Connect your customers with reliable, pre-vetted experts who deliver."}
-      ]
+      "sources": []
     },
     {
       "name": "Cadremploi",
       "url": "https://www.cadremploi.fr/",
-      "ingest_methods": ["manual posting"],
+      "ingest_methods": [
+        "manual posting"
+      ],
       "notes": "Recruiters post offers themselves through the recruiter space. No API or partner program is stated on the pages read.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://espace-recruteurs.cadremploi.fr/", "title": "Recruiter space", "quote": "Publiez en 2 minutes et touchez 2 millions de cadres actifs et passifs."}
+        {
+          "field": "ingest_methods",
+          "url": "https://espace-recruteurs.cadremploi.fr/",
+          "title": "Recruiter space",
+          "quote": "Publiez en 2 minutes et touchez 2 millions de cadres actifs et passifs.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "JobServe",
       "url": "http://www.jobserve.com",
-      "ingest_methods": ["manual posting"],
+      "ingest_methods": [
+        "manual posting"
+      ],
       "notes": "Employers post jobs through the products page. The partners page lists partner job sites but states no route for new partners.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://www.jobserve.com/gb/en/employers/products", "title": "Our Products", "quote": "For the employer, the simplest and most effective way to find staff is to post a job advertisement."}
+        {
+          "field": "ingest_methods",
+          "url": "https://www.jobserve.com/gb/en/employers/products",
+          "title": "Our Products",
+          "quote": "For the employer, the simplest and most effective way to find staff is to post a job advertisement.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "StudentJob NL",
       "url": "https://www.studentjob.nl",
-      "ingest_methods": ["manual posting"],
+      "ingest_methods": [
+        "manual posting"
+      ],
       "notes": "Employers place vacancies online through the employer page. No API or partner program is stated on the pages read.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://www.studentjob.nl/personeel-gezocht", "title": "Employer page", "quote": "Je kunt snel en gemakkelijk vacatures online plaatsen."}
+        {
+          "field": "ingest_methods",
+          "url": "https://www.studentjob.nl/personeel-gezocht",
+          "title": "Employer page",
+          "quote": "Je kunt snel en gemakkelijk vacatures online plaatsen.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -46,30 +68,147 @@
       "partner_url": "https://www.mokahr.io/partner/",
       "notes": "Moka has a partner network that invites integrations. No API access route or job intake method is stated on the pages read.",
       "sources": [
-        {"field": "partner_program", "url": "https://www.mokahr.io/partner/", "title": "Moka Partner Network", "quote": "Build an integration, reach new customers, and grow with a scaling partner network"}
+        {
+          "field": "partner_program",
+          "url": "https://www.mokahr.io/partner/",
+          "title": "Moka Partner Network",
+          "quote": "Build an integration, reach new customers, and grow with a scaling partner network",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Healthcarejobs.ie",
       "url": "https://www.healthcarejobs.ie",
-      "ingest_methods": ["manual posting"],
+      "ingest_methods": [
+        "manual posting"
+      ],
       "notes": "Recruiters post jobs on the site through the recruiter page. No API or partner program is stated on the pages read.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://www.healthcarejobs.ie/recruiter", "title": "For recruiters", "quote": "Connect with our targeted audience by posting jobs, searching our database & promoting your brand."}
+        {
+          "field": "ingest_methods",
+          "url": "https://www.healthcarejobs.ie/recruiter",
+          "title": "For recruiters",
+          "quote": "Connect with our targeted audience by posting jobs, searching our database & promoting your brand.",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "Zoho Recruit", "url": "https://www.zoho.com/recruit/staffing-agency-software.html", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Integrations and pricing pages state no API access route; the Developer / API Guide on help.zoho.com returned no text."},
-    {"name": "lavoro.gov.it (Ministry of Labour)", "url": "https://www.lavoro.gov.it/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Open Data page describes downloadable datasets and the RSS page lists news items; no API or job feed is stated."},
-    {"name": "Cadremploi", "url": "https://www.cadremploi.fr/", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Recruiter pages describe posting offers online; no API or partner program is stated."},
-    {"name": "Codeable", "url": "https://codeable.io", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner program page is confirmed; no API or job intake method is stated."},
-    {"name": "JobServe", "url": "http://www.jobserve.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Products page states how employers post jobs; partners page gives no route to become a partner and no API is stated."},
-    {"name": "Kalibrr", "url": "https://www.kalibrr.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Employers page describes posting jobs to job sites and AI matching; no API or partner program is stated."},
-    {"name": "StudentJob NL", "url": "https://www.studentjob.nl", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Employer page states vacancies can be placed online; no API or partner program is stated."},
-    {"name": "Moka ATS (MokaHR)", "url": "https://www.mokahr.io", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner page confirms a partner program; no API access route or job intake method is stated."},
-    {"name": "jobwinner.ch", "url": "https://www.jobwinner.ch", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and footer links show no API, developer or partner page; only the homepage was read."},
-    {"name": "Healthcarejobs.ie", "url": "https://www.healthcarejobs.ie", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Recruiter page confirms posting jobs on the site; no API or partner program is stated."}
+    {
+      "name": "Zoho Recruit",
+      "url": "https://www.zoho.com/recruit/staffing-agency-software.html",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Integrations and pricing pages state no API access route; the Developer / API Guide on help.zoho.com returned no text."
+    },
+    {
+      "name": "lavoro.gov.it (Ministry of Labour)",
+      "url": "https://www.lavoro.gov.it/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Open Data page describes downloadable datasets and the RSS page lists news items; no API or job feed is stated."
+    },
+    {
+      "name": "Cadremploi",
+      "url": "https://www.cadremploi.fr/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Recruiter pages describe posting offers online; no API or partner program is stated."
+    },
+    {
+      "name": "Codeable",
+      "url": "https://codeable.io",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner program page is confirmed; no API or job intake method is stated."
+    },
+    {
+      "name": "JobServe",
+      "url": "http://www.jobserve.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Products page states how employers post jobs; partners page gives no route to become a partner and no API is stated."
+    },
+    {
+      "name": "Kalibrr",
+      "url": "https://www.kalibrr.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Employers page describes posting jobs to job sites and AI matching; no API or partner program is stated."
+    },
+    {
+      "name": "StudentJob NL",
+      "url": "https://www.studentjob.nl",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Employer page states vacancies can be placed online; no API or partner program is stated."
+    },
+    {
+      "name": "Moka ATS (MokaHR)",
+      "url": "https://www.mokahr.io",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner page confirms a partner program; no API access route or job intake method is stated."
+    },
+    {
+      "name": "jobwinner.ch",
+      "url": "https://www.jobwinner.ch",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and footer links show no API, developer or partner page; only the homepage was read."
+    },
+    {
+      "name": "Healthcarejobs.ie",
+      "url": "https://www.healthcarejobs.ie",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Recruiter page confirms posting jobs on the site; no API or partner program is stated."
+    }
   ],
   "blocked": []
 }

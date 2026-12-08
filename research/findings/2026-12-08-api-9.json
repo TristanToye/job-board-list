@@ -5,45 +5,27 @@
     {
       "name": "Idealist",
       "url": "https://www.idealist.org",
-      "api_status": "on-request",
+      "api_status": null,
       "api_docs_url": "https://www.idealist.org/en/open-network-api",
-      "partner_program": "yes",
-      "partner_url": "https://www.idealist.org/csr-services",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Open Network API page directs integrators to an inquiry form; developer docs are hosted on a sandbox subdomain and were not opened.",
-      "sources": [
-        {
-          "field": "api_status",
-          "url": "https://www.idealist.org/csr-services",
-          "title": "CSR partners page",
-          "quote": "Contact us to explore which of our trusted collaborators can support your impact goals."
-        },
-        {
-          "field": "partner_program",
-          "url": "https://www.idealist.org/csr-services",
-          "title": "CSR partners page",
-          "quote": "Explore our curated network of partners who share our mission of connecting people and organizations to opportunities for good."
-        }
-      ]
+      "sources": []
     },
     {
       "name": "eRecruiter",
       "url": "https://erecruiter.pl",
-      "api_status": "on-request",
+      "api_status": null,
       "partner_program": "yes",
       "partner_url": "https://erecruiter.pl/oferta/",
       "notes": "Offer page says the system integrates with other HR tools via API; the stated route to details is through the account manager. No API docs page was found.",
       "sources": [
         {
-          "field": "api_status",
-          "url": "https://erecruiter.pl/oferta/",
-          "title": "Offer page, marketplace tools",
-          "quote": "Po wejściu w wizytówkę wybranego narzędzia, kliknij buton „zapytaj o szczegóły”, aby dowiedzieć się o nim więcej od swojego opiekuna eRecruiter."
-        },
-        {
           "field": "partner_program",
           "url": "https://erecruiter.pl/oferta/",
           "title": "Offer page, HR Marketplace",
-          "quote": "Tworzysz technologię i chciałbyś zostać Partnerem eRecruiter HR Marketplace?"
+          "quote": "Tworzysz technologię i chciałbyś zostać Partnerem eRecruiter HR Marketplace?",
+          "check": "ok"
         }
       ]
     },
@@ -59,7 +41,8 @@
           "field": "ingest_methods",
           "url": "https://recruiter.bdjobs.com/RecruiterAccount/faq",
           "title": "Recruiter FAQ, job posting",
-          "quote": "Post jobs and reach the right candidates fast."
+          "quote": "Post jobs and reach the right candidates fast.",
+          "check": "ok"
         }
       ]
     },
@@ -75,7 +58,8 @@
           "field": "ingest_methods",
           "url": "https://japan-dev.com/hire?fLang=jp",
           "title": "Employer page, ATS integration",
-          "quote": "ATS（人事管理）システムに直接連携いたします。"
+          "quote": "ATS（人事管理）システムに直接連携いたします。",
+          "check": "ok"
         }
       ]
     },
@@ -91,7 +75,8 @@
           "field": "ingest_methods",
           "url": "https://www.wheel.ie/jobs-board/",
           "title": "Jobs board",
-          "quote": "Post a job for free (only for members of The Wheel)."
+          "quote": "Post a job for free (only for members of The Wheel).",
+          "check": "ok"
         }
       ]
     },
@@ -108,13 +93,15 @@
           "field": "ingest_methods",
           "url": "https://www.jobstoday.world/en/for-employers/",
           "title": "For employers page, XML feed",
-          "quote": "Import and update your jobs instantly via XML feed, no manual effort needed."
+          "quote": "Import and update your jobs instantly via XML feed, no manual effort needed.",
+          "check": "ok"
         },
         {
           "field": "ingest_methods",
           "url": "https://www.jobstoday.world/en/for-employers/",
           "title": "For employers page, integrations",
-          "quote": "ATS sync, candidate & job data, real-time pipeline updates."
+          "quote": "ATS sync, candidate & job data, real-time pipeline updates.",
+          "check": "ok"
         }
       ]
     },
@@ -130,7 +117,8 @@
           "field": "ingest_methods",
           "url": "https://karirhub.kemnaker.go.id/pemberi-kerja",
           "title": "Employer page",
-          "quote": "Setelah berhasil melakukan pendaftaran Anda dapat mulai mengungang lowongan pekerjaan dan melakukan talent match."
+          "quote": "Setelah berhasil melakukan pendaftaran Anda dapat mulai mengungang lowongan pekerjaan dan melakukan talent match.",
+          "check": "ok"
         }
       ]
     }

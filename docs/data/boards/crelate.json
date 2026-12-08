@@ -17,14 +17,14 @@
  "segment": "",
  "parent": "",
  "business_model": "subscription, prices published",
- "api_status": "unknown",
- "api_docs_url": "",
+ "api_status": "public-key",
+ "api_docs_url": "https://app.crelate.com/api3/docs/index.html",
  "partner_program": "yes",
  "partner_url": "https://www.crelate.com/marketplace",
  "ingest_methods": [
   "job board posting"
  ],
- "notes": "Site says: \"Open API and integrations come with Business Plus\"",
+ "notes": "Site says: \"Open API and integrations come with Business Plus\" API keys are self-provisioned from the user profile. The docs say an organization administrator must enable API access for non-admin users. The marketplace lists integration partners and a request form for new integrations.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/crelate/",
  "indexable": true,
@@ -37,6 +37,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-self-serve",
   "ats",
   "partner-program",
   "subscription"
@@ -88,7 +89,14 @@
    "quote": "LogicMelon Multi-posting job distribution"
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "crelate",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "ingest_methods",
+  "note": "API documentation states API key access; marketplace lists integration partners. No stated job ingest method.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -130,6 +138,14 @@
    "title": "Crelate marketplace",
    "accessed": "2026-11-23",
    "quote": "Choose from over 80 Crelate integration partners and assemble a recruitment tech stack that works for your business.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://app.crelate.com/api3/docs/index.html",
+   "title": "Crelate API v3 documentation",
+   "accessed": "2026-12-08",
+   "quote": "An API key can be provisioned under Manage Your Profile and Preferences.",
    "quote_check": "ok"
   }
  ]

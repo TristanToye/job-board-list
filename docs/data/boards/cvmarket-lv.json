@@ -45,11 +45,11 @@
  "connections": [],
  "review": {
   "board_id": "cvmarket-lv",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "languages;parent;api_status;partner_program",
-  "note": "Homepage (after one browser timeout and one successful retry), services and prices, and contact pages returned HTTP 200; the about page returned HTTP 502 once and was not retried.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Homepage (HTTP 200 on retry, one 502 before) and its links show employer login and job posting only; no API or partner page.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

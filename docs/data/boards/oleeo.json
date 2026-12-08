@@ -24,7 +24,7 @@
  "ingest_methods": [
   "job board posting"
  ],
- "notes": "Site says: \"Oleeo partners with incredible platforms across the globe to help you recruit faster and smarter!\" Contact page shows separate UK Headquarters and US Headquarters labels, so no single headquarters country is recorded. Partner Ecosystem page invites platforms to partner.",
+ "notes": "Site says: \"Oleeo partners with incredible platforms across the globe to help you recruit faster and smarter!\" Contact page shows separate UK Headquarters and US Headquarters labels, so no single headquarters country is recorded. Partner Ecosystem page invites platforms to partner. Partner pages describe a partner program reached through contact routes. No API or feed access is described.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/oleeo/",
  "indexable": true,
@@ -43,10 +43,10 @@
  "connections": [],
  "review": {
   "board_id": "oleeo",
-  "reviewed": "2026-11-26",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;business_model;api_status;parent;ingest_methods",
-  "note": "Home, about, partner ecosystem and contact pages read; contact page lists UK and US headquarters labels with no single country.",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partner pages confirm a partner program; no API or feed access is described.",
   "method": "browser"
  },
  "owners": [],
@@ -90,6 +90,14 @@
    "title": "Oleeo partner ecosystem",
    "accessed": "2026-11-23",
    "quote": "Oleeo partners with incredible platforms across the globe to help you recruit faster and smarter!",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.oleeo.com/partner/",
+   "title": "Partner with Oleeo",
+   "accessed": "2026-12-08",
+   "quote": "Are you ready to become an Oleeo partner and join a network defined by innovation, technology and values?",
    "quote_check": "ok"
   }
  ]

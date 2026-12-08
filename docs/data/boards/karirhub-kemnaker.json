@@ -26,7 +26,7 @@
  "ingest_methods": [
   "manual posting"
  ],
- "notes": "Employer page says companies register with a SIAPkerja ID account and then upload vacancies. No API, partner or parent sentence found on the board's pages.",
+ "notes": "Employer page says companies register with a SIAPkerja ID account and then upload vacancies. No API, partner or parent sentence found on the board's pages. Employers post vacancies after registering on the portal; no API, feed or partner page was found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/karirhub-kemnaker/",
  "indexable": true,
@@ -51,8 +51,8 @@
   "board_id": "karirhub-kemnaker",
   "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;api_status;partner_program;founded",
-  "note": "Homepage and employer page state free posting and vacancy upload; the footer names Kementerian Ketenagakerjaan RI but no quotable parent sentence was found.",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Homepage and employer page read; posting after registration is stated, no API or partner page.",
   "method": "browser"
  },
  "owners": [],

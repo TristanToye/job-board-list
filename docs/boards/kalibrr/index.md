@@ -11,7 +11,7 @@ Kalibrr is a job board based in the Philippines.
 - Partner program: unknown
 - Prominence: #221,820 globally, tier Small
 - Tags: General, Job board, Subscription
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, owner, API access, partner program, how jobs get in.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -48,10 +48,10 @@
  "connections": [],
  "review": {
   "board_id": "workindenmark",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
   "fields_not_found": "api_status;partner_program;ingest_methods",
-  "note": "Homepage, about and employer pages state the Odense address, parent agency and free employer service; no posting API or partner programme found.",
+  "note": "First read returned HTTP 502, retry returned HTTP 200; homepage links show no API, feed or partner page.",
   "method": "browser"
  },
  "owners": [],

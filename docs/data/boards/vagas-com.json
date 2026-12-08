@@ -19,12 +19,12 @@
  "segment": "",
  "parent": "",
  "business_model": "subscription",
- "api_status": "unknown",
- "api_docs_url": "",
+ "api_status": "on-request",
+ "api_docs_url": "https://ajuda-forbusiness.vagas.com.br/portal/pt-br/kb/articles/vaas-integracao-da-vaga-inteligente-a-outros-sistemas",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "",
+ "notes": "VaaS API access is requested through the company's sales or support contacts. The help centre describes a partner hub for integrations.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/vagas-com/",
  "indexable": true,
@@ -37,6 +37,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-on-request",
   "general",
   "job-board",
   "subscription"
@@ -44,11 +45,11 @@
  "connections": [],
  "review": {
   "board_id": "vagas-com",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "parent;ingest_methods",
-  "note": "Quem somos gives the 1999 start with founding partners named in the timeline. Footer names Vagas Tecnologia as operator but no parent or holding company. No feed, XML, API or integration text found on the pages read.",
-  "method": "fetch"
+  "fields_not_found": "ingest_methods",
+  "note": "Help centre states VaaS API access is requested through sales or support, and the help centre page mentions solutions from its partner hub.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -67,6 +68,14 @@
    "title": "Quem somos",
    "accessed": "2026-11-06",
    "quote": "Desde 1999 definimos estratégias para promover encontros de valor entre profissionais e empresas.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://ajuda-forbusiness.vagas.com.br/portal/pt-br/kb/articles/vaas-integracao-da-vaga-inteligente-a-outros-sistemas",
+   "title": "VaaS integration article",
+   "accessed": "2026-12-08",
+   "quote": "Se tiver interesse em conhecer as condições comerciais para liberação do VaaS, entre em contato com seu Gerente de Sucesso do Cliente ou com nosso Suporte.",
    "quote_check": "ok"
   }
  ]

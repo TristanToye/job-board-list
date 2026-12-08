@@ -11,7 +11,7 @@ GovernmentJobs.com is a government job site based in the United States.
 - Partner program: unknown
 - Prominence: #8,572 globally, tier Large
 - Tags: Government operated, Public employment service, Job board, Pay per post, Public sector, Subscription
-- Review: Reviewed 2026-11-06. Checked against the board's own site.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

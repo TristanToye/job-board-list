@@ -11,6 +11,7 @@ Cegid HR Talent Acquisition is an applicant tracking system, focused on recruitm
 - Partner program: yes
 - Prominence: Not comparable
 - Tags: Applicant tracking system, Partner program
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -22,6 +23,7 @@ Cegid HR Talent Acquisition is an applicant tracking system, focused on recruitm
 - [Talent Acquisition | Cegid](https://www.cegid.com/global/products/cegid-hr/talent-acquisition/) (Existence and description, checked 2026-11-23): "The recruitment platform bringing success to decentralised organisations"
 - [Talent Acquisition | Cegid](https://www.cegid.com/global/products/cegid-hr/talent-acquisition/) (How jobs get in, checked 2026-11-23): "distribution and sharing to Indeed, Pôle Emploi and more than 3500 job sites"
 - [Integration partners | Cegid](https://www.cegid.com/global/integration-partners/) (Partner program, checked 2026-11-23): "our integration partners, certified and recognised for their expertise"
+- [Become a Cegid Partner](https://www.cegid.com/global/become-a-cegid-partner/) (Partner program, checked 2026-12-08): "Are you ready to become a Cegid partner?"
 
 Canonical page: https://jobboardlist.com/boards/cegid-hr-talent-acquisition/
-Last updated: 2026-11-23
+Last updated: 2026-12-08

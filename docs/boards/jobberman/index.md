@@ -11,6 +11,7 @@ Jobberman is a job board based in Nigeria. It was founded in 2009.
 - Partner program: unknown
 - Prominence: #161,798 globally, tier Small
 - Tags: General, Job board, Subscription
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: secondary sources only
 
 ## Quick answers

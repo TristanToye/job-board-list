@@ -9,7 +9,13 @@
       "partner_url": "https://www.paylocity.com/who-we-serve/partners/tech-partners/",
       "notes": "The marketplace page labels an 'APIs & Developer Resources' section but no link to it was found in the page links.",
       "sources": [
-        {"field": "partner_program", "url": "https://www.paylocity.com/who-we-serve/partners/tech-partners/", "title": "Tech Partners", "quote": "The Accelerate Partner Program enables technology providers to build, grow, and thrive within our ecosystem."}
+        {
+          "field": "partner_program",
+          "url": "https://www.paylocity.com/who-we-serve/partners/tech-partners/",
+          "title": "Tech Partners",
+          "quote": "The Accelerate Partner Program enables technology providers to build, grow, and thrive within our ecosystem.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -20,8 +26,20 @@
       "partner_url": "https://www.applicantpro.com/partner-with-applicantpro",
       "notes": "Integrations are requested through a contact form on the integration partner page.",
       "sources": [
-        {"field": "api_status", "url": "https://www.applicantpro.com/partner-integrate", "title": "Integrate with isolved Talent Acquisition", "quote": "Fill out our quick form below and we'll be in touch very soon."},
-        {"field": "partner_program", "url": "https://www.applicantpro.com/partner-with-applicantpro", "title": "Partner with isolved Talent Acquisition", "quote": "Become a partner in just four easy steps!"}
+        {
+          "field": "api_status",
+          "url": "https://www.applicantpro.com/partner-integrate",
+          "title": "Integrate with isolved Talent Acquisition",
+          "quote": "Fill out our quick form below and we'll be in touch very soon.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.applicantpro.com/partner-with-applicantpro",
+          "title": "Partner with isolved Talent Acquisition",
+          "quote": "Become a partner in just four easy steps!",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -33,25 +51,42 @@
       "partner_url": "https://fadv.com/partners/",
       "notes": "A developer portal and sandbox are described; the page directs integration requests to a contact call to action.",
       "sources": [
-        {"field": "api_status", "url": "https://fadv.com/api/", "title": "Integrations and APIs for Background Checks", "quote": "Integrate with First Advantage to help boost productivity and reduce your time to hire. Reach out to us today."},
-        {"field": "api_status", "url": "https://fadv.com/api/", "title": "Integrations and APIs for Background Checks", "quote": "We offer robust API documentation and a dedicated team of technical consultants to get you set up and running quickly."},
-        {"field": "partner_program", "url": "https://fadv.com/partners/", "title": "Our Background Screening and Data Analytics Partners", "quote": "Partner with First Advantage so we can shape the future of work together."}
+        {
+          "field": "api_status",
+          "url": "https://fadv.com/api/",
+          "title": "Integrations and APIs for Background Checks",
+          "quote": "Integrate with First Advantage to help boost productivity and reduce your time to hire. Reach out to us today.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://fadv.com/api/",
+          "title": "Integrations and APIs for Background Checks",
+          "quote": "We offer robust API documentation and a dedicated team of technical consultants to get you set up and running quickly.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://fadv.com/partners/",
+          "title": "Our Background Screening and Data Analytics Partners",
+          "quote": "Partner with First Advantage so we can shape the future of work together.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "SeekOut",
       "url": "https://www.seekout.com",
-      "partner_program": "yes",
-      "partner_url": "https://www.seekout.com/partners",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "The partners page describes a Referral Partner Program; the developer docs subdomain returned an HTTP 403 bot challenge in the browser reader and was not retried.",
-      "sources": [
-        {"field": "partner_program", "url": "https://www.seekout.com/partners", "title": "SeekOut Partners", "quote": "Apply to the Referral Partner Program and our partnerships team will be in touch."}
-      ]
+      "sources": []
     },
     {
       "name": "Turijobs",
       "url": "https://www.turijobs.com/",
-      "notes": "The home, pricing and contact pages state no API, developer or partner access route."
+      "notes": "The home, pricing and contact pages state no API, developer or partner access route.",
+      "sources": []
     },
     {
       "name": "Torre.ai",
@@ -60,40 +95,170 @@
       "api_docs_url": "https://api.torre.ai/docs/reference/",
       "notes": "API keys are created by signing in to Torre; the documentation also offers an MCP OAuth connection.",
       "sources": [
-        {"field": "api_status", "url": "https://api.torre.ai/docs/reference/", "title": "Torre API reference", "quote": "Sign in to Torre and create a key at API keys."}
+        {
+          "field": "api_status",
+          "url": "https://api.torre.ai/docs/reference/",
+          "title": "Torre API reference",
+          "quote": "Sign in to Torre and create a key at API keys.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Goodwork Canada",
       "url": "https://www.goodwork.ca/jobs",
-      "ingest_methods": ["manual posting"],
+      "ingest_methods": [
+        "manual posting"
+      ],
       "notes": "Employers post through an online form or by emailing the posting; no API or partner program was stated.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://www.goodwork.ca/employer-home", "title": "GoodWork.ca Employer Help", "quote": "Simply use our Post an Opportunity page."},
-        {"field": "ingest_methods", "url": "https://www.goodwork.ca/employer-home", "title": "GoodWork.ca Employer Help", "quote": "Prefer email? You're also welcome to e-mail your posting to us."}
+        {
+          "field": "ingest_methods",
+          "url": "https://www.goodwork.ca/employer-home",
+          "title": "GoodWork.ca Employer Help",
+          "quote": "Simply use our Post an Opportunity page.",
+          "check": "ok"
+        },
+        {
+          "field": "ingest_methods",
+          "url": "https://www.goodwork.ca/employer-home",
+          "title": "GoodWork.ca Employer Help",
+          "quote": "Prefer email? You're also welcome to e-mail your posting to us.",
+          "check": "ok"
+        }
       ]
     },
     {
       "name": "Career Poster",
       "url": "https://careerposter.co.uk",
-      "ingest_methods": ["manual posting"],
+      "ingest_methods": [
+        "manual posting"
+      ],
       "notes": "Jobs are submitted through a posting form; no API or partner program was stated on the pages read.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://careerposter.co.uk", "title": "Career Poster", "quote": "Select a package that suits your needs and submit your job details."}
+        {
+          "field": "ingest_methods",
+          "url": "https://careerposter.co.uk",
+          "title": "Career Poster",
+          "quote": "Select a package that suits your needs and submit your job details.",
+          "check": "ok"
+        }
       ]
     }
   ],
   "reviews": [
-    {"name": "Paylocity Recruiting", "url": "https://www.paylocity.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Marketplace and tech partner pages read; the developer resources link was not reachable and no API access route was stated."},
-    {"name": "ApplicantPro", "url": "https://www.applicantpro.com", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "Integration and partner pages state a contact form route; no API documentation found."},
-    {"name": "IEFP iefponline", "url": "https://iefponline.iefp.pt", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Home, FAQ and about pages read with HTTP 200; none mention an API, partner program or feed."},
-    {"name": "First Advantage", "url": "https://fadv.com", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "API, partners and developer pages read; access is by contacting the company and no key process is stated."},
-    {"name": "SeekOut", "url": "https://www.seekout.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partners page read; docs.seekout.com returned HTTP 403 bot challenge and was not retried, so no API access route was confirmed."},
-    {"name": "Turijobs", "url": "https://www.turijobs.com/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Home, pricing and contact pages read with HTTP 200; no API, developer or partner page is linked."},
-    {"name": "Torre.ai", "url": "https://torre.ai/", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "API, company API and documentation pages read; key creation is stated but no ingest method is stated."},
-    {"name": "Goodwork Canada", "url": "https://www.goodwork.ca/jobs", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Employer help and about pages read with HTTP 200; manual posting is stated but no API or partner route."},
-    {"name": "TechGo", "url": "https://tech-go.jp", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "Vercel security checkpoint, HTTP 429 in the browser reader; blocked."},
-    {"name": "Career Poster", "url": "https://careerposter.co.uk", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Home and contact pages read with HTTP 200; posting form is stated but no API or partner route."}
+    {
+      "name": "Paylocity Recruiting",
+      "url": "https://www.paylocity.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Marketplace and tech partner pages read; the developer resources link was not reachable and no API access route was stated."
+    },
+    {
+      "name": "ApplicantPro",
+      "url": "https://www.applicantpro.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Integration and partner pages state a contact form route; no API documentation found."
+    },
+    {
+      "name": "IEFP iefponline",
+      "url": "https://iefponline.iefp.pt",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home, FAQ and about pages read with HTTP 200; none mention an API, partner program or feed."
+    },
+    {
+      "name": "First Advantage",
+      "url": "https://fadv.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "API, partners and developer pages read; access is by contacting the company and no key process is stated."
+    },
+    {
+      "name": "SeekOut",
+      "url": "https://www.seekout.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partners page read; docs.seekout.com returned HTTP 403 bot challenge and was not retried, so no API access route was confirmed."
+    },
+    {
+      "name": "Turijobs",
+      "url": "https://www.turijobs.com/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Home, pricing and contact pages read with HTTP 200; no API, developer or partner page is linked."
+    },
+    {
+      "name": "Torre.ai",
+      "url": "https://torre.ai/",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "API, company API and documentation pages read; key creation is stated but no ingest method is stated."
+    },
+    {
+      "name": "Goodwork Canada",
+      "url": "https://www.goodwork.ca/jobs",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Employer help and about pages read with HTTP 200; manual posting is stated but no API or partner route."
+    },
+    {
+      "name": "TechGo",
+      "url": "https://tech-go.jp",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "Vercel security checkpoint, HTTP 429 in the browser reader; blocked."
+    },
+    {
+      "name": "Career Poster",
+      "url": "https://careerposter.co.uk",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Home and contact pages read with HTTP 200; posting form is stated but no API or partner route."
+    }
   ],
-  "blocked": [{"name": "TechGo", "url": "https://tech-go.jp", "reason": "HTTP 429 Vercel security checkpoint in the browser reader"}]
+  "blocked": [
+    {
+      "name": "TechGo",
+      "url": "https://tech-go.jp",
+      "reason": "HTTP 429 Vercel security checkpoint in the browser reader"
+    }
+  ]
 }

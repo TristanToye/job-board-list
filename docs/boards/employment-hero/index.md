@@ -11,7 +11,7 @@ Employment Hero is an HR technology vendor.
 - Partner program: yes
 - Prominence: #41,844 globally, tier Established
 - Tags: HR and recruiting technology, Partner program, Subscription
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, API access, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -42,11 +42,11 @@
  "connections": [],
  "review": {
   "board_id": "kleinanzeigen",
-  "reviewed": "2026-11-06",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;partner_program",
-  "note": "About page gives the Adevinta parent and the PRO subscription price is on the PRO package page. The site does not state the headquarters country, and no partner program statement was found on the pages read. Business model covers the PRO su",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods;languages",
+  "note": "Homepage read; no API, developer or partner text was found and no language switcher was shown.",
+  "method": "fetch"
  },
  "owners": [],
  "scale": [],

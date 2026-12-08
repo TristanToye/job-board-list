@@ -11,7 +11,7 @@ Ceipal is an applicant tracking system based in the United States, focused on AI
 - Partner program: yes
 - Prominence: #295,666 globally, tier Small
 - Tags: Applicant tracking system, Partner program
-- Review: Reviewed 2026-11-23. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, pricing and business model, API access.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

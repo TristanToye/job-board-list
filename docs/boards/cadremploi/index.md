@@ -11,7 +11,7 @@ Cadremploi is a job board based in France. It was founded in 1990.
 - Partner program: unknown
 - Prominence: #33,001 globally, tier Established
 - Tags: Job board, Pay per post
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: languages, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

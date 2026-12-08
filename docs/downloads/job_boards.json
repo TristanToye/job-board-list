@@ -1516,12 +1516,12 @@
   "segment": "",
   "parent": "",
   "business_model": "subscription",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "on-request",
+  "api_docs_url": "https://ajuda-forbusiness.vagas.com.br/portal/pt-br/kb/articles/vaas-integracao-da-vaga-inteligente-a-outros-sistemas",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "",
+  "notes": "VaaS API access is requested through the company's sales or support contacts. The help centre describes a partner hub for integrations.",
   "confidence": "partially-verified"
  },
  {
@@ -2721,7 +2721,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "Describes itself as Canada's green job site since 2001, per the directory. Listed by Job Junction, a third-party directory. Headquarters, ownership and API details are not stated and not yet checked.",
+  "notes": "Describes itself as Canada's green job site since 2001, per the directory. Listed by Job Junction, a third-party directory. Headquarters, ownership and API details are not stated and not yet checked. Employers post through an online form or by emailing the posting; no API or partner program was stated.",
   "confidence": "partially-verified"
  },
  {
@@ -3221,7 +3221,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.jobware.de/fuer-arbeitgeber/jobboard-solutions",
   "ingest_methods": "",
-  "notes": "",
+  "notes": "Job board solutions page (in German) describes partner job market products. No API, developer portal or feed specification is stated.",
   "confidence": "partially-verified"
  },
  {
@@ -3270,8 +3270,8 @@
   "api_docs_url": "",
   "partner_program": "unknown",
   "partner_url": "",
-  "ingest_methods": "",
-  "notes": "Parent not stated. A sister site for London is linked, and the relationship is not described. Developer, API and partner links on the homepage are skill-tag pages only. The basic package includes an email job alert listing and social posts.",
+  "ingest_methods": "manual posting",
+  "notes": "Parent not stated. A sister site for London is linked, and the relationship is not described. Developer, API and partner links on the homepage are skill-tag pages only. The basic package includes an email job alert listing and social posts. Employers submit job posts through a submit-a-job form, and posts are published after payment. No API or feed page was found.",
   "confidence": "partially-verified"
  },
  {
@@ -3470,8 +3470,8 @@
   "api_docs_url": "",
   "partner_program": "unknown",
   "partner_url": "",
-  "ingest_methods": "",
-  "notes": "Homepage fetch returned an empty body, so the browser reader was used. Prices shown are in USD on the US site. No language options, API or partner program found.",
+  "ingest_methods": "manual posting",
+  "notes": "Homepage fetch returned an empty body, so the browser reader was used. Prices shown are in USD on the US site. No language options, API or partner program found. Employers post jobs through the products page. The partners page lists partner job sites but states no route for new partners.",
   "confidence": "partially-verified"
  },
  {
@@ -3545,8 +3545,8 @@
   "api_docs_url": "",
   "partner_program": "unknown",
   "partner_url": "",
-  "ingest_methods": "",
-  "notes": "Spanish job board. Homepage states it is a brand of Hispavista. No language switcher, headquarters, API or ingest method stated on pages read. Employer prices not shown. Legal notice names HispaVista, S.L. as operator in San Sebastián, Spain. Employer page describes free single postings, packs and a flat-rate unlimited plan; no prices shown in the text read. No language switcher seen.",
+  "ingest_methods": "manual posting",
+  "notes": "Spanish job board. Homepage states it is a brand of Hispavista. No language switcher, headquarters, API or ingest method stated on pages read. Employer prices not shown. Legal notice names HispaVista, S.L. as operator in San Sebastián, Spain. Employer page describes free single postings, packs and a flat-rate unlimited plan; no prices shown in the text read. No language switcher seen. Employer services page lists a free single posting and paid packs. It mentions no API or feed.",
   "confidence": "partially-verified"
  },
  {
@@ -4020,8 +4020,8 @@
   "api_docs_url": "",
   "partner_program": "unknown",
   "partner_url": "",
-  "ingest_methods": "",
-  "notes": "",
+  "ingest_methods": "manual posting",
+  "notes": "Company page says employers can publish job offers on the site. No API or partner program found on the pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -4371,7 +4371,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "Fetch tool could not reach the site; the browser reader loaded it without a block. The footer links Groupe Figaro, but the page does not state the relationship. Employer area offers posting a job; no prices or API are stated. Page is in French with no language selector shown. Legal notice names FIGARO CLASSIFIEDS (Paris) as the publisher. Footer shows the Groupe Figaro label. Prices are on the recruiter tariff page. No language switcher, API or partner page found in the links read.",
+  "notes": "Fetch tool could not reach the site; the browser reader loaded it without a block. The footer links Groupe Figaro, but the page does not state the relationship. Employer area offers posting a job; no prices or API are stated. Page is in French with no language selector shown. Legal notice names FIGARO CLASSIFIEDS (Paris) as the publisher. Footer shows the Groupe Figaro label. Prices are on the recruiter tariff page. No language switcher, API or partner page found in the links read. Recruiters post offers themselves through the recruiter space. No API or partner program is stated on the pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -4696,7 +4696,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "XML feed;ATS integration",
-  "notes": "Homepage lists a 'Recruiter Pro' plan at EUR 89.99 a month, while the employer page says 'No subscriptions.' Employer page names Bullhorn and SAP HCM integrations and a Harvest API, but no public API documentation was found (/en/api returned HTTP 404). Language selector links were seen (en, es, pl, de) but no verbatim quote was captured.",
+  "notes": "Homepage lists a 'Recruiter Pro' plan at EUR 89.99 a month, while the employer page says 'No subscriptions.' Employer page names Bullhorn and SAP HCM integrations and a Harvest API, but no public API documentation was found (/en/api returned HTTP 404). Language selector links were seen (en, es, pl, de) but no verbatim quote was captured. For-employers page describes XML feed and ATS integrations, and a Harvest API with no stated access route. No access route for the API was stated.",
   "confidence": "partially-verified"
  },
  {
@@ -4746,7 +4746,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "Homepage language menu offers ENG and Bangla. Employers post jobs through the recruiter site. Office list on the about page is not labelled as headquarters; no pricing shown. Fetch returned only the title, so the browser reader was used.",
+  "notes": "Homepage language menu offers ENG and Bangla. Employers post jobs through the recruiter site. Office list on the about page is not labelled as headquarters; no pricing shown. Fetch returned only the title, so the browser reader was used. Employers post jobs through the recruiter portal; no API, feed or partner program page was found.",
   "confidence": "partially-verified"
  },
  {
@@ -4771,7 +4771,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "ATS integration",
-  "notes": "Pricing page describes integration of candidate profiles with applicant tracking systems and lists ATS logos. Employer pricing, language options and headquarters are not stated on the pages read. The /about page returned 404. Employer brand and job discovery site. Terms name Flexa Ltd as operator. No parent company, pricing or API page was stated on the pages checked.",
+  "notes": "Pricing page describes integration of candidate profiles with applicant tracking systems and lists ATS logos. Employer pricing, language options and headquarters are not stated on the pages read. The /about page returned 404. Employer brand and job discovery site. Terms name Flexa Ltd as operator. No parent company, pricing or API page was stated on the pages checked. The employer page states an integration between Flexa profiles and applicant tracking systems. No API or partner program was found.",
   "confidence": "partially-verified"
  },
  {
@@ -4816,12 +4816,12 @@
   "segment": "",
   "parent": "",
   "business_model": "free",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "public-key",
+  "api_docs_url": "https://api.torre.ai/docs/reference/",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "Homepage lists an API/MCP developer section without stated access terms. Partner types are listed. Footer copyright holder is Torre Labs, Inc. Headquarters and parent not stated.",
+  "notes": "Homepage lists an API/MCP developer section without stated access terms. Partner types are listed. Footer copyright holder is Torre Labs, Inc. Headquarters and parent not stated. API keys are created by signing in to Torre; the documentation also offers an MCP OAuth connection.",
   "confidence": "partially-verified"
  },
  {
@@ -5191,12 +5191,12 @@
   "segment": "",
   "parent": "",
   "business_model": "",
-  "api_status": "unknown",
+  "api_status": "on-request",
   "api_docs_url": "",
   "partner_program": "yes",
   "partner_url": "https://www.bne.com.br/seja-parceiro",
   "ingest_methods": "",
-  "notes": "Employer sign-up is free and plan selection is offered, with no prices shown. Partner page offers BNE job ads for partner sites and an XML feed, with contact at parcerias@bne.com.br. No API found on the pages read. Service is described as Brazil-wide; headquarters not stated. The partner page offers BNE job XML to job sites on request by email. That feed runs from BNE to partner sites, so it is not a posting API. The plans page (/cia/escolha-de-planos) redirects to a login page, which was not used, so no prices are recorded. Footer names BNE - Banco Nacional de Empregos.",
+  "notes": "Employer sign-up is free and plan selection is offered, with no prices shown. Partner page offers BNE job ads for partner sites and an XML feed, with contact at parcerias@bne.com.br. No API found on the pages read. Service is described as Brazil-wide; headquarters not stated. The partner page offers BNE job XML to job sites on request by email. That feed runs from BNE to partner sites, so it is not a posting API. The plans page (/cia/escolha-de-planos) redirects to a login page, which was not used, so no prices are recorded. Footer names BNE - Banco Nacional de Empregos. The partner page says job sites can receive BNE jobs as an XML feed on request by email. The XML feed is outbound to partners, so ingest_methods is not set.",
   "confidence": "partially-verified"
  },
  {
@@ -5591,12 +5591,12 @@
   "segment": "",
   "parent": "",
   "business_model": "pay per post",
-  "api_status": "unknown",
+  "api_status": "public-open",
   "api_docs_url": "https://curatorsearch.com/developers",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "Single job listing costs 100 euros for 30 days, invoice available on request. Public API page says no key needed for the MCP server; the JSON API page does not state whether a key is required. Full feed requires a keyed partner feed requested by email. Homepage also shows a 5 euro per month offer whose audience is not stated.",
+  "notes": "Single job listing costs 100 euros for 30 days, invoice available on request. Public API page says no key needed for the MCP server; the JSON API page does not state whether a key is required. Full feed requires a keyed partner feed requested by email. Homepage also shows a 5 euro per month offer whose audience is not stated. Site says: \"If you run a service that needs the full feed rather than the public API, write to support@curatorsearch.com\" The developers page describes an MCP endpoint and a JSON API with no key mentioned for the MCP endpoint. The page also says a keyed partner feed is available by emailing support for services that need the full feed.",
   "confidence": "partially-verified"
  },
  {
@@ -5771,7 +5771,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "Employer prices shown: Scout $79/mo, Growth $199/mo, Scale $499/mo, billed monthly or yearly. Paid featured listings and credit packs are also shown. /api, /developers and /partners return HTTP 404. Footer has no API or partner link.",
+  "notes": "Employer prices shown: Scout $79/mo, Growth $199/mo, Scale $499/mo, billed monthly or yearly. Paid featured listings and credit packs are also shown. /api, /developers and /partners return HTTP 404. Footer has no API or partner link. Employers post jobs on the site, with a free first job and paid extra jobs. No API, developer or feed page was found.",
   "confidence": "partially-verified"
  },
  {
@@ -5966,12 +5966,12 @@
   "segment": "",
   "parent": "",
   "business_model": "",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "public-open",
+  "api_docs_url": "https://aitrainer.work/open-data",
   "partner_program": "yes",
   "partner_url": "https://aitrainer.work/partners",
-  "ingest_methods": "",
-  "notes": "Single role listings from $49 or $99, one-time payment for 30 days, paid via Stripe. Also offers job listing syndication, referral placements, and advertising. Homepage lists a job feed for your site and an MCP server, with no access or key terms stated. Site is run by founder Pietro Romeo; no parent company named.",
+  "ingest_methods": "XML feed;API",
+  "notes": "Single role listings from $49 or $99, one-time payment for 30 days, paid via Stripe. Also offers job listing syndication, referral placements, and advertising. Homepage lists a job feed for your site and an MCP server, with no access or key terms stated. Site is run by founder Pietro Romeo; no parent company named. Open data page offers a jobs API and a job feed in RSS and JSON. Partner page offers listing and referral deals.",
   "confidence": "partially-verified"
  },
  {
@@ -6746,7 +6746,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "api",
-  "notes": "Homepage footer language selector shows only US (International) / English. The API page says posting is free and describes a 3% charge on accepted jobs. The API page does not state whether a key is needed. The /partners page returned 404. No headquarters or parent is stated on the pages read.",
+  "notes": "Homepage footer language selector shows only US (International) / English. The API page says posting is free and describes a 3% charge on accepted jobs. The API page does not state whether a key is needed. The /partners page returned 404. No headquarters or parent is stated on the pages read. API page links to a documentation site. Access steps were not quoted because the docs subpages returned HTTP 404 with a blocked flag in the browser reader.",
   "confidence": "partially-verified"
  },
  {
@@ -7021,7 +7021,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.hirevue.com/integrations",
   "ingest_methods": "ATS integration",
-  "notes": "Certified Integration Partner Program page links to a Become a Partner page. Integrates with ATS and HR platforms. No API or pricing stated.",
+  "notes": "Certified Integration Partner Program page links to a Become a Partner page. Integrates with ATS and HR platforms. No API or pricing stated. Certified integrations with ATS platforms are listed on the integrations page. The partner page invites companies to become certified integration partners. No public API documentation was found.",
   "confidence": "partially-verified"
  },
  {
@@ -7191,12 +7191,12 @@
   "segment": "",
   "parent": "",
   "business_model": "",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "on-request",
+  "api_docs_url": "https://fadv.com/api/",
   "partner_program": "yes",
   "partner_url": "https://fadv.com/partners/",
   "ingest_methods": "ATS integration",
-  "notes": "Regional language selector lists English, Espanol, Portugues, Japanese, Korean and Chinese options. Partner page invites partners to join the network via a form. Site states 100+ ATS and HCM integrated partners and mentions flexible APIs, but no API access model, developer documentation or headquarters statement was found; developers page returned HTTP 404.",
+  "notes": "Regional language selector lists English, Espanol, Portugues, Japanese, Korean and Chinese options. Partner page invites partners to join the network via a form. Site states 100+ ATS and HCM integrated partners and mentions flexible APIs, but no API access model, developer documentation or headquarters statement was found; developers page returned HTTP 404. A developer portal and sandbox are described; the page directs integration requests to a contact call to action.",
   "confidence": "partially-verified"
  },
  {
@@ -7246,7 +7246,7 @@
   "partner_program": "yes",
   "partner_url": "https://harver.com/integrations",
   "ingest_methods": "ATS integration",
-  "notes": "Integrations page describes ATS partners and lists partner logos. No API, pricing or job posting method stated. Homepage banner says Outmatch is now part of Harver, which does not name a parent.",
+  "notes": "Integrations page describes ATS partners and lists partner logos. No API, pricing or job posting method stated. Homepage banner says Outmatch is now part of Harver, which does not name a parent. The integrations page describes ATS integrations with partner providers. It does not describe a public API or a partner program.",
   "confidence": "partially-verified"
  },
  {
@@ -7446,7 +7446,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "",
+  "notes": "Employers create an account and post jobs themselves. The post-a-job page mentions no API or feed.",
   "confidence": "partially-verified"
  },
  {
@@ -8196,7 +8196,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.phenom.com/marketplace",
   "ingest_methods": "",
-  "notes": "Career-site CMS + ATS. Write API: partner. HR technology vendor (talent intelligence platform), not a standalone job board. Footer links to a partner marketplace with partner tiers. Headquarters, language options, API and parent company not stated on the pages read.",
+  "notes": "Career-site CMS + ATS. Write API: partner. HR technology vendor (talent intelligence platform), not a standalone job board. Footer links to a partner marketplace with partner tiers. Headquarters, language options, API and parent company not stated on the pages read. Partner marketplace with partner tiers. No developer or API page was linked from the homepage.",
   "confidence": "partially-verified"
  },
  {
@@ -8221,7 +8221,7 @@
   "partner_program": "yes",
   "partner_url": "https://employmenthero.com/partner-network/",
   "ingest_methods": "",
-  "notes": "According to its owner's page: \"their remaining stake in Employment Hero, which they had invested in some years earlier.\" Official site identified by its company name 'Employment Hero Pty Ltd' on the homepage. The homepage does not mention SEEK, the owner named in the input. Pricing page shows plans in AUD and a minimum of 10 users. No language switcher, parent or headquarters statement found on the site.",
+  "notes": "According to its owner's page: \"their remaining stake in Employment Hero, which they had invested in some years earlier.\" Official site identified by its company name 'Employment Hero Pty Ltd' on the homepage. The homepage does not mention SEEK, the owner named in the input. Pricing page shows plans in AUD and a minimum of 10 users. No language switcher, parent or headquarters statement found on the site. Partner network offers referral, certified and strategic partner routes. The integrations page does not state how API access is obtained.",
   "confidence": "partially-verified"
  },
  {
@@ -8370,8 +8370,8 @@
   "api_docs_url": "",
   "partner_program": "unknown",
   "partner_url": "",
-  "ingest_methods": "",
-  "notes": "According to its owner's page: \"This includes brands like Yacht (Netherlands) and Expectra (France).\" yacht.nl (301) redirects to this site, which states that Yacht is a former brand now operating as Randstad Professional. The same site is also listed as Randstad Professional. Headquarters address on the site is in Diemen, Netherlands. Parent is Randstad as stated by the site's Randstad reference. N Same site as the Yacht entry. Headquarters address is in Diemen, Netherlands. Parent is Randstad. No language switcher, pricing, API or partner program found on the homepage. Yacht continues under the Randstad Professional brand. The brand name is a registered trademark of Randstad N.V. Head office is in Diemen. No pricing, API or partner program was stated on the pages checked.",
+  "ingest_methods": "manual posting",
+  "notes": "According to its owner's page: \"This includes brands like Yacht (Netherlands) and Expectra (France).\" yacht.nl (301) redirects to this site, which states that Yacht is a former brand now operating as Randstad Professional. The same site is also listed as Randstad Professional. Headquarters address on the site is in Diemen, Netherlands. Parent is Randstad as stated by the site's Randstad reference. N Same site as the Yacht entry. Headquarters address is in Diemen, Netherlands. Parent is Randstad. No language switcher, pricing, API or partner program found on the homepage. Yacht continues under the Randstad Professional brand. The brand name is a registered trademark of Randstad N.V. Head office is in Diemen. No pricing, API or partner program was stated on the pages checked. Vacancies are s",
   "confidence": "partially-verified"
  },
  {
@@ -9320,8 +9320,8 @@
   "api_docs_url": "",
   "partner_program": "unknown",
   "partner_url": "",
-  "ingest_methods": "ATS integration",
-  "notes": "Parent company address is in the United Kingdom (Hailsham, East Sussex). Products page shows single job ads at EUR 295 (Bronze), EUR 495 (Silver) and EUR 595 (Gold), a basic 10-job bundle at EUR 750, and a multiple-job account with automated posting and ATS option on request. No language switcher, API or partner program found.",
+  "ingest_methods": "ATS integration;manual posting",
+  "notes": "Parent company address is in the United Kingdom (Hailsham, East Sussex). Products page shows single job ads at EUR 295 (Bronze), EUR 495 (Silver) and EUR 595 (Gold), a basic 10-job bundle at EUR 750, and a multiple-job account with automated posting and ATS option on request. No language switcher, API or partner program found. Recruiters post jobs on the site through the recruiter page. No API or partner program is stated on the pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -9371,7 +9371,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "Jobs board lists paid and voluntary roles. Posting is free for members. No HQ, parent, API or partner program was stated on the pages read.",
+  "notes": "Jobs board lists paid and voluntary roles. Posting is free for members. No HQ, parent, API or partner program was stated on the pages read. Jobs board offers free posting for members only; no API or feed was found on the jobs board page.",
   "confidence": "partially-verified"
  },
  {
@@ -9596,7 +9596,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "Parent stated in footer. Employer page lists 30-day vacancy prices of EUR 199 (Premium) and EUR 398 (Top Premium), and a free first vacancy for new customers. No language switcher found; the 'International' menu links to country sites. Developer/API and partner pages were not read.",
+  "notes": "Parent stated in footer. Employer page lists 30-day vacancy prices of EUR 199 (Premium) and EUR 398 (Top Premium), and a free first vacancy for new customers. No language switcher found; the 'International' menu links to country sites. Developer/API and partner pages were not read. Employers place vacancies online through the employer page. No API or partner program is stated on the pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -9666,12 +9666,12 @@
   "segment": "",
   "parent": "",
   "business_model": "",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "on-request",
+  "api_docs_url": "https://www.zorgwerk.nl/koppeling-api",
   "partner_program": "yes",
   "partner_url": "https://www.zorgwerk.nl/platform-partners",
   "ingest_methods": "API",
-  "notes": "Staffing platform for care and childcare work. An API link to the Nedap Ons and Intus Inplanning roster systems is described, with a contact request for details. No parent or employer pricing was stated on the pages read.",
+  "notes": "Staffing platform for care and childcare work. An API link to the Nedap Ons and Intus Inplanning roster systems is described, with a contact request for details. No parent or employer pricing was stated on the pages read. API integrations with scheduling systems are offered free of charge after contacting the company. The partner page is for staffing suppliers.",
   "confidence": "partially-verified"
  },
  {
@@ -10046,7 +10046,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting;ATS integration",
-  "notes": "Polish job board. The employer page lists single-post prices in zł net per post and a subscription option. It mentions an API heading but no API documentation or access terms were found on the pages read.",
+  "notes": "Polish job board. The employer page lists single-post prices in zł net per post and a subscription option. It mentions an API heading but no API documentation or access terms were found on the pages read. The employer page says it integrates with named recruitment systems. A page heading mentions an API but gives no access route.",
   "confidence": "partially-verified"
  },
  {
@@ -10218,10 +10218,10 @@
   "business_model": "subscription (monthly net prices)",
   "api_status": "unknown",
   "api_docs_url": "",
-  "partner_program": "unknown",
-  "partner_url": "",
+  "partner_program": "yes",
+  "partner_url": "https://erecruiter.pl/oferta/",
   "ingest_methods": "multiposting to job portals via integration;career site integration",
-  "notes": "Homepage and pages state PL and EN options, monthly prices from 249 zl net, membership of Grupa Pracuj and an API integration mention. API access terms are not stated.",
+  "notes": "Homepage and pages state PL and EN options, monthly prices from 249 zl net, membership of Grupa Pracuj and an API integration mention. API access terms are not stated. Offer page says the system integrates with other HR tools via API; the stated route to details is through the account manager. No API docs page was found.",
   "confidence": "partially-verified"
  },
  {
@@ -11446,7 +11446,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.actiris.brussels/fr/partenaires/",
   "ingest_methods": "manual posting",
-  "notes": "Employer page describes posting vacancies through My Actiris. No prices, parent company or API statement was found on the pages read. Employer page describes publishing offers in My Actiris. Partner page describes a partner network. No price, parent or head office statement found.",
+  "notes": "Employer page describes posting vacancies through My Actiris. No prices, parent company or API statement was found on the pages read. Employer page describes publishing offers in My Actiris. Partner page describes a partner network. No price, parent or head office statement found. The partners page describes a partner network for employment services. It says nothing about an API or a job feed. Employer and partner pages were read.",
   "confidence": "partially-verified"
  },
  {
@@ -11496,7 +11496,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "API;ATS integration;manual posting",
-  "notes": "Employer site shows NL, FR and EN; the main site footer shows only NL. Credits from €60 per vacancy (€30 each at 10 credits) or a licence from €104 per month. API V3 docs require a Bearer key but do not say how keys are issued. Headquarters and parent not stated.",
+  "notes": "Employer site shows NL, FR and EN; the main site footer shows only NL. Credits from €60 per vacancy (€30 each at 10 credits) or a licence from €104 per month. API V3 docs require a Bearer key but do not say how keys are issued. Headquarters and parent not stated. API V3 documentation lists endpoints and Bearer token authentication. It does not say how API keys are obtained.",
   "confidence": "partially-verified"
  },
  {
@@ -12545,8 +12545,8 @@
   "api_docs_url": "",
   "partner_program": "unknown",
   "partner_url": "",
-  "ingest_methods": "manual posting;apply redirect",
-  "notes": "Employers can publish free job ads; the page also mentions premium solutions without prices. The employer page says a free API exists for publishing ads, but the key or access route is not stated. SAPO's about page says it was bought by the former Portugal Telecom, now MEO. Headquarters, language options and partner program not found.",
+  "ingest_methods": "manual posting;apply redirect;API",
+  "notes": "Employers can publish free job ads; the page also mentions premium solutions without prices. The employer page says a free API exists for publishing ads, but the key or access route is not stated. SAPO's about page says it was bought by the former Portugal Telecom, now MEO. Headquarters, language options and partner program not found. The employer registration page says a free API is provided for publishing job ads. The page does not say how to obtain access or where its documentation is.",
   "confidence": "partially-verified"
  },
  {
@@ -12646,7 +12646,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "ATS integration;manual posting",
-  "notes": "Plans from €99 per month (Post Job Only) to €4.999 per month (Unlimited, no hiring fee). Sourcing and Scalability plans add hiring fees. The about page gives a Lisbon office address but does not label it headquarters. No API, language options or partner program found.",
+  "notes": "Plans from €99 per month (Post Job Only) to €4.999 per month (Unlimited, no hiring fee). Sourcing and Scalability plans add hiring fees. The about page gives a Lisbon office address but does not label it headquarters. No API, language options or partner program found. Employer page says the platform plugs into an existing ATS. No API, developer page or partner program text was found.",
   "confidence": "partially-verified"
  },
  {
@@ -13521,7 +13521,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "Employer page says companies register with a SIAPkerja ID account and then upload vacancies. No API, partner or parent sentence found on the board's pages.",
+  "notes": "Employer page says companies register with a SIAPkerja ID account and then upload vacancies. No API, partner or parent sentence found on the board's pages. Employers post vacancies after registering on the portal; no API, feed or partner page was found.",
   "confidence": "partially-verified"
  },
  {
@@ -14766,12 +14766,12 @@
   "segment": "",
   "parent": "",
   "business_model": "pay per click",
-  "api_status": "unknown",
+  "api_status": "public-key",
   "api_docs_url": "https://www.talroo.com/publisher/developers",
   "partner_program": "yes",
   "partner_url": "https://www.talroo.com/channel-partners",
   "ingest_methods": "ATS integration",
-  "notes": "Pricing page says employers pay per click against a monthly budget. Homepage says jobs sync from the applicant tracking system. Developers page describes a customizable job API and XML feeds; access process and keys are not stated. Headquarters country and parent not stated. Site says: \"promotes them to job seekers across Jobs2Careers, ReadySetHire, EssentialWorkerJobs, and other channels outside the big job boards.\"",
+  "notes": "Pricing page says employers pay per click against a monthly budget. Homepage says jobs sync from the applicant tracking system. Developers page describes a customizable job API and XML feeds; access process and keys are not stated. Headquarters country and parent not stated. Site says: \"promotes them to job seekers across Jobs2Careers, ReadySetHire, EssentialWorkerJobs, and other channels outside the big job boards.\" The publisher page invites publishers to join, and the developer page describes a public job search API with publisher credentials from a Feed Manager. Signup is through the publisher page. The Search API reference lists a Publisher ID and password as parameters.",
   "confidence": "partially-verified"
  },
  {
@@ -14796,7 +14796,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.jobtarget.com/job-board-partner",
   "ingest_methods": "ATS integration",
-  "notes": "Site says: \"with programmatic job advertising, OFCCP compliance, and Easy Apply\" Homepage and about page describe prebuilt ATS and HRIS integrations and a partner marketplace for job sites. About page says the company is independent with no outside investors. OFCCP appears as a blog link and in partner product text. Headquarters country, languages, employer pricing and API acces Site says: \"streamlining distribution to 25,000+ job boards from one central dashboard\" Site says: \"JobTarget automatically distributes your jobs to the appropriate state job banks and targeted sites serving veterans and people with disabilities.\" Site says: \"JobTarget's technology features prebuilt integrations with 80+ ATS and HRIS systems\"",
+  "notes": "Site says: \"with programmatic job advertising, OFCCP compliance, and Easy Apply\" Homepage and about page describe prebuilt ATS and HRIS integrations and a partner marketplace for job sites. About page says the company is independent with no outside investors. OFCCP appears as a blog link and in partner product text. Headquarters country, languages, employer pricing and API acces Site says: \"streamlining distribution to 25,000+ job boards from one central dashboard\" Site says: \"JobTarget automatically distributes your jobs to the appropriate state job banks and targeted sites serving veterans and people with disabilities.\" Site says: \"JobTarget's technology features prebuilt integrations with 80+ ATS and HRIS systems\" Job board partner page asks job sites to apply to join the network. ATS a",
   "confidence": "partially-verified"
  },
  {
@@ -14996,7 +14996,7 @@
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "manual posting",
-  "notes": "UK multiposting service with a free hiring portal and package pricing. Applications go to the portal, email or the employer website. No API, language switcher or partner program found on the pages read.",
+  "notes": "UK multiposting service with a free hiring portal and package pricing. Applications go to the portal, email or the employer website. No API, language switcher or partner program found on the pages read. Jobs are submitted through a posting form; no API or partner program was stated on the pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -15041,12 +15041,12 @@
   "segment": "",
   "parent": "",
   "business_model": "pay per applicant (CPA+ option) and software subscription for ATS users",
-  "api_status": "unknown",
+  "api_status": "partner-only",
   "api_docs_url": "",
   "partner_program": "yes",
   "partner_url": "https://www.vonq.com/vonq-hapi-partner-support/",
   "ingest_methods": "ATS integration;API",
-  "notes": "Site says: \"giving customers access to 5.000+ job boards and media channels.\" Recruitment marketing and multiposting group with the EQO platform and EQO HAPI for ATS, CRM and HCM partners. Access to the API is described through joining the partner ecosystem; no public developer docs found. Headquarters and parent not stated on pages read.",
+  "notes": "Site says: \"giving customers access to 5.000+ job boards and media channels.\" Recruitment marketing and multiposting group with the EQO platform and EQO HAPI for ATS, CRM and HCM partners. Access to the API is described through joining the partner ecosystem; no public developer docs found. Headquarters and parent not stated on pages read. HAPI is offered through a partner contract. The HAPI pages send visitors to contact and demo requests.",
   "confidence": "partially-verified"
  },
  {
@@ -15071,7 +15071,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.jobiqo.com/products/partners-integration/",
   "ingest_methods": "crawl;feed",
-  "notes": "White-label job board software vendor (Jobiqo GmbH) and programmatic advertising service Jobiqo AIR. Search and Match is described as API-based, but no developer docs or access terms were found. Parent not stated.",
+  "notes": "White-label job board software vendor (Jobiqo GmbH) and programmatic advertising service Jobiqo AIR. Search and Match is described as API-based, but no developer docs or access terms were found. Parent not stated. Integrated partner network is open to customers of the platform. The homepage describes its service as API-based but does not state a public API key process.",
   "confidence": "partially-verified"
  },
  {
@@ -15171,7 +15171,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.mokahr.io/partner/",
   "ingest_methods": "",
-  "notes": "Pages show Singapore and Hong Kong offices and a copyright line naming ALPHASTAR TECHNOLOGY (SINGAPORE) PTE. LTD.; no headquarters, parent, API or language switcher stated.",
+  "notes": "Pages show Singapore and Hong Kong offices and a copyright line naming ALPHASTAR TECHNOLOGY (SINGAPORE) PTE. LTD.; no headquarters, parent, API or language switcher stated. Moka has a partner network that invites integrations. No API access route or job intake method is stated on the pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -15241,12 +15241,12 @@
   "segment": "",
   "parent": "",
   "business_model": "",
-  "api_status": "unknown",
+  "api_status": "on-request",
   "api_docs_url": "",
   "partner_program": "yes",
   "partner_url": "https://jobtrain.co.uk/home/our-partners/",
   "ingest_methods": "ATS integration with NHS Jobs",
-  "notes": "Homepage footer lists offices in Altrincham and Glasgow, UK. Headquarters, parent, languages, API and employer pricing were not stated on the pages read. The FAQ answers are collapsed in the page text and were not readable.",
+  "notes": "Homepage footer lists offices in Altrincham and Glasgow, UK. Headquarters, parent, languages, API and employer pricing were not stated on the pages read. The FAQ answers are collapsed in the page text and were not readable. Partner page says integration requests go to the partner team. No public API documentation was found.",
   "confidence": "partially-verified"
  },
  {
@@ -15441,12 +15441,12 @@
   "segment": "",
   "parent": "PromptCloud",
   "business_model": "subscription plans with a bespoke enterprise plan",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "on-request",
+  "api_docs_url": "https://www.jobspikr.com/jobspikr-api/",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "Site says: \"from 70,000+ sources, updated daily with data going back to 2019.\" Site says: \"1M+ data records updated daily\" Site says: \"Job signals from 100+ countries and 70K+ sources, refreshed daily.\" Site says: \"Search results are delivered in JSON or XML format, facilitating easy integration and display in your application.\" Job signals from 100+ countries and 70K+ sources; search results delivered as JSON or XML. Page says the product was launched in 2017.",
+  "notes": "Site says: \"from 70,000+ sources, updated daily with data going back to 2019.\" Site says: \"1M+ data records updated daily\" Site says: \"Job signals from 100+ countries and 70K+ sources, refreshed daily.\" Site says: \"Search results are delivered in JSON or XML format, facilitating easy integration and display in your application.\" Job signals from 100+ countries and 70K+ sources; search results delivered as JSON or XML. Page says the product was launched in 2017. Job Search, Expired Jobs and Aggregation APIs are described. The API page says to contact support for details, and shows a sign-up button and a Talk To Us button.",
   "confidence": "partially-verified"
  },
  {
@@ -15566,12 +15566,12 @@
   "segment": "",
   "parent": "isolved",
   "business_model": "",
-  "api_status": "unknown",
+  "api_status": "on-request",
   "api_docs_url": "",
   "partner_program": "yes",
   "partner_url": "https://www.applicantpro.com/partner-with-applicantpro",
   "ingest_methods": "push to job boards: 4,000+ job boards",
-  "notes": "Site says: \"isolved Talent Acquisition, formerly ApplicantPro has a new look.\" Site says: \"Powerful job board integrations to attract a larger pool of qualified job seekers\" Site now presents the product as isolved Talent Acquisition. Pricing page shows plans and a price quote form, with no published amounts. Languages and API were not stated on the pages read.",
+  "notes": "Site says: \"isolved Talent Acquisition, formerly ApplicantPro has a new look.\" Site says: \"Powerful job board integrations to attract a larger pool of qualified job seekers\" Site now presents the product as isolved Talent Acquisition. Pricing page shows plans and a price quote form, with no published amounts. Languages and API were not stated on the pages read. Integrations are requested through a contact form on the integration partner page.",
   "confidence": "partially-verified"
  },
  {
@@ -15695,8 +15695,8 @@
   "api_docs_url": "https://www.eploy.com/resources/developers/",
   "partner_program": "yes",
   "partner_url": "https://www.eploy.com/partner/",
-  "ingest_methods": "career site integration;integrations marketplace",
-  "notes": "Homepage, pricing, developers and partner pages read; the API is described as RESTful with documentation, but how access is obtained is not stated. The copyright line names The Access Group; no headquarters or language switcher stated.",
+  "ingest_methods": "career site integration;integrations marketplace;API",
+  "notes": "Homepage, pricing, developers and partner pages read; the API is described as RESTful with documentation, but how access is obtained is not stated. The copyright line names The Access Group; no headquarters or language switcher stated. Developer page links API documentation and describes a RESTful API. It does not say how an API key is obtained.",
   "confidence": "partially-verified"
  },
  {
@@ -15741,12 +15741,12 @@
   "segment": "",
   "parent": "SEEK Group",
   "business_model": "",
-  "api_status": "unknown",
+  "api_status": "on-request",
   "api_docs_url": "https://jobadder.com/resources/developer-tools",
-  "partner_program": "unknown",
-  "partner_url": "",
-  "ingest_methods": "multi-posting to job boards",
-  "notes": "Developer tools page describes open API access and a sandbox, and says OAuth 2.0 is used, but does not state how API credentials are issued. Headquarters, languages and employer pricing model were not stated; pricing tiers show Request pricing.",
+  "partner_program": "yes",
+  "partner_url": "https://jobadder.com/resources/developer-tools",
+  "ingest_methods": "multi-posting to job boards;API",
+  "notes": "Developer tools page describes open API access and a sandbox, and says OAuth 2.0 is used, but does not state how API credentials are issued. Headquarters, languages and employer pricing model were not stated; pricing tiers show Request pricing. Developer tools page describes direct API access and a partnership request form. FAQ answers are not shown on the page read.",
   "confidence": "partially-verified"
  },
  {
@@ -15791,12 +15791,12 @@
   "segment": "",
   "parent": "",
   "business_model": "subscription",
-  "api_status": "unknown",
+  "api_status": "on-request",
   "api_docs_url": "",
   "partner_program": "yes",
   "partner_url": "https://www.clockworkrecruiting.com/partners-integrations",
   "ingest_methods": "",
-  "notes": "Partners page invites integration builders to contact the company to learn about its partnerships program, API documentation and integration process. Platform pricing page states only 'One plan. All the features.' with no prices. No headquarters, parent company or language options were stated. Executive search software sold as one plan; prices are not shown. API documentation is available by contacting the company about its partnership program. No headquarters, parent or language options stated on the pages read.",
+  "notes": "Partners page invites integration builders to contact the company to learn about its partnerships program, API documentation and integration process. Platform pricing page states only 'One plan. All the features.' with no prices. No headquarters, parent company or language options were stated. Executive search software sold as one plan; prices are not shown. API documentation is available by contacting the company about its partnership program. No headquarters, parent or language options stated on the pages read. The partners page says to get in touch to become a partner or build an integration. It links an MCP connector for Claude and ChatGPT.",
   "confidence": "partially-verified"
  },
  {
@@ -15842,11 +15842,11 @@
   "parent": "",
   "business_model": "subscription, per user; Platform plan USD $119 per user per month",
   "api_status": "unknown",
-  "api_docs_url": "",
+  "api_docs_url": "https://recruiterflow.com/api",
   "partner_program": "yes",
   "partner_url": "https://recruiterflow.com/referral-program",
   "ingest_methods": "",
-  "notes": "Pricing, API and referral pages read; the API reference page lists API access as a plan feature but its access terms are not stated in readable text. The referral page is an affiliate program, not an integrations marketplace.",
+  "notes": "Pricing, API and referral pages read; the API reference page lists API access as a plan feature but its access terms are not stated in readable text. The referral page is an affiliate program, not an integrations marketplace. Lists an API page and a referral and affiliate partner program. The API page text did not show access terms.",
   "confidence": "partially-verified"
  },
  {
@@ -15891,12 +15891,12 @@
   "segment": "",
   "parent": "",
   "business_model": "",
-  "api_status": "unknown",
+  "api_status": "partner-only",
   "api_docs_url": "",
   "partner_program": "yes",
   "partner_url": "https://www.jobdiva.com/recruiting-software-third-party-integrations",
   "ingest_methods": "job board posting;multiposting",
-  "notes": "Site says: \"Development teams looking to extend functionality even further can use our comprehensive open API suite to explore endless possibilities.\" Site says: \"Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system.\" Site says: \"JobDiva’s recruiting software integrates seamlessly with your critical tools and services.\"",
+  "notes": "Site says: \"Development teams looking to extend functionality even further can use our comprehensive open API suite to explore endless possibilities.\" Site says: \"Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system.\" Site says: \"JobDiva’s recruiting software integrates seamlessly with your critical tools and services.\" The integrations page says approved partners get a sandbox to build and test integrations. The public API documentation was not read.",
   "confidence": "partially-verified"
  },
  {
@@ -15916,12 +15916,12 @@
   "segment": "",
   "parent": "",
   "business_model": "subscription, prices published",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "public-key",
+  "api_docs_url": "https://app.crelate.com/api3/docs/index.html",
   "partner_program": "yes",
   "partner_url": "https://www.crelate.com/marketplace",
   "ingest_methods": "job board posting",
-  "notes": "Site says: \"Open API and integrations come with Business Plus\"",
+  "notes": "Site says: \"Open API and integrations come with Business Plus\" API keys are self-provisioned from the user profile. The docs say an organization administrator must enable API access for non-admin users. The marketplace lists integration partners and a request form for new integrations.",
   "confidence": "partially-verified"
  },
  {
@@ -15946,7 +15946,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.firefishsoftware.com/product/integrations",
   "ingest_methods": "",
-  "notes": "Site says: \"If you can’t find the integration you’re looking for, we also offer an open API.\"",
+  "notes": "Site says: \"If you can’t find the integration you’re looking for, we also offer an open API.\" Integration partner programme with no partnership fees. The linked developer documentation page loaded without readable access terms.",
   "confidence": "partially-verified"
  },
  {
@@ -16196,7 +16196,7 @@
   "partner_program": "yes",
   "partner_url": "https://info.gupy.io/programa-de-parcerias",
   "ingest_methods": "job board posting",
-  "notes": "Site says: \"dados de diversidade e acesso a API pública\" Brazilian recruiting and HR platform. Pricing page lists plans without prices. Partnership page invites partners and the integrations hub lists certified partner tools. No developer or API page was linked from the header or footer, so no api_status is recorded. Headquarters and parent company are no",
+  "notes": "Site says: \"dados de diversidade e acesso a API pública\" Brazilian recruiting and HR platform. Pricing page lists plans without prices. Partnership page invites partners and the integrations hub lists certified partner tools. No developer or API page was linked from the header or footer, so no api_status is recorded. Headquarters and parent company are no The partner page recruits partners for referral, resale, marketplace and strategic partnership models, paid by commission. No developer or API page was found in the homepage links.",
   "confidence": "partially-verified"
  },
  {
@@ -16215,13 +16215,13 @@
   "niche": "recruitment and hiring software",
   "segment": "",
   "parent": "",
-  "business_model": "",
+  "business_model": "subscription",
   "api_status": "unknown",
   "api_docs_url": "",
   "partner_program": "yes",
   "partner_url": "https://expr3ss.com/pricing",
   "ingest_methods": "job board posting",
-  "notes": "Site says: \"We want to give you a price you can plan around.\"",
+  "notes": "Site says: \"We want to give you a price you can plan around.\" Pricing page describes one fixed subscription. No API, job feed or partner program text was found; the FAQ question on third-party connections has no answer on the page.",
   "confidence": "partially-verified"
  },
  {
@@ -16246,7 +16246,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.bizneo.com/partners/",
   "ingest_methods": "",
-  "notes": "Site says: \"Planes y Precios de herramientas para RR. HH. de Bizneo HR\" Pricing page lists plans from 6 euro. Partners page mentions documented APIs but does not say how to get access. Homepage shows Spanish site with a language selector showing ES.",
+  "notes": "Site says: \"Planes y Precios de herramientas para RR. HH. de Bizneo HR\" Pricing page lists plans from 6 euro. Partners page mentions documented APIs but does not say how to get access. Homepage shows Spanish site with a language selector showing ES. The partner page offers a Partner Tecnologico track that lists documented APIs as a benefit. The pricing page lists API as a feature of a higher plan with contact buttons, without a sign-up method.",
   "confidence": "partially-verified"
  },
  {
@@ -16321,7 +16321,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.cornerstoneondemand.com/platform/extend-integrations/",
   "ingest_methods": "",
-  "notes": "Site says: \"Utilize prebuilt integrations, connectors, and APIs to unify systems and streamline workflows.\" Contact page lists Santa Monica, CA 90404 as worldwide corporate headquarters. Language menu codes br, de, es, fr, it, jp, kr and mx are mapped to pt, de, es, fr, it, ja, ko and es. Extend page mentions APIs but states no access route.",
+  "notes": "Site says: \"Utilize prebuilt integrations, connectors, and APIs to unify systems and streamline workflows.\" Contact page lists Santa Monica, CA 90404 as worldwide corporate headquarters. Language menu codes br, de, es, fr, it, jp, kr and mx are mapped to pt, de, es, fr, it, ja, ko and es. Extend page mentions APIs but states no access route. The Extend integrations page says APIs are available, but no page says how to obtain API access. The partner page links to a partner application form.",
   "confidence": "partially-verified"
  },
  {
@@ -16391,12 +16391,12 @@
   "segment": "",
   "parent": "ADP, Inc.",
   "business_model": "",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "public-key",
+  "api_docs_url": "https://www.adp.com/what-we-offer/integrations/api-central",
   "partner_program": "yes",
   "partner_url": "https://www.adp.com/what-we-offer/marketplace",
-  "ingest_methods": "",
-  "notes": "Site says: \"Instantly access secure APIs, tools and resources that can help you build custom integrations for your company.\" Site footer and About ADP page name ADP, Inc. as the trademark owner. Get Pricing links appear without prices shown. Language switcher lists Canada (English).",
+  "ingest_methods": "API",
+  "notes": "Site says: \"Instantly access secure APIs, tools and resources that can help you build custom integrations for your company.\" Site footer and About ADP page name ADP, Inc. as the trademark owner. Get Pricing links appear without prices shown. Language switcher lists Canada (English). API Central covers ADP platform APIs and can be bought online and activated within minutes. The ADP Marketplace takes partner applications. API Central is listed on the ADP site, not only on the Recruiting Management page.",
   "confidence": "partially-verified"
  },
  {
@@ -16446,7 +16446,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.paylocity.com/products/capabilities/integrations/marketplace/",
   "ingest_methods": "job board posting",
-  "notes": "",
+  "notes": "The marketplace page labels an 'APIs & Developer Resources' section but no link to it was found in the page links.",
   "confidence": "partially-verified"
  },
  {
@@ -16471,7 +16471,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.infor.com/partners",
   "ingest_methods": "",
-  "notes": "Infor is a wholly-owned subsidiary of Koch Industries. The Infor Partner Network page describes the partner program.",
+  "notes": "Infor is a wholly-owned subsidiary of Koch Industries. The Infor Partner Network page describes the partner program. Infor's site has an Infor Partner Network program page with a join path. No developer or API page was found on the pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -16496,7 +16496,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.cegid.com/global/integration-partners/",
   "ingest_methods": "job board posting",
-  "notes": "",
+  "notes": "Partner pages cover integration, ISV, reseller and technology partners. No public API access route is stated.",
   "confidence": "partially-verified"
  },
  {
@@ -16521,7 +16521,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.oleeo.com/partner/",
   "ingest_methods": "job board posting",
-  "notes": "Site says: \"Oleeo partners with incredible platforms across the globe to help you recruit faster and smarter!\" Contact page shows separate UK Headquarters and US Headquarters labels, so no single headquarters country is recorded. Partner Ecosystem page invites platforms to partner.",
+  "notes": "Site says: \"Oleeo partners with incredible platforms across the globe to help you recruit faster and smarter!\" Contact page shows separate UK Headquarters and US Headquarters labels, so no single headquarters country is recorded. Partner Ecosystem page invites platforms to partner. Partner pages describe a partner program reached through contact routes. No API or feed access is described.",
   "confidence": "partially-verified"
  },
  {
@@ -16596,7 +16596,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.homerun.co/partner-program",
   "ingest_methods": "",
-  "notes": "Site says: \"Enhance your Homerun experience with a wide variety of add-ons and integrations.\" Site says: \"The Homerun Partnership Program is designed to create mutually beneficial relationships with Partners\" Homepage states a starting price per month. Partner program offers reseller and referral partnerships. Integrations page lists job board integrations such as Indeed and LinkedIn.",
+  "notes": "Site says: \"Enhance your Homerun experience with a wide variety of add-ons and integrations.\" Site says: \"The Homerun Partnership Program is designed to create mutually beneficial relationships with Partners\" Homepage states a starting price per month. Partner program offers reseller and referral partnerships. Integrations page lists job board integrations such as Indeed and LinkedIn. The partnership page describes referral and reseller partner programs. The homepage, partner and integrations pages state no API docs or public developer access.",
   "confidence": "partially-verified"
  },
  {
@@ -16971,7 +16971,7 @@
   "partner_program": "yes",
   "partner_url": "https://hireserve.com/integrations/",
   "ingest_methods": "job board posting;multiposting",
-  "notes": "UK-based ATS for in-house recruitment. Address on the contact page has no headquarters label. Job board integration page describes one-click posting to job boards.",
+  "notes": "UK-based ATS for in-house recruitment. Address on the contact page has no headquarters label. Job board integration page describes one-click posting to job boards. The integrations page invites partners to contact the company about joining its ecosystem. The job board pages describe outbound posting to job boards. No API is mentioned.",
   "confidence": "partially-verified"
  },
  {
@@ -17070,8 +17070,8 @@
   "api_docs_url": "",
   "partner_program": "yes",
   "partner_url": "https://www.hireful.com/partners/software-partners",
-  "ingest_methods": "job board posting",
-  "notes": "Site says: \"Our smarty pants techies have built an API solution into our product, so integrating is easy as pie.\" Site says: \"Your hireful ATS integrates with just about anything, leaving you free to connect to your favourite HR tech.\" Terms state the registered address in England, and the company is registered in England and Wales. Pricing is an annual fee per recruiter licence, with the ATS starting at GBP 2,450 per year for the Go plan. Software partners page says an API solution is built into the product, without stating how t",
+  "ingest_methods": "job board posting;API",
+  "notes": "Site says: \"Our smarty pants techies have built an API solution into our product, so integrating is easy as pie.\" Site says: \"Your hireful ATS integrates with just about anything, leaving you free to connect to your favourite HR tech.\" Terms state the registered address in England, and the company is registered in England and Wales. Pricing is an annual fee per recruiter licence, with the ATS starting at GBP 2,450 per year for the Go plan. Software partners page says an API solution is built into the product, without stating how t Software partners page describes integrations that need the approval of Hireful and an API solution in the product.",
   "confidence": "partially-verified"
  },
  {
@@ -17421,7 +17421,7 @@
   "partner_program": "yes",
   "partner_url": "https://www.grepsr.com/partner-with-grepsr/",
   "ingest_methods": "",
-  "notes": "Site says: \"Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.\" The API page offers custom scraper APIs through a Request Custom API button, with no public documentation page found. The partner page lists a Grepsr Partner Program. No headquarters, founding year, parent company or language options were stated on the pages read.",
+  "notes": "Site says: \"Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.\" The API page offers custom scraper APIs through a Request Custom API button, with no public documentation page found. The partner page lists a Grepsr Partner Program. No headquarters, founding year, parent company or language options were stated on the pages read. The partner page describes a partner program. The web scraping API page offers a Request Custom API button, but no sentence on that page states how access is obtained.",
   "confidence": "partially-verified"
  },
  {

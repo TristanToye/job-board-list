@@ -11,7 +11,7 @@ Idealist is a niche job board based in the United States, focused on nonprofit. 
 - Partner program: yes
 - Prominence: #4,265 globally, tier Large
 - Tags: Job board, Nonprofit, Partner program
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: owner, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

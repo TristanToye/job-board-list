@@ -11,7 +11,7 @@ PandoLogic is a programmatic job advertising platform based in the United States
 - Partner program: yes
 - Prominence: #428,954 globally, tier Small
 - Tags: Job distribution, Partner program
-- Review: Reviewed 2026-11-12. Some facts checked against the board's own site. Not stated there: languages, pricing and business model, API access, how jobs get in, owner.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -11,7 +11,7 @@ hireDiverse is a job multiposting and distribution service, focused on inclusive
 - Partner program: yes
 - Prominence: Not in top 1M
 - Tags: ATS integration, Crawl sourced, Diversity and inclusion, Job distribution, Partner program, Pay per post
-- Review: Reviewed 2026-11-12. Some facts checked against the board's own site. Not stated there: owner, languages, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

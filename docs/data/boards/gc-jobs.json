@@ -48,7 +48,14 @@
   "public-sector"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "gc-jobs",
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Login page returned HTTP 200 and its footer links show no API or partner page.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [

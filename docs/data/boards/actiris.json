@@ -28,7 +28,7 @@
  "ingest_methods": [
   "manual posting"
  ],
- "notes": "Employer page describes posting vacancies through My Actiris. No prices, parent company or API statement was found on the pages read. Employer page describes publishing offers in My Actiris. Partner page describes a partner network. No price, parent or head office statement found.",
+ "notes": "Employer page describes posting vacancies through My Actiris. No prices, parent company or API statement was found on the pages read. Employer page describes publishing offers in My Actiris. Partner page describes a partner network. No price, parent or head office statement found. The partners page describes a partner network for employment services. It says nothing about an API or a job feed. Employer and partner pages were read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/actiris/",
  "indexable": true,
@@ -53,8 +53,8 @@
   "board_id": "actiris",
   "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;business_model;api_status;founded",
-  "note": "Home, employer, partner and about pages state languages, posting in My Actiris and partner benefits; no price, parent or head office statement found.",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partners page confirms a partner network; no API or job feed stated on employer or partner pages.",
   "method": "browser"
  },
  "owners": [],

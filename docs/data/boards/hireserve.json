@@ -25,7 +25,7 @@
   "job board posting",
   "multiposting"
  ],
- "notes": "UK-based ATS for in-house recruitment. Address on the contact page has no headquarters label. Job board integration page describes one-click posting to job boards.",
+ "notes": "UK-based ATS for in-house recruitment. Address on the contact page has no headquarters label. Job board integration page describes one-click posting to job boards. The integrations page invites partners to contact the company about joining its ecosystem. The job board pages describe outbound posting to job boards. No API is mentioned.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/hireserve/",
  "indexable": true,
@@ -72,10 +72,10 @@
  ],
  "review": {
   "board_id": "hireserve",
-  "reviewed": "2026-11-26",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;business_model;api_status;parent",
-  "note": "Home, about, integrations, job board and contact pages read; the address has no headquarters label.",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Integrations page states how to discuss partnering; no API or inbound intake method stated.",
   "method": "browser"
  },
  "owners": [],

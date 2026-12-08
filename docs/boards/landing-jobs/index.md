@@ -11,7 +11,7 @@ Landing.jobs is a niche job board, focused on tech.
 - Partner program: unknown
 - Prominence: #282,159 globally, tier Small
 - Tags: ATS integration, Job board, Subscription, Technology
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, languages, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program, languages.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -29,6 +29,7 @@ Landing.jobs is a niche job board, focused on tech.
 - [Who we are](https://landing.jobs/about/) (Ownership, checked 2026-11-09): "Landing.Jobs became part of Triveris Group, a tech recruitment powerhouse with over 30 years of experience."
 - [Pricing & Fees](https://landing.jobs/business-pricing/) (Business model and pricing, checked 2026-11-09): "Self-service sourcing for small teams and early-stage startups."
 - [Job Board](https://landing.jobs/business-job-board/) (How jobs get in, checked 2026-11-09): "Plug Landing.Jobs into your existing ATS and keep everything aligned, updated, and running smoothly."
+- [Employers page](https://landing.jobs/employers) (How jobs get in, checked 2026-12-08): "Plug Landing.Jobs into your existing ATS and keep everything aligned, updated, and running smoothly."
 
 Canonical page: https://jobboardlist.com/boards/landing-jobs/
-Last updated: 2026-11-09
+Last updated: 2026-12-08

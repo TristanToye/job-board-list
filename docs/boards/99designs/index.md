@@ -11,7 +11,7 @@
 - Partner program: yes
 - Prominence: #5,858 globally, tier Large
 - Tags: Creative and media, Freelance marketplace, Partner program
-- Review: Reviewed 2026-11-06. Checked against the board's own site.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

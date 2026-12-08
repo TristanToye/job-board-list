@@ -44,11 +44,11 @@
  "connections": [],
  "review": {
   "board_id": "praca-pl",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "languages;api_status;partner_program;parent",
-  "note": "Homepage, services, employer and widget pages read; ad prices and Warsaw seat stated, no API or language switcher.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "HTTP 403 Cloudflare challenge page in the browser reader; not retried.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

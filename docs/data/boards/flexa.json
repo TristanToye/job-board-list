@@ -22,7 +22,7 @@
  "ingest_methods": [
   "ATS integration"
  ],
- "notes": "Pricing page describes integration of candidate profiles with applicant tracking systems and lists ATS logos. Employer pricing, language options and headquarters are not stated on the pages read. The /about page returned 404. Employer brand and job discovery site. Terms name Flexa Ltd as operator. No parent company, pricing or API page was stated on the pages checked.",
+ "notes": "Pricing page describes integration of candidate profiles with applicant tracking systems and lists ATS logos. Employer pricing, language options and headquarters are not stated on the pages read. The /about page returned 404. Employer brand and job discovery site. Terms name Flexa Ltd as operator. No parent company, pricing or API page was stated on the pages checked. The employer page states an integration between Flexa profiles and applicant tracking systems. No API or partner program was found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/flexa/",
  "indexable": true,
@@ -41,10 +41,10 @@
  "connections": [],
  "review": {
   "board_id": "flexa",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "parent;languages;business_model;api_status;partner_program;ingest_methods",
-  "note": "Terms name Flexa Ltd, registered in England and Wales; no parent, pricing, language switch or developer page found.",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Employer page states ATS integration; no API docs or partner program found.",
   "method": "browser"
  },
  "owners": [],
@@ -72,6 +72,14 @@
    "title": "Terms and conditions",
    "accessed": "2026-11-09",
    "quote": "is run and maintained by Flexa Ltd (Flexa), a company registered in England and Wales",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://flexa.careers/for-employers",
+   "title": "For employers",
+   "accessed": "2026-12-08",
+   "quote": "Seamlessly integrate your Flexa profile with your ATS and consolidate your applications",
    "quote_check": "ok"
   }
  ]

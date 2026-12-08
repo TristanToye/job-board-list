@@ -11,7 +11,7 @@ Japan Dev is a niche job board based in Japan, focused on tech. It was founded i
 - Partner program: unknown
 - Prominence: #261,888 globally, tier Small
 - Tags: ATS integration, Free to post, Job board, Technology
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, owner, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

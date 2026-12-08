@@ -11,7 +11,7 @@ AgCareers is a job board based in Canada, focused on agriculture. It was founded
 - Partner program: yes
 - Prominence: #224,664 globally, tier Small
 - Tags: Agriculture and food, Job board, Partner program, Pay per post
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: owner.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

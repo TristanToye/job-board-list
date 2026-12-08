@@ -7,14 +7,16 @@ VONQ is a programmatic job advertising platform, focused on talent attraction an
 - Founded: not recorded
 - Owner: not recorded
 - Languages: English
-- API status: API status unknown
+- API status: Partner-only API
 - Partner program: yes
 - Prominence: #495,606 globally, tier Small
-- Tags: ATS integration, Job distribution, Partner program, Subscription
-- Review: Reviewed 2026-11-12. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages.
+- Tags: Partner-only API, ATS integration, Job distribution, Partner program, Subscription
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
+
+**Does VONQ have an API?** According to this directory, VONQ restricts programmatic access to approved partners. Documentation: https://www.vonq.com/vonq-hapi-partner-support/.
 
 **Which languages does VONQ support?** This directory records VONQ as supporting English.
 
@@ -31,6 +33,8 @@ VONQ is a programmatic job advertising platform, focused on talent attraction an
 - [EQO HAPI](https://www.vonq.com/eqo-hapi/) (Partner program, checked 2026-11-12): "Join EQO HAPI ecosystem"
 - [Homepage](https://www.vonq.com) (How jobs get in, checked 2026-11-12): "natively embedded in 100+ ATSs"
 - [EQO HAPI](https://www.vonq.com/eqo-hapi/) (Note, checked 2026-11-12): "giving customers access to 5.000+ job boards and media channels."
+- [HAPI partner support](https://www.vonq.com/vonq-hapi-partner-support/) (API access, checked 2026-12-08): "As recruitment experts with real experience, we understand what our VONQ Hiring API (HAPI), partners are stepping into."
+- [HAPI partner support](https://www.vonq.com/vonq-hapi-partner-support/) (Partner program, checked 2026-12-08): "As recruitment experts with real experience, we understand what our VONQ Hiring API (HAPI), partners are stepping into."
 
 Canonical page: https://jobboardlist.com/boards/vonq/
-Last updated: 2026-11-12
+Last updated: 2026-12-08

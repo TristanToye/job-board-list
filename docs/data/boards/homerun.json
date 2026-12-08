@@ -22,7 +22,7 @@
  "partner_program": "yes",
  "partner_url": "https://www.homerun.co/partner-program",
  "ingest_methods": [],
- "notes": "Site says: \"Enhance your Homerun experience with a wide variety of add-ons and integrations.\" Site says: \"The Homerun Partnership Program is designed to create mutually beneficial relationships with Partners\" Homepage states a starting price per month. Partner program offers reseller and referral partnerships. Integrations page lists job board integrations such as Indeed and LinkedIn.",
+ "notes": "Site says: \"Enhance your Homerun experience with a wide variety of add-ons and integrations.\" Site says: \"The Homerun Partnership Program is designed to create mutually beneficial relationships with Partners\" Homepage states a starting price per month. Partner program offers reseller and referral partnerships. Integrations page lists job board integrations such as Indeed and LinkedIn. The partnership page describes referral and reseller partner programs. The homepage, partner and integrations pages state no API docs or public developer access.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/homerun/",
  "indexable": true,
@@ -61,10 +61,10 @@
  ],
  "review": {
   "board_id": "homerun",
-  "reviewed": "2026-11-26",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;api_status;parent;ingest_methods",
-  "note": "Homepage, partner program and integrations pages read; pricing and partner program confirmed.",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partner page states a partner program; homepage, partner and integrations pages state no API docs or public developer access.",
   "method": "browser"
  },
  "owners": [],

@@ -44,11 +44,11 @@
  "connections": [],
  "review": {
   "board_id": "almalaurea",
-  "reviewed": "2026-11-06",
-  "outcome": "verified",
-  "fields_not_found": "",
-  "note": "Founding year from the English homepage via the fetch tool. The headless reader returned a bot-check block (Azure WAF) on the same page, so the quotes could not be checked against raw reader text; they come from the fetch output. primary_la",
-  "method": "fetch"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Homepage and employer job-posting page read, HTTP 200; they describe a request form for posting, with no API or feed.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

@@ -15,8 +15,20 @@
       "partner_url": "https://www.cornerstoneondemand.com/partners/",
       "notes": "The Extend integrations page says APIs are available, but no page says how to obtain API access. The partner page links to a partner application form.",
       "sources": [
-        {"field": "partner_program", "url": "https://www.cornerstoneondemand.com/partners/", "title": "Cornerstone partners", "quote": "Cornerstone Technology Partners are a global marketplace of leading application and technology software companies that design, build, connect, and deploy solution extensions."},
-        {"field": "partner_program", "url": "https://www.cornerstoneondemand.com/partners/apply/", "title": "Partner application", "quote": "Complete the form below to start the partnership process."}
+        {
+          "field": "partner_program",
+          "url": "https://www.cornerstoneondemand.com/partners/",
+          "title": "Cornerstone partners",
+          "quote": "Cornerstone Technology Partners are a global marketplace of leading application and technology software companies that design, build, connect, and deploy solution extensions.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.cornerstoneondemand.com/partners/apply/",
+          "title": "Partner application",
+          "quote": "Complete the form below to start the partnership process.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -39,8 +51,20 @@
       "partner_url": "https://jobtrain.co.uk/home/our-partners/",
       "notes": "Partner page says integration requests go to the partner team. No public API documentation was found.",
       "sources": [
-        {"field": "api_status", "url": "https://jobtrain.co.uk/home/our-partners/", "title": "Our partners", "quote": "Interested in integrating into our software? Contact us and a member of our partner team will be in touch."},
-        {"field": "partner_program", "url": "https://jobtrain.co.uk/home/our-partners/", "title": "Our partners", "quote": "Interested in offering your services to our customers? Get in touch and a member of our partner team will be in touch."}
+        {
+          "field": "api_status",
+          "url": "https://jobtrain.co.uk/home/our-partners/",
+          "title": "Our partners",
+          "quote": "Interested in integrating into our software? Contact us and a member of our partner team will be in touch.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://jobtrain.co.uk/home/our-partners/",
+          "title": "Our partners",
+          "quote": "Interested in offering your services to our customers? Get in touch and a member of our partner team will be in touch.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -50,7 +74,13 @@
       "partner_url": "https://www.oleeo.com/partner/",
       "notes": "Partner pages describe a partner program reached through contact routes. No API or feed access is described.",
       "sources": [
-        {"field": "partner_program", "url": "https://www.oleeo.com/partner/", "title": "Partner with Oleeo", "quote": "Are you ready to become an Oleeo partner and join a network defined by innovation, technology and values?"}
+        {
+          "field": "partner_program",
+          "url": "https://www.oleeo.com/partner/",
+          "title": "Partner with Oleeo",
+          "quote": "Are you ready to become an Oleeo partner and join a network defined by innovation, technology and values?",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -68,27 +98,130 @@
     {
       "name": "hireDiverse",
       "url": "https://www.hirediverse.ca",
-      "partner_program": "yes",
-      "partner_url": "https://hirediverse.ca/partners",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Partners page describes a free community partner network. The pricing table lists an automated job feed from the employer's site, but no sentence states how to get it, so no ingest method is recorded.",
-      "sources": [
-        {"field": "partner_program", "url": "https://hirediverse.ca/partners", "title": "Community partners", "quote": "Join the free hireDiverse Community Partner Network and receive the Inclusive Hiring List Weekly."}
-      ]
+      "sources": []
     }
   ],
   "reviews": [
-    {"name": "The Adecco Group", "url": "https://www.adecco.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and employers pages state no API, partner or job feed access."},
-    {"name": "Cornerstone OnDemand", "url": "https://www.cornerstoneondemand.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Extend page mentions APIs but no page states how to obtain access; partner application is confirmed."},
-    {"name": "Computrabajo", "url": "https://www.computrabajo.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and legal links state no API, partner or feed access."},
-    {"name": "Teach Away", "url": "https://www.teachaway.com/teach-in-dubai-uae", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and recruitment pages state no API or partner access route."},
-    {"name": "Jobtrain", "url": "https://jobtrain.co.uk", "outcome": "partially-verified", "fields_not_found": ["ingest_methods"], "method": "browser", "note": "Partner page states integration is requested through the partner team; no job ingest method is stated."},
-    {"name": "Tecnoempleo", "url": "https://www.tecnoempleo.com/", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "HTTP 403 Cloudflare security challenge in the browser reader, which reported blocked."},
-    {"name": "Oleeo", "url": "https://www.oleeo.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner pages confirm a partner program; no API or feed access is described."},
-    {"name": "StudentJob ES", "url": "https://www.studentjob.es/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, employer FAQ and posting pages state no API, partner or feed access."},
-    {"name": "Vieclam.net", "url": "https://vieclam.net/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage text states no API, partner or feed access."},
-    {"name": "hireDiverse", "url": "https://www.hirediverse.ca", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partners page confirms a community network; pricing lists an automated job feed but no sentence states how to get access."}
+    {
+      "name": "The Adecco Group",
+      "url": "https://www.adecco.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and employers pages state no API, partner or job feed access."
+    },
+    {
+      "name": "Cornerstone OnDemand",
+      "url": "https://www.cornerstoneondemand.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Extend page mentions APIs but no page states how to obtain access; partner application is confirmed."
+    },
+    {
+      "name": "Computrabajo",
+      "url": "https://www.computrabajo.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and legal links state no API, partner or feed access."
+    },
+    {
+      "name": "Teach Away",
+      "url": "https://www.teachaway.com/teach-in-dubai-uae",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage and recruitment pages state no API or partner access route."
+    },
+    {
+      "name": "Jobtrain",
+      "url": "https://jobtrain.co.uk",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner page states integration is requested through the partner team; no job ingest method is stated."
+    },
+    {
+      "name": "Tecnoempleo",
+      "url": "https://www.tecnoempleo.com/",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "HTTP 403 Cloudflare security challenge in the browser reader, which reported blocked."
+    },
+    {
+      "name": "Oleeo",
+      "url": "https://www.oleeo.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner pages confirm a partner program; no API or feed access is described."
+    },
+    {
+      "name": "StudentJob ES",
+      "url": "https://www.studentjob.es/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage, employer FAQ and posting pages state no API, partner or feed access."
+    },
+    {
+      "name": "Vieclam.net",
+      "url": "https://vieclam.net/",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage text states no API, partner or feed access."
+    },
+    {
+      "name": "hireDiverse",
+      "url": "https://www.hirediverse.ca",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partners page confirms a community network; pricing lists an automated job feed but no sentence states how to get access."
+    }
   ],
   "blocked": [
-    {"name": "Tecnoempleo", "url": "https://www.tecnoempleo.com/", "reason": "HTTP 403 Cloudflare challenge in browser reader, blocked flag true"}
+    {
+      "name": "Tecnoempleo",
+      "url": "https://www.tecnoempleo.com/",
+      "reason": "HTTP 403 Cloudflare challenge in browser reader, blocked flag true"
+    }
   ]
 }

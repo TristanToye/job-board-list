@@ -17,14 +17,14 @@
  "segment": "",
  "parent": "",
  "business_model": "pay per click",
- "api_status": "unknown",
+ "api_status": "public-key",
  "api_docs_url": "https://www.talroo.com/publisher/developers",
  "partner_program": "yes",
  "partner_url": "https://www.talroo.com/channel-partners",
  "ingest_methods": [
   "ATS integration"
  ],
- "notes": "Pricing page says employers pay per click against a monthly budget. Homepage says jobs sync from the applicant tracking system. Developers page describes a customizable job API and XML feeds; access process and keys are not stated. Headquarters country and parent not stated. Site says: \"promotes them to job seekers across Jobs2Careers, ReadySetHire, EssentialWorkerJobs, and other channels outside the big job boards.\"",
+ "notes": "Pricing page says employers pay per click against a monthly budget. Homepage says jobs sync from the applicant tracking system. Developers page describes a customizable job API and XML feeds; access process and keys are not stated. Headquarters country and parent not stated. Site says: \"promotes them to job seekers across Jobs2Careers, ReadySetHire, EssentialWorkerJobs, and other channels outside the big job boards.\" The publisher page invites publishers to join, and the developer page describes a public job search API with publisher credentials from a Feed Manager. Signup is through the publisher page. The Search API reference lists a Publisher ID and password as parameters.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/talroo/",
  "indexable": true,
@@ -37,6 +37,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-self-serve",
   "ats-integration",
   "job-distribution",
   "partner-program",
@@ -64,11 +65,11 @@
  ],
  "review": {
   "board_id": "talroo",
-  "reviewed": "2026-11-12",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;api_status",
-  "note": "Pricing, partner, developer and about pages read; headquarters, parent, languages and API key process not stated.",
-  "method": "mixed"
+  "fields_not_found": "ingest_methods",
+  "note": "Publisher, developer and channel partner pages and the Search API reference read; the Search API uses publisher credentials from a Feed Manager.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -119,6 +120,14 @@
    "title": "Talroo: Reinventing Job Advertising for Frontline Workers",
    "accessed": "2026-11-12",
    "quote": "promotes them to job seekers across Jobs2Careers, ReadySetHire, EssentialWorkerJobs, and other channels outside the big job boards.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://www.talroo.com/publisher",
+   "title": "Publisher program",
+   "accessed": "2026-12-08",
+   "quote": "Join thousands of publishers and earn more with your digital properties.",
    "quote_check": "ok"
   }
  ]

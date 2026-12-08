@@ -18,14 +18,14 @@
  "segment": "",
  "parent": "isolved",
  "business_model": "",
- "api_status": "unknown",
+ "api_status": "on-request",
  "api_docs_url": "",
  "partner_program": "yes",
  "partner_url": "https://www.applicantpro.com/partner-with-applicantpro",
  "ingest_methods": [
   "push to job boards: 4,000+ job boards"
  ],
- "notes": "Site says: \"isolved Talent Acquisition, formerly ApplicantPro has a new look.\" Site says: \"Powerful job board integrations to attract a larger pool of qualified job seekers\" Site now presents the product as isolved Talent Acquisition. Pricing page shows plans and a price quote form, with no published amounts. Languages and API were not stated on the pages read.",
+ "notes": "Site says: \"isolved Talent Acquisition, formerly ApplicantPro has a new look.\" Site says: \"Powerful job board integrations to attract a larger pool of qualified job seekers\" Site now presents the product as isolved Talent Acquisition. Pricing page shows plans and a price quote form, with no published amounts. Languages and API were not stated on the pages read. Integrations are requested through a contact form on the integration partner page.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/applicantpro/",
  "indexable": true,
@@ -38,6 +38,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-on-request",
   "ats",
   "partner-program"
  ],
@@ -54,11 +55,11 @@
  ],
  "review": {
   "board_id": "applicantpro",
-  "reviewed": "2026-11-23",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;business_model;api_status",
-  "note": "Homepage, about, pricing and partner pages read; pricing shows quote-only plans and no API page was linked.",
-  "method": "mixed"
+  "fields_not_found": "ingest_methods",
+  "note": "Integration and partner pages state a contact form route; no API documentation found.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -117,6 +118,14 @@
    "title": "Homepage",
    "accessed": "2026-11-23",
    "quote": "Post your jobs and push to 4,000+ job boards.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://www.applicantpro.com/partner-integrate",
+   "title": "Integrate with isolved Talent Acquisition",
+   "accessed": "2026-12-08",
+   "quote": "Fill out our quick form below and we'll be in touch very soon.",
    "quote_check": "ok"
   }
  ]

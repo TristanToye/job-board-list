@@ -11,7 +11,7 @@ meinestadt.de is a job board based in Germany.
 - Partner program: unknown
 - Prominence: #14,459 globally, tier Established
 - Tags: Job board, Pay per post
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: founding year.
+- Review: Reviewed 2026-12-08. Could not verify: the site could not be reached. Browser reader timed out after 30 seconds on two attempts; no page could be read.
 - Data status: partly verified against its own site
 
 ## Quick answers

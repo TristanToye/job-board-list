@@ -42,8 +42,8 @@
   "board_id": "visier",
   "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;business_model;api_status",
-  "note": "Home, company, contact, partners and developer pages read with HTTP 200; founding year and partner program confirmed, no parent or country stated, developer trial does not state key process.",
+  "fields_not_found": "partner_program;ingest_methods",
+  "note": "Developer resources and sandbox trial pages read; production API access terms not stated.",
   "method": "browser"
  },
  "owners": [],

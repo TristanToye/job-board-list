@@ -11,7 +11,7 @@ Recruit Group is a staffing agency based in Japan, focused on HR and staffing se
 - Partner program: unknown
 - Prominence: Not comparable
 - Tags: Pay per click, Staffing agency
-- Review: Reviewed 2026-11-06. Checked against the board's own site.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

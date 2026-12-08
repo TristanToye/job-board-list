@@ -11,7 +11,7 @@ Infor Talent Science is an applicant tracking system, focused on talent manageme
 - Partner program: yes
 - Prominence: #9,142 globally, tier Large
 - Tags: Applicant tracking system, Partner program
-- Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: headquarters, languages, pricing and business model, API access, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access.
 - Data status: partly verified against its own site
 
 ## Quick answers

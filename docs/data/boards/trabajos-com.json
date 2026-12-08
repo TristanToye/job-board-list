@@ -23,8 +23,10 @@
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
- "ingest_methods": [],
- "notes": "Spanish job board. Homepage states it is a brand of Hispavista. No language switcher, headquarters, API or ingest method stated on pages read. Employer prices not shown. Legal notice names HispaVista, S.L. as operator in San Sebastián, Spain. Employer page describes free single postings, packs and a flat-rate unlimited plan; no prices shown in the text read. No language switcher seen.",
+ "ingest_methods": [
+  "manual posting"
+ ],
+ "notes": "Spanish job board. Homepage states it is a brand of Hispavista. No language switcher, headquarters, API or ingest method stated on pages read. Employer prices not shown. Legal notice names HispaVista, S.L. as operator in San Sebastián, Spain. Employer page describes free single postings, packs and a flat-rate unlimited plan; no prices shown in the text read. No language switcher seen. Employer services page lists a free single posting and paid packs. It mentions no API or feed.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/trabajos-com/",
  "indexable": true,
@@ -44,11 +46,11 @@
  "connections": [],
  "review": {
   "board_id": "trabajos-com",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "languages;partner_program;ingest_methods",
-  "note": "Operator, parent and employer posting model stated; no language switcher or partner program found.",
-  "method": "mixed"
+  "fields_not_found": "api_status;partner_program",
+  "note": "Homepage, employer page and services page read, HTTP 200; manual posting confirmed, no API or feed.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -107,6 +109,14 @@
    "title": "Homepage footer",
    "accessed": "2026-11-09",
    "quote": "Ayuda Aviso legal Condiciones de uso Política de cookies Política de privacidad",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://www.trabajos.com/empresas/servicios/",
+   "title": "Employer services",
+   "accessed": "2026-12-08",
+   "quote": "Publica GRATIS tus ofertas de empleo.",
    "quote_check": "ok"
   }
  ]

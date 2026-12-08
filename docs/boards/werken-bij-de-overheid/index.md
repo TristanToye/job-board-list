@@ -11,7 +11,7 @@ Werken bij de Overheid is a government job site.
 - Partner program: unknown
 - Prominence: #413,520 globally, tier Small
 - Tags: Government operated, Public employment service, Job board, Pay per post, Public sector
-- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: headquarters, founding year, API access, partner program, how jobs get in.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

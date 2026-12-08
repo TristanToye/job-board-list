@@ -43,11 +43,11 @@
  "connections": [],
  "review": {
   "board_id": "taskrabbit",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;parent;business_model;ingest_methods",
-  "note": "Retailer partner page states partnerships; homepage shows customer prices only and no employer posting terms.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "Homepage loaded; the partner page /blog/partner-lp returned HTTP 403 in the browser reader, marked blocked.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

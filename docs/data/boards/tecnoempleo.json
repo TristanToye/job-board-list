@@ -44,11 +44,11 @@
  "connections": [],
  "review": {
   "board_id": "tecnoempleo",
-  "reviewed": "2026-11-06",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;founded;api_status;partner_program",
-  "note": "Parent and languages found. Founding year not stated (footer shows only a copyright range). API, partner and contact pages are behind a Cloudflare challenge; browser reader blocked.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "HTTP 403 Cloudflare security challenge in the browser reader, which reported blocked.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

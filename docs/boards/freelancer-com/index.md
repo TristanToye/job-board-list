@@ -11,7 +11,7 @@ Freelancer.com is a freelance marketplace based in Australia, focused on general
 - Partner program: unknown
 - Prominence: #3,578 globally, tier Large
 - Tags: Free to post, Freelance marketplace, General
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: founding year, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access.
 - Data status: partly verified against its own site
 
 ## Quick answers

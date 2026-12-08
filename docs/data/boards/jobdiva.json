@@ -17,7 +17,7 @@
  "segment": "",
  "parent": "",
  "business_model": "",
- "api_status": "unknown",
+ "api_status": "partner-only",
  "api_docs_url": "",
  "partner_program": "yes",
  "partner_url": "https://www.jobdiva.com/recruiting-software-third-party-integrations",
@@ -25,7 +25,7 @@
   "job board posting",
   "multiposting"
  ],
- "notes": "Site says: \"Development teams looking to extend functionality even further can use our comprehensive open API suite to explore endless possibilities.\" Site says: \"Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system.\" Site says: \"JobDiva’s recruiting software integrates seamlessly with your critical tools and services.\"",
+ "notes": "Site says: \"Development teams looking to extend functionality even further can use our comprehensive open API suite to explore endless possibilities.\" Site says: \"Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system.\" Site says: \"JobDiva’s recruiting software integrates seamlessly with your critical tools and services.\" The integrations page says approved partners get a sandbox to build and test integrations. The public API documentation was not read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/jobdiva/",
  "indexable": true,
@@ -38,6 +38,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-partner-only",
   "ats",
   "partner-program"
  ],
@@ -79,7 +80,14 @@
    "quote": "Serving the call center community since 1998, Call Center Jobs links employers with job seekers throughout the US."
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "jobdiva",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "ingest_methods",
+  "note": "Integrations page states partner-only sandbox access; public API documentation was not read.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -136,6 +144,14 @@
    "url": "https://www.jobdiva.com/recruiting-software-third-party-integrations",
    "title": "Recruiting Software Third Party Integrations",
    "accessed": "2026-11-23",
+   "quote": "Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://www.jobdiva.com/recruiting-software-third-party-integrations",
+   "title": "Recruiting Software Third Party Integrations",
+   "accessed": "2026-12-08",
    "quote": "Approved partners are granted access to a sandbox environment to experiment, develop, and test integrations directly within our system.",
    "quote_check": "ok"
   }

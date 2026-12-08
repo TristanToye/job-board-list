@@ -47,9 +47,9 @@
  "review": {
   "board_id": "sistema-nacional-de-emprego-sine",
   "reviewed": "2026-12-08",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program;ingest_methods",
-  "note": "Service page returned HTTP 200 and states the language and service description only; the linked employer portal returned HTTP 502 and was blocked.",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Service page returned HTTP 200 and the linked open data page mentions no API or feed.",
   "method": "browser"
  },
  "owners": [],

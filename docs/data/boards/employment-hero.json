@@ -20,7 +20,7 @@
  "partner_program": "yes",
  "partner_url": "https://employmenthero.com/partner-network/",
  "ingest_methods": [],
- "notes": "According to its owner's page: \"their remaining stake in Employment Hero, which they had invested in some years earlier.\" Official site identified by its company name 'Employment Hero Pty Ltd' on the homepage. The homepage does not mention SEEK, the owner named in the input. Pricing page shows plans in AUD and a minimum of 10 users. No language switcher, parent or headquarters statement found on the site.",
+ "notes": "According to its owner's page: \"their remaining stake in Employment Hero, which they had invested in some years earlier.\" Official site identified by its company name 'Employment Hero Pty Ltd' on the homepage. The homepage does not mention SEEK, the owner named in the input. Pricing page shows plans in AUD and a minimum of 10 users. No language switcher, parent or headquarters statement found on the site. Partner network offers referral, certified and strategic partner routes. The integrations page does not state how API access is obtained.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/employment-hero/",
  "indexable": true,
@@ -40,11 +40,11 @@
  "connections": [],
  "review": {
   "board_id": "employment-hero",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;api_status;ingest_methods",
-  "note": "Homepage, pricing and partner pages read; no parent, headquarters, language options or API statement found, and SEEK is not named on the site.",
-  "method": "fetch"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Homepage, partner network and integrations pages read; no API access route or ingest method stated.",
+  "method": "browser"
  },
  "owners": [
   {

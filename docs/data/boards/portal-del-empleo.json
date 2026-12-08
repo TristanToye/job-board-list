@@ -48,10 +48,10 @@
  "review": {
   "board_id": "portal-del-empleo",
   "reviewed": "2026-12-08",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;api_status;partner_program;ingest_methods",
-  "note": "Homepage, free vacancy page and about page were read; they confirm the SNE as operator and free posting, but state no API, partner program or ingest method.",
-  "method": "mixed"
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Homepage, free vacancy posting page and other-platforms page state no API, developer or feed access.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

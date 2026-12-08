@@ -11,7 +11,7 @@ Prospects is a niche job board based in the United Kingdom, focused on graduates
 - Partner program: unknown
 - Prominence: #11,371 globally, tier Established
 - Tags: Graduates and students, Job board, Pay per post
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: how jobs get in.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

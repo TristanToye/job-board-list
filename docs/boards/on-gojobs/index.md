@@ -11,6 +11,7 @@ Ontario Public Service Careers is a government job site based in Canada, focused
 - Partner program: unknown
 - Prominence: Not comparable
 - Tags: Government operated, Public employment service, Job board, Publicly funded, Public sector
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. Browser reader returned a bot challenge page with blocked set to true, so the site was not retried.
 - Data status: partly verified against its own site
 
 ## Quick answers

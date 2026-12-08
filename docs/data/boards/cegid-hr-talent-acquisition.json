@@ -24,7 +24,7 @@
  "ingest_methods": [
   "job board posting"
  ],
- "notes": "",
+ "notes": "Partner pages cover integration, ISV, reseller and technology partners. No public API access route is stated.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/cegid-hr-talent-acquisition/",
  "indexable": true,
@@ -69,7 +69,14 @@
    "quote": "Broadbean A global leader in job distribution and recruitment advertising, we connect you with 5000+ job boards and 120 ATS."
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "cegid-hr-talent-acquisition",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partner pages read; the product and partner pages state no API access route or ingest method.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -95,6 +102,14 @@
    "title": "Integration partners | Cegid",
    "accessed": "2026-11-23",
    "quote": "our integration partners, certified and recognised for their expertise",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.cegid.com/global/become-a-cegid-partner/",
+   "title": "Become a Cegid Partner",
+   "accessed": "2026-12-08",
+   "quote": "Are you ready to become a Cegid partner?",
    "quote_check": "ok"
   }
  ]

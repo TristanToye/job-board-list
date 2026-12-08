@@ -11,7 +11,7 @@ SeekOut is an HR technology vendor based in the United States, focused on talent
 - Partner program: yes
 - Prominence: #172,312 globally, tier Small
 - Tags: HR and recruiting technology, Partner program, Subscription
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: owner, languages, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

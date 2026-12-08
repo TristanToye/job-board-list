@@ -45,11 +45,11 @@
  "connections": [],
  "review": {
   "board_id": "governmentjobs-com",
-  "reviewed": "2026-11-06",
-  "outcome": "verified",
-  "fields_not_found": "",
-  "note": "/employers returned 404 (the browser reader flagged it blocked because of the status, but the page was a 404, not a challenge). Pricing verified from the Advertise page on employer.governmentjobs.com, which the homepage links to.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Homepage and employer page were read; neither states an API, partner program or job feed.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

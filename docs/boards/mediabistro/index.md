@@ -11,7 +11,7 @@ Mediabistro is a job board. It was founded in 1999.
 - Partner program: unknown
 - Prominence: #7,599 globally, tier Large
 - Tags: ATS integration, Job board, Subscription
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters, languages, API access, partner program.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

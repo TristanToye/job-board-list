@@ -11,6 +11,7 @@ Firefish is an applicant tracking system, focused on UK recruitment agency CRM.
 - Partner program: yes
 - Prominence: #313,281 globally, tier Small
 - Tags: Applicant tracking system, Partner program, Subscription
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -25,6 +26,7 @@ Firefish is an applicant tracking system, focused on UK recruitment agency CRM.
 - [Firefish pricing](https://www.firefishsoftware.com/pricing) (Business model and pricing, checked 2026-11-23): "Add-On Modules (from £150 per module)"
 - [Firefish integrations](https://www.firefishsoftware.com/product/integrations) (Partner program, checked 2026-11-23): "The Firefish recruitment CRM integrates with Certified Partners to help you streamline your recruitment activities."
 - [Firefish integrations](https://www.firefishsoftware.com/product/integrations) (Note, checked 2026-11-23): "If you can’t find the integration you’re looking for, we also offer an open API."
+- [Integration partner page](https://www.firefishsoftware.com/integration/partner-with-us) (Partner program, checked 2026-12-08): "Grow your user base and become a Firefish Integration Partner"
 
 Canonical page: https://jobboardlist.com/boards/firefish/
-Last updated: 2026-11-23
+Last updated: 2026-12-08

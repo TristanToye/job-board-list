@@ -49,9 +49,9 @@
  "review": {
   "board_id": "myfuturejobs",
   "reviewed": "2026-12-08",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;founded;api_status;partner_program;ingest_methods",
-  "note": "About Us page states PERKESO runs the portal and employers can advertise for free; no head office, API, partner or ingest statement was found on the pages read.",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "Employer page returned HTTP 503 in fetch and in the browser reader; homepage (HTTP 200) states no API.",
   "method": "browser"
  },
  "owners": [],

@@ -11,7 +11,7 @@ Textkernel is a labour market information source, focused on real-time private a
 - Partner program: yes
 - Prominence: #316,521 globally, tier Small
 - Tags: Labour market information, Partner program, Trades and labour
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters, pricing and business model, API access, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

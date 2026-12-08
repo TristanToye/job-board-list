@@ -11,7 +11,7 @@ Praca.pl is a job board based in Poland.
 - Partner program: unknown
 - Prominence: #77,860 globally, tier Established
 - Tags: General, Job board, Pay per post
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: languages, API access, partner program, owner.
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 Cloudflare challenge page in the browser reader; not retried.
 - Data status: partly verified against its own site
 
 ## Quick answers

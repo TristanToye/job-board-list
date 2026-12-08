@@ -19,14 +19,14 @@
  "segment": "",
  "parent": "",
  "business_model": "",
- "api_status": "unknown",
+ "api_status": "on-request",
  "api_docs_url": "",
  "partner_program": "yes",
  "partner_url": "https://jobtrain.co.uk/home/our-partners/",
  "ingest_methods": [
   "ATS integration with NHS Jobs"
  ],
- "notes": "Homepage footer lists offices in Altrincham and Glasgow, UK. Headquarters, parent, languages, API and employer pricing were not stated on the pages read. The FAQ answers are collapsed in the page text and were not readable.",
+ "notes": "Homepage footer lists offices in Altrincham and Glasgow, UK. Headquarters, parent, languages, API and employer pricing were not stated on the pages read. The FAQ answers are collapsed in the page text and were not readable. Partner page says integration requests go to the partner team. No public API documentation was found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/jobtrain/",
  "indexable": true,
@@ -39,6 +39,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-on-request",
   "ats",
   "ats-integration",
   "partner-program"
@@ -46,11 +47,11 @@
  "connections": [],
  "review": {
   "board_id": "jobtrain",
-  "reviewed": "2026-11-23",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;business_model;api_status",
-  "note": "Homepage and partner pages read; FAQ answers collapsed and no pricing or API statement found.",
-  "method": "mixed"
+  "fields_not_found": "ingest_methods",
+  "note": "Partner page states integration is requested through the partner team; no job ingest method is stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -77,6 +78,14 @@
    "title": "Job Board Marketplace",
    "accessed": "2026-11-23",
    "quote": "Our ATS platform also directly links and integrates with NHS Jobs.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://jobtrain.co.uk/home/our-partners/",
+   "title": "Our partners",
+   "accessed": "2026-12-08",
+   "quote": "Interested in integrating into our software? Contact us and a member of our partner team will be in touch.",
    "quote_check": "ok"
   }
  ]

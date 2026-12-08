@@ -22,7 +22,7 @@
  "partner_program": "yes",
  "partner_url": "https://www.cornerstoneondemand.com/platform/extend-integrations/",
  "ingest_methods": [],
- "notes": "Site says: \"Utilize prebuilt integrations, connectors, and APIs to unify systems and streamline workflows.\" Contact page lists Santa Monica, CA 90404 as worldwide corporate headquarters. Language menu codes br, de, es, fr, it, jp, kr and mx are mapped to pt, de, es, fr, it, ja, ko and es. Extend page mentions APIs but states no access route.",
+ "notes": "Site says: \"Utilize prebuilt integrations, connectors, and APIs to unify systems and streamline workflows.\" Contact page lists Santa Monica, CA 90404 as worldwide corporate headquarters. Language menu codes br, de, es, fr, it, jp, kr and mx are mapped to pt, de, es, fr, it, ja, ko and es. Extend page mentions APIs but states no access route. The Extend integrations page says APIs are available, but no page says how to obtain API access. The partner page links to a partner application form.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/cornerstone-ondemand/",
  "indexable": true,
@@ -41,10 +41,10 @@
  "connections": [],
  "review": {
   "board_id": "cornerstone-ondemand",
-  "reviewed": "2026-11-26",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "business_model;api_status;parent;ingest_methods",
-  "note": "Home, about, partners, contact and extend pages read; contact page gives headquarters and the language menu lists the other languages.",
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Extend page mentions APIs but no page states how to obtain access; partner application is confirmed.",
   "method": "browser"
  },
  "owners": [],
@@ -88,6 +88,14 @@
    "title": "Partner ecosystem",
    "accessed": "2026-11-26",
    "quote": "Cornerstone Services Partners is a curated community of global systems integrators and regional experts that help you deploy and optimize your capabilities.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.cornerstoneondemand.com/partners/apply/",
+   "title": "Partner application",
+   "accessed": "2026-12-08",
+   "quote": "Complete the form below to start the partnership process.",
    "quote_check": "ok"
   }
  ]

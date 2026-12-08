@@ -14,7 +14,7 @@ Software 63 entries in the directory.
 - [Codeable](https://jobboardlist.com/boards/codeable/): freelance-platform
 - [Lemon.io](https://jobboardlist.com/boards/lemon-io/): freelance-platform
 - [Codility](https://jobboardlist.com/boards/codility/): hr-tech, API key on request
-- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech
+- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech, API key on request
 - [Bizneo HR](https://jobboardlist.com/boards/bizneo-hr/): ats
 - [Kforce](https://jobboardlist.com/boards/kforce/): staffing
 - [Kenjo](https://jobboardlist.com/boards/kenjo/): ats
@@ -45,7 +45,7 @@ Software 63 entries in the directory.
 - [Talentera](https://jobboardlist.com/boards/talentera/): ats
 - [Teamio](https://jobboardlist.com/boards/teamio/): multiposting
 - [Career Team](https://jobboardlist.com/boards/career-team/): hr-tech
-- [Clockwork Recruiting](https://jobboardlist.com/boards/clockwork-recruiting/): ats
+- [Clockwork Recruiting](https://jobboardlist.com/boards/clockwork-recruiting/): ats, API key on request
 - [Engineering.jobs (Belgium)](https://jobboardlist.com/boards/engineering-jobs-belgium/): niche-board
 - [Expr3ss!](https://jobboardlist.com/boards/expr3ss/): ats
 - [Hireline](https://jobboardlist.com/boards/hireline/): board

@@ -24,7 +24,7 @@
 - [LinkedIn](https://jobboardlist.com/boards/linkedin/): social-network+board, Partner-only API
 - [XING Jobs](https://jobboardlist.com/boards/xing/): social-network+board, Partner-only API
 - [Workeer](https://jobboardlist.com/boards/workeer/): board
-- [CuratorSearch](https://jobboardlist.com/boards/curatorsearch/): board
+- [CuratorSearch](https://jobboardlist.com/boards/curatorsearch/): board, Open API (no key)
 - [Jobdigger](https://jobboardlist.com/boards/jobdigger/): feed-aggregator
 - [Techmap](https://jobboardlist.com/boards/techmap/): job-data, Self-serve API key
 

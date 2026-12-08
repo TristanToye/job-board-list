@@ -11,7 +11,7 @@ Gezondheidszorgbanen.nl is a niche job board based in the Netherlands, focused o
 - Partner program: unknown
 - Prominence: #916,915 globally, tier Small
 - Tags: Healthcare, Job board, Pay per post
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: languages, API access, partner program.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

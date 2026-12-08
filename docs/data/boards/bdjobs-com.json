@@ -27,7 +27,7 @@
  "ingest_methods": [
   "manual posting"
  ],
- "notes": "Homepage language menu offers ENG and Bangla. Employers post jobs through the recruiter site. Office list on the about page is not labelled as headquarters; no pricing shown. Fetch returned only the title, so the browser reader was used.",
+ "notes": "Homepage language menu offers ENG and Bangla. Employers post jobs through the recruiter site. Office list on the about page is not labelled as headquarters; no pricing shown. Fetch returned only the title, so the browser reader was used. Employers post jobs through the recruiter portal; no API, feed or partner program page was found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/bdjobs-com/",
  "indexable": true,
@@ -45,11 +45,11 @@
  "connections": [],
  "review": {
   "board_id": "bdjobs-com",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;business_model;api_status;partner_program",
-  "note": "Fetch returned only the title; browser reader confirmed English and Bangla language menu and a Post a Job link.",
-  "method": "mixed"
+  "fields_not_found": "api_status;partner_program",
+  "note": "Homepage, recruiter homepage, recruiter FAQ and service packages read; no API or partner program stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -76,6 +76,14 @@
    "title": "Homepage employer link",
    "accessed": "2026-11-06",
    "quote": "Post a Job",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://recruiter.bdjobs.com/RecruiterAccount/faq",
+   "title": "Recruiter FAQ, job posting",
+   "accessed": "2026-12-08",
+   "quote": "Post jobs and reach the right candidates fast.",
    "quote_check": "ok"
   }
  ]

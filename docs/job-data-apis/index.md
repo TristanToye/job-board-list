@@ -14,7 +14,7 @@
 - [Burning Glass Institute](https://jobboardlist.com/boards/burning-glass-institute/): labour market information source, API status unknown
 - [Textkernel](https://jobboardlist.com/boards/textkernel/): labour market information source, API status unknown
 - [TheirStack](https://jobboardlist.com/boards/theirstack/): job data provider, Self-serve API key
-- [JobsPikr](https://jobboardlist.com/boards/jobspikr/): job data provider, API status unknown
+- [JobsPikr](https://jobboardlist.com/boards/jobspikr/): job data provider, API key on request
 - [Eurostat](https://jobboardlist.com/boards/eurostat/): labour market information source, API status unknown
 - [Japan Institute for Labour Policy and Training](https://jobboardlist.com/boards/japan-institute-for-labour-policy-and-training/): labour market information source, API status unknown
 - [Crustdata](https://jobboardlist.com/boards/crustdata/): job data provider, Self-serve API key
@@ -35,6 +35,8 @@
 - [Remotive](https://jobboardlist.com/boards/remotive/): niche job board, Open API (no key)
 - [Arbeitnow](https://jobboardlist.com/boards/arbeitnow/): niche job board, Open API (no key)
 - [Google for Jobs](https://jobboardlist.com/boards/google-jobs/): search-aggregator, Open API (no key)
+- [aitrainer.work](https://jobboardlist.com/boards/aitrainer-work/): job board, Open API (no key)
+- [CuratorSearch](https://jobboardlist.com/boards/curatorsearch/): job board, Open API (no key)
 - [Jobgether](https://jobboardlist.com/boards/jobgether/): job board, Open API (no key)
 - [Remotli](https://jobboardlist.com/boards/remotli/): job board, Open API (no key)
 - [USAJOBS](https://jobboardlist.com/boards/usajobs/): government job site, Self-serve API key
@@ -42,17 +44,22 @@
 - [Careerjet](https://jobboardlist.com/boards/careerjet/): job aggregator, Self-serve API key
 - [Adzuna](https://jobboardlist.com/boards/adzuna/): job aggregator, Self-serve API key
 - [Happy Monday](https://jobboardlist.com/boards/happy-monday/): job board, Self-serve API key
+- [Torre.ai](https://jobboardlist.com/boards/torre-ai/): job board, Self-serve API key
+- [Talroo](https://jobboardlist.com/boards/talroo/): programmatic job advertising platform, Self-serve API key
 - [Jobsuche (Bundesagentur fur Arbeit)](https://jobboardlist.com/boards/jobsuche-ba/): government job site, Self-serve API key
 - [France Travail](https://jobboardlist.com/boards/francetravail/): government job site, Self-serve API key
 - [The Muse](https://jobboardlist.com/boards/themuse/): board+employer-brand, Self-serve API key
 - [Arbeidsplassen (NAV)](https://jobboardlist.com/boards/nav-arbeidsplassen/): government job site, Self-serve API key
 - [Jooble](https://jobboardlist.com/boards/jooble/): job aggregator, API key on request
 - [JobKorea](https://jobboardlist.com/boards/jobkorea/): job board, API key on request
+- [Vagas.com](https://jobboardlist.com/boards/vagas-com/): job board, API key on request
 - [VDAB](https://jobboardlist.com/boards/vdab/): government job site, API key on request
 - [Työmarkkinatori](https://jobboardlist.com/boards/ty-markkinatori/): government job site, API key on request
 - [freelancermap](https://jobboardlist.com/boards/freelancermap/): freelance marketplace, API key on request
 - [Jobijoba](https://jobboardlist.com/boards/jobijoba/): job aggregator, API key on request
+- [Banco Nacional de Empregos](https://jobboardlist.com/boards/banco-nacional-de-empregos/): job board, API key on request
 - [Cutshort](https://jobboardlist.com/boards/cutshort/): niche job board, API key on request
+- [Zorgwerk](https://jobboardlist.com/boards/zorgwerk/): niche job board, API key on request
 - [Jobilize](https://jobboardlist.com/boards/jobilize/): job board, API key on request
 - [Job Bank](https://jobboardlist.com/boards/jobbank-ca/): government job site, API key on request
 

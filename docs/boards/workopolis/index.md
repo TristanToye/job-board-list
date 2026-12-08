@@ -11,6 +11,7 @@ Workopolis is a job board based in Canada. It was founded in 1999.
 - Partner program: unknown
 - Prominence: #24,826 globally, tier Established
 - Tags: General, Job board
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 in the browser reader, so no page content was read.
 - Data status: secondary sources only
 
 ## Quick answers

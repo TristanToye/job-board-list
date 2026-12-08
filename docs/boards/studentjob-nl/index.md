@@ -11,7 +11,7 @@ StudentJob NL is a niche job board, focused on students.
 - Partner program: unknown
 - Prominence: #318,621 globally, tier Small
 - Tags: Graduates and students, Job board, Pay per post
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, languages, API access, partner program.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers

@@ -49,11 +49,11 @@
  "connections": [],
  "review": {
   "board_id": "duunitori",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "parent;partner_program;api_status",
-  "note": "Employer, company and posting pages state the Helsinki address, language links and listing prices; no parent, partner programme or API mention found on those pages.",
-  "method": "browser"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Homepage and footer have no API, developer or partner text; only a free posting link was found.",
+  "method": "fetch"
  },
  "owners": [],
  "scale": [],

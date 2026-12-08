@@ -34,7 +34,7 @@ Jobs across many occupations and industries. 204 entries in the directory.
 - [JobKorea](https://jobboardlist.com/boards/jobkorea/): board, API key on request
 - [Jobsdb](https://jobboardlist.com/boards/jobsdb/): board, Partner-only API
 - [Jobrapido](https://jobboardlist.com/boards/jobrapido/): aggregator
-- [Vagas.com](https://jobboardlist.com/boards/vagas-com/): board
+- [Vagas.com](https://jobboardlist.com/boards/vagas-com/): board, API key on request
 - [VDAB](https://jobboardlist.com/boards/vdab/): government, API key on request
 - [CV-Library](https://jobboardlist.com/boards/cv-library/): board, Partner-only API
 - [İŞKUR (Türkiye İş Kurumu)](https://jobboardlist.com/boards/i-kur-t-rkiye-i-kurumu/): government

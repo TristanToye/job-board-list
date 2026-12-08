@@ -19,12 +19,12 @@
  "segment": "",
  "parent": "",
  "business_model": "",
- "api_status": "unknown",
+ "api_status": "on-request",
  "api_docs_url": "",
  "partner_program": "yes",
  "partner_url": "https://www.bne.com.br/seja-parceiro",
  "ingest_methods": [],
- "notes": "Employer sign-up is free and plan selection is offered, with no prices shown. Partner page offers BNE job ads for partner sites and an XML feed, with contact at parcerias@bne.com.br. No API found on the pages read. Service is described as Brazil-wide; headquarters not stated. The partner page offers BNE job XML to job sites on request by email. That feed runs from BNE to partner sites, so it is not a posting API. The plans page (/cia/escolha-de-planos) redirects to a login page, which was not used, so no prices are recorded. Footer names BNE - Banco Nacional de Empregos.",
+ "notes": "Employer sign-up is free and plan selection is offered, with no prices shown. Partner page offers BNE job ads for partner sites and an XML feed, with contact at parcerias@bne.com.br. No API found on the pages read. Service is described as Brazil-wide; headquarters not stated. The partner page offers BNE job XML to job sites on request by email. That feed runs from BNE to partner sites, so it is not a posting API. The plans page (/cia/escolha-de-planos) redirects to a login page, which was not used, so no prices are recorded. Footer names BNE - Banco Nacional de Empregos. The partner page says job sites can receive BNE jobs as an XML feed on request by email. The XML feed is outbound to partners, so ingest_methods is not set.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/banco-nacional-de-empregos/",
  "indexable": true,
@@ -37,17 +37,18 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-on-request",
   "job-board",
   "partner-program"
  ],
  "connections": [],
  "review": {
   "board_id": "banco-nacional-de-empregos",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;parent;business_model;ingest_methods",
-  "note": "Partner page read; the plans page redirects to a login page and was not used.",
-  "method": "mixed"
+  "fields_not_found": "ingest_methods",
+  "note": "Partner page states XML job feed on request and a partner channel program; no inbound intake method stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

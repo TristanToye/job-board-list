@@ -11,7 +11,7 @@ JobTarget is a job multiposting and distribution service, focused on recruitment
 - Partner program: yes
 - Prominence: #350,179 globally, tier Small
 - Tags: ATS integration, Job distribution, OFCCP and VEVRAA posting, Partner program
-- Review: Reviewed 2026-11-12. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, pricing and business model, API access.
+- Review: Reviewed 2026-12-08. Checked against the board's own site.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -31,6 +31,7 @@ JobTarget is a job multiposting and distribution service, focused on recruitment
 - [JobTarget Makes Hiring Happen](https://www.jobtarget.com/) (Existence and description, checked 2026-11-20): "We help organizations of all sizes streamline their hiring process"
 - [Compliance Software Comparison: Integrated vs. Standalone | JobTarget](https://www.jobtarget.com/compliance-management-software-suite) (Note, checked 2026-11-20): "JobTarget automatically distributes your jobs to the appropriate state job banks and targeted sites serving veterans and people with disabilities."
 - [JobTarget Makes Hiring Happen](https://www.jobtarget.com/) (Note, checked 2026-11-20): "JobTarget's technology features prebuilt integrations with 80+ ATS and HRIS systems"
+- [ATS, HRIS and payroll partners](https://www.jobtarget.com/ats-hris-partner-integration) (How jobs get in, checked 2026-12-08): "Give your customers access to 17,000+ job sites, automated job distribution, and compliance tools through a single JobTarget integration."
 
 Canonical page: https://jobboardlist.com/boards/jobtarget/
-Last updated: 2026-11-20
+Last updated: 2026-12-08

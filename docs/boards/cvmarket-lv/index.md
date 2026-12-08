@@ -11,7 +11,7 @@ CVMarket.lv is a job board. It was founded in 2004.
 - Partner program: unknown
 - Prominence: #925,343 globally, tier Small
 - Tags: Job board, Pay per post
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: languages, owner, API access, partner program.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

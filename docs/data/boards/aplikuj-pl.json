@@ -27,7 +27,7 @@
   "manual posting",
   "ATS integration"
  ],
- "notes": "Polish job board. The employer page lists single-post prices in zł net per post and a subscription option. It mentions an API heading but no API documentation or access terms were found on the pages read.",
+ "notes": "Polish job board. The employer page lists single-post prices in zł net per post and a subscription option. It mentions an API heading but no API documentation or access terms were found on the pages read. The employer page says it integrates with named recruitment systems. A page heading mentions an API but gives no access route.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/aplikuj-pl/",
  "indexable": true,
@@ -49,10 +49,10 @@
  "connections": [],
  "review": {
   "board_id": "aplikuj-pl",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;partner_program",
-  "note": "Homepage and employer page read; API heading found but no API docs or key terms; no partner program stated.",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Homepage and employer page read, HTTP 200; ATS integration confirmed, API access route not stated.",
   "method": "browser"
  },
  "owners": [],

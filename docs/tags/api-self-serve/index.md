@@ -1,7 +1,8 @@
 # Self-serve API
 
-Provides a documented API with a self-serve key. 44 entries in the directory.
+Provides a documented API with a self-serve key. 48 entries in the directory.
 
+- [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats, Self-serve API key
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
 - [BambooHR](https://jobboardlist.com/boards/bamboohr/): ats, Self-serve API key
 - [HeadHunter (hh.ru)](https://jobboardlist.com/boards/hh-ru/): board, Self-serve API key
@@ -28,10 +29,13 @@ Provides a documented API with a self-serve key. 44 entries in the directory.
 - [Fountain](https://jobboardlist.com/boards/fountain/): ats, Self-serve API key
 - [Taleez](https://jobboardlist.com/boards/taleez/): ats, Self-serve API key
 - [Flatchr](https://jobboardlist.com/boards/flatchr/): ats, Self-serve API key
+- [Crelate](https://jobboardlist.com/boards/crelate/): ats, Self-serve API key
 - [Coresignal](https://jobboardlist.com/boards/coresignal/): job-data, Self-serve API key
 - [Kula](https://jobboardlist.com/boards/kula/): ats, Self-serve API key
 - [Happy Monday](https://jobboardlist.com/boards/happy-monday/): board, Self-serve API key
+- [Torre.ai](https://jobboardlist.com/boards/torre-ai/): board, Self-serve API key
 - [TheirStack](https://jobboardlist.com/boards/theirstack/): job-data, Self-serve API key
+- [Talroo](https://jobboardlist.com/boards/talroo/): programmatic-distribution, Self-serve API key
 - [Jobsuche (Bundesagentur fur Arbeit)](https://jobboardlist.com/boards/jobsuche-ba/): government, Self-serve API key
 - [France Travail](https://jobboardlist.com/boards/francetravail/): government, Self-serve API key
 - [The Muse](https://jobboardlist.com/boards/themuse/): board+employer-brand, Self-serve API key

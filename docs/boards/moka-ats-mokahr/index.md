@@ -11,7 +11,7 @@ Moka ATS (MokaHR) is an applicant tracking system, focused on AI-native ATS with
 - Partner program: yes
 - Prominence: #508,990 globally, tier Small
 - Tags: Applicant tracking system, Free to post, Partner program, Subscription
-- Review: Reviewed 2026-11-23. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

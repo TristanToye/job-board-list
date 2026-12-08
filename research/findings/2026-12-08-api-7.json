@@ -8,7 +8,13 @@
       "api_docs_url": "https://developers.freelancer.com/docs",
       "notes": "API page links to a documentation site. Access steps were not quoted because the docs subpages returned HTTP 404 with a blocked flag in the browser reader.",
       "sources": [
-        {"field": "api_status", "url": "https://www.freelancer.com/api", "title": "Freelancer API for Developers", "quote": "Use the Freelancer API to access a cloud workforce of skilled freelancers from your website, app or software."}
+        {
+          "field": "api_status",
+          "url": "https://www.freelancer.com/api",
+          "title": "Freelancer API for Developers",
+          "quote": "Use the Freelancer API to access a cloud workforce of skilled freelancers from your website, app or software.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -26,12 +32,10 @@
     {
       "name": "Lemon.io",
       "url": "https://lemon.io",
-      "partner_program": "yes",
-      "partner_url": "https://lemon.io/partnership/",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Partner program page describes an application route. No API or developer access page was linked from the homepage.",
-      "sources": [
-        {"field": "partner_program", "url": "https://lemon.io/partnership/", "title": "Partner program", "quote": "Join 33+ partner organizations already earning with Lemon.io."}
-      ]
+      "sources": []
     },
     {
       "name": "WorkInDenmark",
@@ -42,12 +46,10 @@
     {
       "name": "MeesterBaan",
       "url": "https://www.meesterbaan.nl",
-      "partner_program": "yes",
-      "partner_url": "https://www.meesterbaan.nl/pagina/43/partners",
+      "partner_program": null,
+      "partner_url": null,
       "notes": "Partners page invites schools' service providers to make contact about partnering. No API or feed is mentioned.",
-      "sources": [
-        {"field": "partner_program", "url": "https://www.meesterbaan.nl/pagina/43/partners", "title": "Partners", "quote": "Biedt uw organisatie een dienst voor scholen of onderwijsbesturen? Neem contact met ons op, dan bespreken we de mogelijkheden."}
-      ]
+      "sources": []
     },
     {
       "name": "Eploy",
@@ -55,11 +57,25 @@
       "api_docs_url": "https://www.eploy.com/resources/developers/",
       "partner_program": "yes",
       "partner_url": "https://www.eploy.com/partner/",
-      "ingest_methods": ["API"],
+      "ingest_methods": [
+        "API"
+      ],
       "notes": "Developer page links API documentation and describes a RESTful API. It does not say how an API key is obtained.",
       "sources": [
-        {"field": "ingest_methods", "url": "https://www.eploy.com/resources/developers/", "title": "Eploy's Developer Portal", "quote": "Discover Eploy's complete RESTfulAPI, build integrations and connect your Eploy with your tech stack."},
-        {"field": "partner_program", "url": "https://www.eploy.com/partner/", "title": "Partner with Eploy", "quote": "We work closely with our approved partners to deliver value-added solutions for customers, enhancing the Eploy platform and providing wider choice."}
+        {
+          "field": "ingest_methods",
+          "url": "https://www.eploy.com/resources/developers/",
+          "title": "Eploy's Developer Portal",
+          "quote": "Discover Eploy's complete RESTfulAPI, build integrations and connect your Eploy with your tech stack.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.eploy.com/partner/",
+          "title": "Partner with Eploy",
+          "quote": "We work closely with our approved partners to deliver value-added solutions for customers, enhancing the Eploy platform and providing wider choice.",
+          "check": "ok"
+        }
       ]
     },
     {
@@ -82,16 +98,120 @@
     }
   ],
   "reviews": [
-    {"name": "Freelancer.com", "url": "https://www.freelancer.com", "outcome": "partially-verified", "fields_not_found": ["api_status"], "method": "browser", "note": "API page links to developer docs, but the docs subpages returned HTTP 404 with a blocked flag, so no access quote was taken."},
-    {"name": "Sistema Nacional de Emprego (SINE)", "url": "https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Service page returned HTTP 200 and the linked open data page mentions no API or feed."},
-    {"name": "Sheryan (Dubai Health Authority)", "url": "https://services.dha.gov.ae/sheryan/wps/portal/home/opportunities", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "First read returned HTTP 502, retry returned HTTP 200 with no API or partner link."},
-    {"name": "Lemon.io", "url": "https://lemon.io", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner program page returned HTTP 200 and states how to apply, but no API or developer access page was found."},
-    {"name": "WorkInDenmark", "url": "https://workindenmark.dk", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "First read returned HTTP 502, retry returned HTTP 200; homepage links show no API, feed or partner page."},
-    {"name": "MeesterBaan", "url": "https://www.meesterbaan.nl", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partners page returned HTTP 200 and invites partner contact; no API or feed is mentioned."},
-    {"name": "Eploy", "url": "https://www.eploy.com", "outcome": "partially-verified", "fields_not_found": ["api_status"], "method": "browser", "note": "Developer page links API documentation and partner programme; it does not say how an API key is obtained."},
-    {"name": "MojeDelo.com", "url": "https://www.mojedelo.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage returned HTTP 200 and its links show no API or partner page."},
-    {"name": "GC Jobs", "url": "https://emploisfp-psjobs.cfp-psc.gc.ca", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Login page returned HTTP 200 and its footer links show no API or partner page."},
-    {"name": "Szukam Pracy", "url": "https://www.szukampracy.pl", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage returned HTTP 200 and its links show no API or developer page."}
+    {
+      "name": "Freelancer.com",
+      "url": "https://www.freelancer.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status"
+      ],
+      "method": "browser",
+      "note": "API page links to developer docs, but the docs subpages returned HTTP 404 with a blocked flag, so no access quote was taken."
+    },
+    {
+      "name": "Sistema Nacional de Emprego (SINE)",
+      "url": "https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Service page returned HTTP 200 and the linked open data page mentions no API or feed."
+    },
+    {
+      "name": "Sheryan (Dubai Health Authority)",
+      "url": "https://services.dha.gov.ae/sheryan/wps/portal/home/opportunities",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "First read returned HTTP 502, retry returned HTTP 200 with no API or partner link."
+    },
+    {
+      "name": "Lemon.io",
+      "url": "https://lemon.io",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partner program page returned HTTP 200 and states how to apply, but no API or developer access page was found."
+    },
+    {
+      "name": "WorkInDenmark",
+      "url": "https://workindenmark.dk",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "First read returned HTTP 502, retry returned HTTP 200; homepage links show no API, feed or partner page."
+    },
+    {
+      "name": "MeesterBaan",
+      "url": "https://www.meesterbaan.nl",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Partners page returned HTTP 200 and invites partner contact; no API or feed is mentioned."
+    },
+    {
+      "name": "Eploy",
+      "url": "https://www.eploy.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "api_status"
+      ],
+      "method": "browser",
+      "note": "Developer page links API documentation and partner programme; it does not say how an API key is obtained."
+    },
+    {
+      "name": "MojeDelo.com",
+      "url": "https://www.mojedelo.com",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage returned HTTP 200 and its links show no API or partner page."
+    },
+    {
+      "name": "GC Jobs",
+      "url": "https://emploisfp-psjobs.cfp-psc.gc.ca",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Login page returned HTTP 200 and its footer links show no API or partner page."
+    },
+    {
+      "name": "Szukam Pracy",
+      "url": "https://www.szukampracy.pl",
+      "outcome": "not-stated",
+      "fields_not_found": [
+        "api_status",
+        "partner_program",
+        "ingest_methods"
+      ],
+      "method": "browser",
+      "note": "Homepage returned HTTP 200 and its links show no API or developer page."
+    }
   ],
   "blocked": []
 }

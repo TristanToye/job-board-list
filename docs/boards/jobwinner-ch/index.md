@@ -11,7 +11,7 @@ jobwinner.ch is a job board based in Switzerland.
 - Partner program: unknown
 - Prominence: #826,679 globally, tier Small
 - Tags: General, Job board
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: pricing and business model, API access, partner program, how jobs get in.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

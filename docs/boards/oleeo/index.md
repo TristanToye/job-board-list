@@ -11,7 +11,7 @@ Oleeo is an applicant tracking system, focused on enterprise and high-volume app
 - Partner program: yes
 - Prominence: #368,744 globally, tier Small
 - Tags: Applicant tracking system, Partner program
-- Review: Reviewed 2026-11-26. Some facts checked against the board's own site. Not stated there: headquarters, languages, pricing and business model, API access, owner, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -25,6 +25,7 @@ Oleeo is an applicant tracking system, focused on enterprise and high-volume app
 - [Oleeo homepage](https://www.oleeo.com/) (Existence and description, checked 2026-11-23): "#1 Rated ATS Software & AI Modules for Recruitment"
 - [Oleeo partner ecosystem](https://www.oleeo.com/partner-ecosystem/) (Partner program, checked 2026-11-23): "Oleeo partners with incredible platforms across the globe to help you recruit faster and smarter!"
 - [Oleeo partner ecosystem](https://www.oleeo.com/partner-ecosystem/) (Note, checked 2026-11-23): "Oleeo partners with incredible platforms across the globe to help you recruit faster and smarter!"
+- [Partner with Oleeo](https://www.oleeo.com/partner/) (Partner program, checked 2026-12-08): "Are you ready to become an Oleeo partner and join a network defined by innovation, technology and values?"
 
 Canonical page: https://jobboardlist.com/boards/oleeo/
-Last updated: 2026-11-23
+Last updated: 2026-12-08

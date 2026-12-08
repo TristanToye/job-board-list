@@ -21,8 +21,10 @@
  "api_docs_url": "",
  "partner_program": "unknown",
  "partner_url": "",
- "ingest_methods": [],
- "notes": "",
+ "ingest_methods": [
+  "manual posting"
+ ],
+ "notes": "Company page says employers can publish job offers on the site. No API or partner program found on the pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/trovolavoro/",
  "indexable": true,
@@ -43,11 +45,11 @@
  "connections": [],
  "review": {
   "board_id": "trovolavoro",
-  "reviewed": "2026-11-06",
-  "outcome": "verified",
-  "fields_not_found": "",
-  "note": "HQ taken from the operator's legal seat (Arca24.com SA, Novazzano, CH) in the terms. No prices shown on the employer page.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Company page confirms employers publish job offers; no API or partner program found.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -90,6 +92,14 @@
    "title": "Pubblica offerte di lavoro | Primo annuncio Gratuito",
    "accessed": "2026-11-06",
    "quote": "Primo annuncio Gratuito",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://trovolavoro.com/aziende/",
+   "title": "Companies page",
+   "accessed": "2026-12-08",
+   "quote": "Pubblica offerte di lavoro oppure cerca direttamente nel nostro database di candidati qualificati.",
    "quote_check": "ok"
   }
  ]

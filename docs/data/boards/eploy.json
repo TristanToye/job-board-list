@@ -23,9 +23,10 @@
  "partner_url": "https://www.eploy.com/partner/",
  "ingest_methods": [
   "career site integration",
-  "integrations marketplace"
+  "integrations marketplace",
+  "API"
  ],
- "notes": "Homepage, pricing, developers and partner pages read; the API is described as RESTful with documentation, but how access is obtained is not stated. The copyright line names The Access Group; no headquarters or language switcher stated.",
+ "notes": "Homepage, pricing, developers and partner pages read; the API is described as RESTful with documentation, but how access is obtained is not stated. The copyright line names The Access Group; no headquarters or language switcher stated. Developer page links API documentation and describes a RESTful API. It does not say how an API key is obtained.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/eploy/",
  "indexable": true,
@@ -72,11 +73,11 @@
  ],
  "review": {
   "board_id": "eploy",
-  "reviewed": "2026-11-23",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;business_model;api_status",
-  "note": "Homepage, pricing, developers, about and partner pages read; pricing shows no clear plan prices and API access terms are not stated.",
-  "method": "mixed"
+  "fields_not_found": "api_status",
+  "note": "Developer page links API documentation and partner programme; it does not say how an API key is obtained.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -127,6 +128,22 @@
    "title": "Homepage",
    "accessed": "2026-11-23",
    "quote": "Seamless career site integration",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://www.eploy.com/resources/developers/",
+   "title": "Eploy's Developer Portal",
+   "accessed": "2026-12-08",
+   "quote": "Discover Eploy's complete RESTfulAPI, build integrations and connect your Eploy with your tech stack.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.eploy.com/partner/",
+   "title": "Partner with Eploy",
+   "accessed": "2026-12-08",
+   "quote": "We work closely with our approved partners to deliver value-added solutions for customers, enhancing the Eploy platform and providing wider choice.",
    "quote_check": "ok"
   }
  ]

@@ -46,11 +46,11 @@
  "connections": [],
  "review": {
   "board_id": "lemon-io",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "parent;api_status;ingest_methods",
-  "note": "Founding year 2015 quoted from About page. About page calls the company Independent, but that word alone is not a usable quote, so parent not recorded. Docs pages describe an MCP connector (mcp.lemon.io, no account needed) and chat-based re",
-  "method": "fetch"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Partner program page returned HTTP 200 and states how to apply, but no API or developer access page was found.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

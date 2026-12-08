@@ -20,7 +20,7 @@
 - [iProgrammatori](https://jobboardlist.com/boards/iprogrammatori/): niche-board
 - [Ninacare](https://jobboardlist.com/boards/ninacare/): niche-board
 - [Lavoro Turismo](https://jobboardlist.com/boards/lavoro-turismo/): niche-board
-- [aitrainer.work](https://jobboardlist.com/boards/aitrainer-work/): board
+- [aitrainer.work](https://jobboardlist.com/boards/aitrainer-work/): board, Open API (no key)
 - [HireDoc](https://jobboardlist.com/boards/hiredoc/): niche-board
 
 Canonical page: https://jobboardlist.com/countries/italy/

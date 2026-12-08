@@ -1,6 +1,6 @@
 # Partner-only API
 
-Programmatic access requires an approved partner or commercial agreement. 30 entries in the directory.
+Programmatic access requires an approved partner or commercial agreement. 32 entries in the directory.
 
 - [Indeed](https://jobboardlist.com/boards/indeed/): aggregator+board, Partner-only API
 - [Monster](https://jobboardlist.com/boards/monster/): board, Partner-only API
@@ -22,10 +22,12 @@ Programmatic access requires an approved partner or commercial agreement. 30 ent
 - [jobs.ch](https://jobboardlist.com/boards/jobs-ch/): board, Partner-only API
 - [Jobindex](https://jobboardlist.com/boards/jobindex/): board, Partner-only API
 - [Jobillico](https://jobboardlist.com/boards/jobillico/): board, Partner-only API
+- [JobDiva](https://jobboardlist.com/boards/jobdiva/): ats, Partner-only API
 - [Appcast](https://jobboardlist.com/boards/appcast/): programmatic-distribution, Partner-only API
 - [Recruitics](https://jobboardlist.com/boards/recruitics/): programmatic-distribution, Partner-only API
 - [Joveo](https://jobboardlist.com/boards/joveo/): programmatic-distribution, Partner-only API
 - [Broadbean](https://jobboardlist.com/boards/broadbean/): multiposting, Partner-only API
+- [VONQ](https://jobboardlist.com/boards/vonq/): programmatic-distribution, Partner-only API
 - [Glassdoor](https://jobboardlist.com/boards/glassdoor/): board+reviews, Partner-only API
 - [FINN.no Jobs](https://jobboardlist.com/boards/finn-no/): classifieds+board, Partner-only API
 - [LinkedIn](https://jobboardlist.com/boards/linkedin/): social-network+board, Partner-only API

@@ -28,7 +28,7 @@
   "crawl",
   "feed"
  ],
- "notes": "White-label job board software vendor (Jobiqo GmbH) and programmatic advertising service Jobiqo AIR. Search and Match is described as API-based, but no developer docs or access terms were found. Parent not stated.",
+ "notes": "White-label job board software vendor (Jobiqo GmbH) and programmatic advertising service Jobiqo AIR. Search and Match is described as API-based, but no developer docs or access terms were found. Parent not stated. Integrated partner network is open to customers of the platform. The homepage describes its service as API-based but does not state a public API key process.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/jobiqo/",
  "indexable": true,
@@ -49,11 +49,11 @@
  "connections": [],
  "review": {
   "board_id": "jobiqo",
-  "reviewed": "2026-11-12",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "parent;api_status",
-  "note": "Homepage, pricing and partners pages state a Vienna address, language options and partner integrations; no parent or developer API docs stated.",
-  "method": "mixed"
+  "fields_not_found": "ingest_methods",
+  "note": "Partners and integrations page states the partner network is for customers; no job ingest method was stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

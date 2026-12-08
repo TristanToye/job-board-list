@@ -11,7 +11,7 @@ TechGo is a job board based in Japan. It was founded in 2025.
 - Partner program: unknown
 - Prominence: Not in top 1M
 - Tags: Job board
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: owner, languages, pricing and business model, API access, partner program, how jobs get in.
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. Vercel security checkpoint, HTTP 429 in the browser reader; blocked.
 - Data status: partly verified against its own site
 
 ## Quick answers

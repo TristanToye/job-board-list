@@ -24,7 +24,7 @@
  "ingest_methods": [
   "ATS integration"
  ],
- "notes": "Certified Integration Partner Program page links to a Become a Partner page. Integrates with ATS and HR platforms. No API or pricing stated.",
+ "notes": "Certified Integration Partner Program page links to a Become a Partner page. Integrates with ATS and HR platforms. No API or pricing stated. Certified integrations with ATS platforms are listed on the integrations page. The partner page invites companies to become certified integration partners. No public API documentation was found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/hirevue/",
  "indexable": true,
@@ -44,11 +44,11 @@
  "connections": [],
  "review": {
   "board_id": "hirevue",
-  "reviewed": "2026-11-06",
-  "outcome": "not-stated",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
   "fields_not_found": "api_status",
-  "note": "Integrations and Certified Integration Partner Program pages describe pre-built ATS integrations and a partner program, but no public API, API key, developer or partner-only API access is stated. Developer and API pages were not linked from",
-  "method": "mixed"
+  "note": "Integrations and certified partner program pages read; no public API documentation stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -83,6 +83,22 @@
    "title": "About",
    "accessed": "2026-11-06",
    "quote": "Hirevue was founded in 2004 based on the idea that people are more than bullets on a resume.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.hirevue.com/platform/integrations/partner-program",
+   "title": "Certified integration partner program",
+   "accessed": "2026-12-08",
+   "quote": "Want to become a certified integration partner?",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://www.hirevue.com/integrations",
+   "title": "Integrations",
+   "accessed": "2026-12-08",
+   "quote": "Pre-built certified integration with 140+ live customers.",
    "quote_check": "ok"
   }
  ]

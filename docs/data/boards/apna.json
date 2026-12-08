@@ -46,11 +46,11 @@
  "connections": [],
  "review": {
   "board_id": "apna",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "not-stated",
-  "fields_not_found": "hq_country;parent;languages;business_model;api_status;partner_program;ingest_methods",
-  "note": "Homepage states no headquarters, parent, languages, pricing or API; pricing, partner, employer and developer pages returned HTTP 404.",
-  "method": "fetch"
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Homepage read; text mentions only employer login and no API or partner page.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

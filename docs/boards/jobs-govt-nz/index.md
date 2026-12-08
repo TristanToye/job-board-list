@@ -11,7 +11,7 @@ jobs.govt.nz is a government job site.
 - Partner program: unknown
 - Prominence: Not comparable
 - Tags: Free to post, General, Government operated, Public employment service, Job board, Public sector
-- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: headquarters, API access, how jobs get in, partner program, founding year.
+- Review: Reviewed 2026-12-08. The board's own pages were read, but they do not state: API access, partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

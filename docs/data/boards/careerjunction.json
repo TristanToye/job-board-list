@@ -39,11 +39,11 @@
  "connections": [],
  "review": {
   "board_id": "careerjunction",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;business_model;api_status",
-  "note": "Partners page confirms partner sites; parent ownership, languages, pricing and API not stated; packages page returned HTTP 404.",
-  "method": "fetch"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Homepage, partners and about pages (HTTP 200) state syndication to partner sites but no API or feed.",
+  "method": "browser"
  },
  "owners": [
   {

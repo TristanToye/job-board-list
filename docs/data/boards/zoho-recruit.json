@@ -150,7 +150,14 @@
    "quote": "Caterer, being UK's one of the leading job boards."
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "zoho-recruit",
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Integrations and pricing pages state no API access route; the Developer / API Guide on help.zoho.com returned no text.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [

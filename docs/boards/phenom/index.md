@@ -11,7 +11,7 @@ Phenom is an applicant tracking system based in the United States.
 - Partner program: yes
 - Prominence: #74,163 globally, tier Established
 - Tags: Applicant tracking system, Enterprise, Partner program
-- Review: Reviewed 2026-11-09. Some facts checked against the board's own site. Not stated there: headquarters, languages, pricing and business model, API access, owner, how jobs get in.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

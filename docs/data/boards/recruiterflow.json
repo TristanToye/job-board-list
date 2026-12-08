@@ -18,11 +18,11 @@
  "parent": "",
  "business_model": "subscription, per user; Platform plan USD $119 per user per month",
  "api_status": "unknown",
- "api_docs_url": "",
+ "api_docs_url": "https://recruiterflow.com/api",
  "partner_program": "yes",
  "partner_url": "https://recruiterflow.com/referral-program",
  "ingest_methods": [],
- "notes": "Pricing, API and referral pages read; the API reference page lists API access as a plan feature but its access terms are not stated in readable text. The referral page is an affiliate program, not an integrations marketplace.",
+ "notes": "Pricing, API and referral pages read; the API reference page lists API access as a plan feature but its access terms are not stated in readable text. The referral page is an affiliate program, not an integrations marketplace. Lists an API page and a referral and affiliate partner program. The API page text did not show access terms.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/recruiterflow/",
  "indexable": true,
@@ -52,11 +52,11 @@
  ],
  "review": {
   "board_id": "recruiterflow",
-  "reviewed": "2026-11-23",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;parent;languages;ingest_methods",
-  "note": "Homepage, pricing, API, about, referral and integrations pages read; no headquarters, parent or language options stated.",
-  "method": "mixed"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Homepage, referral and API pages read; the API page text is a viewer with no access terms.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -91,6 +91,14 @@
    "title": "Referral program",
    "accessed": "2026-11-23",
    "quote": "Become a Recruiterflow referral partner",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://recruiterflow.com/",
+   "title": "Homepage API link",
+   "accessed": "2026-12-08",
+   "quote": "Open API to ensure you never work in silos",
    "quote_check": "ok"
   }
  ]

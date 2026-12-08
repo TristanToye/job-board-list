@@ -1,6 +1,6 @@
 # Subscription
 
-Employers pay a recurring fee or plan. 125 entries in the directory.
+Employers pay a recurring fee or plan. 126 entries in the directory.
 
 - [Monster](https://jobboardlist.com/boards/monster/): board, Partner-only API
 - [51job](https://jobboardlist.com/boards/51job/): board, No known API
@@ -38,7 +38,7 @@ Employers pay a recurring fee or plan. 125 entries in the directory.
 - [JobKorea](https://jobboardlist.com/boards/jobkorea/): board, API key on request
 - [Jobsdb](https://jobboardlist.com/boards/jobsdb/): board, Partner-only API
 - [Recruit CRM](https://jobboardlist.com/boards/recruit-crm/): ats
-- [Vagas.com](https://jobboardlist.com/boards/vagas-com/): board
+- [Vagas.com](https://jobboardlist.com/boards/vagas-com/): board, API key on request
 - [CV-Library](https://jobboardlist.com/boards/cv-library/): board, Partner-only API
 - [Employment Hero](https://jobboardlist.com/boards/employment-hero/): hr-tech
 - [eRecruiter](https://jobboardlist.com/boards/erecruiter/): multiposting
@@ -63,7 +63,7 @@ Employers pay a recurring fee or plan. 125 entries in the directory.
 - [foundit](https://jobboardlist.com/boards/foundit/): board
 - [Kenjo](https://jobboardlist.com/boards/kenjo/): ats
 - [PNet](https://jobboardlist.com/boards/pnet/): board
-- [Crelate](https://jobboardlist.com/boards/crelate/): ats
+- [Crelate](https://jobboardlist.com/boards/crelate/): ats, Self-serve API key
 - [Coresignal](https://jobboardlist.com/boards/coresignal/): job-data, Self-serve API key
 - [Wanted](https://jobboardlist.com/boards/wanted/): board
 - [Jobberman](https://jobboardlist.com/boards/jobberman/): board

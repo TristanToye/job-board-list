@@ -5,7 +5,7 @@
 - [Indeed](https://jobboardlist.com/boards/indeed/): aggregator+board, Major tier, Partner-only API
 - [U.S. Bureau of Labor Statistics](https://jobboardlist.com/boards/u-s-bureau-of-labor-statistics/): lmi, Major tier, Open API (no key)
 - [Office for National Statistics](https://jobboardlist.com/boards/office-for-national-statistics/): lmi, Large tier
-- [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats, Large tier
+- [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats, Large tier, Self-serve API key
 - [Toptal](https://jobboardlist.com/boards/toptal/): freelance-platform, Large tier
 - [Freelancer.com](https://jobboardlist.com/boards/freelancer-com/): freelance-platform, Large tier
 - [Australian Bureau of Statistics](https://jobboardlist.com/boards/australian-bureau-of-statistics/): lmi, Large tier
@@ -24,7 +24,7 @@
 - [TaskRabbit](https://jobboardlist.com/boards/taskrabbit/): freelance-platform, Established tier
 - [Avature](https://jobboardlist.com/boards/avature/): ats, Established tier
 - [Cornerstone OnDemand](https://jobboardlist.com/boards/cornerstone-ondemand/): ats, Established tier
-- [ApplicantPro](https://jobboardlist.com/boards/applicantpro/): ats, Established tier
+- [ApplicantPro](https://jobboardlist.com/boards/applicantpro/): ats, Established tier, API key on request
 - [ManpowerGroup](https://jobboardlist.com/boards/manpowergroup/): staffing, Established tier
 - [Jobscan](https://jobboardlist.com/boards/jobscan/): career-services, Established tier
 - [Eightfold AI](https://jobboardlist.com/boards/eightfold-ai/): hr-tech, Established tier
@@ -77,12 +77,12 @@
 - [Fountain](https://jobboardlist.com/boards/fountain/): ats, Established tier, Self-serve API key
 - [Jobylon](https://jobboardlist.com/boards/jobylon/): ats, Established tier
 - [Lemon.io](https://jobboardlist.com/boards/lemon-io/): freelance-platform, Established tier
-- [JobAdder](https://jobboardlist.com/boards/jobadder/): ats, Established tier
+- [JobAdder](https://jobboardlist.com/boards/jobadder/): ats, Established tier, API key on request
 - [Codility](https://jobboardlist.com/boards/codility/): hr-tech, Established tier, API key on request
 - [Revelio Labs](https://jobboardlist.com/boards/revelio-labs/): lmi, Established tier
 - [Careerminds](https://jobboardlist.com/boards/careerminds/): outplacement, Established tier
 - [Manatal](https://jobboardlist.com/boards/manatal/): ats, Established tier, API key on request
-- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech, Established tier
+- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech, Established tier, API key on request
 - [Taleez](https://jobboardlist.com/boards/taleez/): ats, Established tier, Self-serve API key
 - [Michael Page](https://jobboardlist.com/boards/michael-page/): recruiting-services, Established tier
 - [Hiring Room](https://jobboardlist.com/boards/hiring-room/): ats, Established tier
@@ -94,13 +94,13 @@
 - [freelancermap](https://jobboardlist.com/boards/freelancermap/): freelance-platform, Small tier, API key on request
 - [Loxo](https://jobboardlist.com/boards/loxo/): ats, Small tier
 - [Kforce](https://jobboardlist.com/boards/kforce/): staffing, Small tier
-- [JobDiva](https://jobboardlist.com/boards/jobdiva/): ats, Small tier
+- [JobDiva](https://jobboardlist.com/boards/jobdiva/): ats, Small tier, Partner-only API
 - [Kenjo](https://jobboardlist.com/boards/kenjo/): ats, Small tier
 - [Impactpool](https://jobboardlist.com/boards/impactpool/): niche-board, Small tier
-- [Crelate](https://jobboardlist.com/boards/crelate/): ats, Small tier
+- [Crelate](https://jobboardlist.com/boards/crelate/): ats, Small tier, Self-serve API key
 - [Coresignal](https://jobboardlist.com/boards/coresignal/): job-data, Small tier, Self-serve API key
 - [Burning Glass Institute](https://jobboardlist.com/boards/burning-glass-institute/): lmi, Small tier
-- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats, Small tier
+- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats, Small tier, API key on request
 - [SeekOut](https://jobboardlist.com/boards/seekout/): hr-tech, Small tier
 - [Jobsoid](https://jobboardlist.com/boards/jobsoid/): ats, Small tier
 - [Sterling](https://jobboardlist.com/boards/sterling/): hr-tech, Small tier, API key on request

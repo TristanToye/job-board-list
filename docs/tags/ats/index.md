@@ -2,7 +2,7 @@
 
 Software employers use to manage hiring and publish their jobs. 89 entries in the directory.
 
-- [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats
+- [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats, Self-serve API key
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
 - [BambooHR](https://jobboardlist.com/boards/bamboohr/): ats, Self-serve API key
 - [iCIMS](https://jobboardlist.com/boards/icims/): ats, API key on request
@@ -22,7 +22,7 @@ Software employers use to manage hiring and publish their jobs. 89 entries in th
 - [Avature](https://jobboardlist.com/boards/avature/): ats
 - [Cornerstone OnDemand](https://jobboardlist.com/boards/cornerstone-ondemand/): ats
 - [SAP SuccessFactors Recruiting](https://jobboardlist.com/boards/successfactors/): ats, Self-serve API key
-- [ApplicantPro](https://jobboardlist.com/boards/applicantpro/): ats
+- [ApplicantPro](https://jobboardlist.com/boards/applicantpro/): ats, API key on request
 - [Eightfold AI](https://jobboardlist.com/boards/eightfold-ai/): hr-tech
 - [Greenhouse](https://jobboardlist.com/boards/greenhouse/): ats, Open API (no key)
 - [Paycor Recruiting](https://jobboardlist.com/boards/paycor-recruiting/): ats
@@ -45,17 +45,17 @@ Software employers use to manage hiring and publish their jobs. 89 entries in th
 - [Phenom](https://jobboardlist.com/boards/phenom/): ats
 - [Fountain](https://jobboardlist.com/boards/fountain/): ats, Self-serve API key
 - [Jobylon](https://jobboardlist.com/boards/jobylon/): ats
-- [JobAdder](https://jobboardlist.com/boards/jobadder/): ats
+- [JobAdder](https://jobboardlist.com/boards/jobadder/): ats, API key on request
 - [Manatal](https://jobboardlist.com/boards/manatal/): ats, API key on request
 - [Taleez](https://jobboardlist.com/boards/taleez/): ats, Self-serve API key
 - [Hiring Room](https://jobboardlist.com/boards/hiring-room/): ats
 - [Bizneo HR](https://jobboardlist.com/boards/bizneo-hr/): ats
 - [Flatchr](https://jobboardlist.com/boards/flatchr/): ats, Self-serve API key
 - [Loxo](https://jobboardlist.com/boards/loxo/): ats
-- [JobDiva](https://jobboardlist.com/boards/jobdiva/): ats
+- [JobDiva](https://jobboardlist.com/boards/jobdiva/): ats, Partner-only API
 - [Kenjo](https://jobboardlist.com/boards/kenjo/): ats
-- [Crelate](https://jobboardlist.com/boards/crelate/): ats
-- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats
+- [Crelate](https://jobboardlist.com/boards/crelate/): ats, Self-serve API key
+- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats, API key on request
 - [Jobsoid](https://jobboardlist.com/boards/jobsoid/): ats
 - [Kula](https://jobboardlist.com/boards/kula/): ats, Self-serve API key
 - [Hirebridge](https://jobboardlist.com/boards/hirebridge/): ats
@@ -81,6 +81,6 @@ Software employers use to manage hiring and publish their jobs. 89 entries in th
 - [TE Recruit (Top Echelon)](https://jobboardlist.com/boards/te-recruit-top-echelon/): ats
 - [Zoho Recruit](https://jobboardlist.com/boards/zoho-recruit/): ats
 - [Atlas](https://jobboardlist.com/boards/atlas/): ats, Self-serve API key
-- [Clockwork Recruiting](https://jobboardlist.com/boards/clockwork-recruiting/): ats
+- [Clockwork Recruiting](https://jobboardlist.com/boards/clockwork-recruiting/): ats, API key on request
 
 Canonical page: https://jobboardlist.com/tags/ats/

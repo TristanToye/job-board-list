@@ -11,7 +11,7 @@ Berlin Startup Jobs is a niche job board, focused on tech. It was founded in 201
 - Partner program: unknown
 - Prominence: #490,981 globally, tier Small
 - Tags: Job board, Pay per post, Technology
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, partner program.
 - Data status: partly verified against its own site
 
 ## Quick answers
@@ -26,6 +26,7 @@ Berlin Startup Jobs is a niche job board, focused on tech. It was founded in 201
 - [Homepage language switcher](https://www.berlinstartupjobs.com/) (Languages, checked 2026-11-05): "Select Language"
 - [Job post prices](https://berlinstartupjobs.com/submit-a-job/) (Business model and pricing, checked 2026-11-05): "STANDARD JOB POST: 120 € / 90 DAYS"
 - [About](https://berlinstartupjobs.com/about/) (Existence and description, checked 2026-11-06): "It was founded in 2011"
+- [Post a job](https://berlinstartupjobs.com/submit-a-job/) (How jobs get in, checked 2026-12-08): "Reviewed and published upon receipt of payment."
 
 Canonical page: https://jobboardlist.com/boards/berlin-startup-jobs/
-Last updated: 2026-11-06
+Last updated: 2026-12-08

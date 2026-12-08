@@ -47,7 +47,7 @@ A site where employers post jobs and candidates search and apply. 447 entries in
 - [Jobsdb](https://jobboardlist.com/boards/jobsdb/): board, Partner-only API
 - [HigherEdJobs](https://jobboardlist.com/boards/higheredjobs/): niche-board
 - [Cadremploi](https://jobboardlist.com/boards/cadremploi/): board
-- [Vagas.com](https://jobboardlist.com/boards/vagas-com/): board
+- [Vagas.com](https://jobboardlist.com/boards/vagas-com/): board, API key on request
 - [VDAB](https://jobboardlist.com/boards/vdab/): government, API key on request
 - [CV-Library](https://jobboardlist.com/boards/cv-library/): board, Partner-only API
 - [ClearanceJobs](https://jobboardlist.com/boards/clearancejobs/): board

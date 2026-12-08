@@ -16,7 +16,7 @@
  "niche": "recruitment and hiring software",
  "segment": "",
  "parent": "",
- "business_model": "",
+ "business_model": "subscription",
  "api_status": "unknown",
  "api_docs_url": "",
  "partner_program": "yes",
@@ -24,7 +24,7 @@
  "ingest_methods": [
   "job board posting"
  ],
- "notes": "Site says: \"We want to give you a price you can plan around.\"",
+ "notes": "Site says: \"We want to give you a price you can plan around.\" Pricing page describes one fixed subscription. No API, job feed or partner program text was found; the FAQ question on third-party connections has no answer on the page.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/expr3ss/",
  "indexable": true,
@@ -39,10 +39,18 @@
  "tags": [
   "ats",
   "partner-program",
+  "subscription",
   "tech"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "expr3ss",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "api_status;partner_program;languages",
+  "note": "Pricing page confirmed as a subscription; no API, feed or partner program text was found.",
+  "method": "fetch"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -76,6 +84,14 @@
    "title": "Pricing | Expr3ss!",
    "accessed": "2026-11-23",
    "quote": "Integration Marketplace with HRIS, Payroll, Time & Attendance",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://expr3ss.com/pricing",
+   "title": "Pricing page",
+   "accessed": "2026-12-08",
+   "quote": "One fixed subscription, with any setup fees and usage-based charges explained upfront.",
    "quote_check": "ok"
   }
  ]

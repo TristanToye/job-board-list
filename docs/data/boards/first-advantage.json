@@ -24,14 +24,14 @@
  "segment": "",
  "parent": "",
  "business_model": "",
- "api_status": "unknown",
- "api_docs_url": "",
+ "api_status": "on-request",
+ "api_docs_url": "https://fadv.com/api/",
  "partner_program": "yes",
  "partner_url": "https://fadv.com/partners/",
  "ingest_methods": [
   "ATS integration"
  ],
- "notes": "Regional language selector lists English, Espanol, Portugues, Japanese, Korean and Chinese options. Partner page invites partners to join the network via a form. Site states 100+ ATS and HCM integrated partners and mentions flexible APIs, but no API access model, developer documentation or headquarters statement was found; developers page returned HTTP 404.",
+ "notes": "Regional language selector lists English, Espanol, Portugues, Japanese, Korean and Chinese options. Partner page invites partners to join the network via a form. Site states 100+ ATS and HCM integrated partners and mentions flexible APIs, but no API access model, developer documentation or headquarters statement was found; developers page returned HTTP 404. A developer portal and sandbox are described; the page directs integration requests to a contact call to action.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/first-advantage/",
  "indexable": true,
@@ -44,6 +44,7 @@
   "list_date": "2026-11-23"
  },
  "tags": [
+  "api-on-request",
   "ats-integration",
   "hr-tech",
   "partner-program",
@@ -52,11 +53,11 @@
  "connections": [],
  "review": {
   "board_id": "first-advantage",
-  "reviewed": "2026-11-06",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "parent",
-  "note": "Locations page read by fetch: HQ United States and language menu found. Investor relations subdomain returned 403 to fetch and to the browser reader, so parent was not checked there and no owner was stated on the pages read.",
-  "method": "mixed"
+  "fields_not_found": "ingest_methods",
+  "note": "API, partners and developer pages read; access is by contacting the company and no key process is stated.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -115,6 +116,14 @@
    "title": "Locations",
    "accessed": "2026-11-06",
    "quote": "North America (English)",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://fadv.com/api/",
+   "title": "Integrations and APIs for Background Checks",
+   "accessed": "2026-12-08",
+   "quote": "Integrate with First Advantage to help boost productivity and reduce your time to hire. Reach out to us today.",
    "quote_check": "ok"
   }
  ]

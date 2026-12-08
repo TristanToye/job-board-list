@@ -44,10 +44,10 @@
  "connections": [],
  "review": {
   "board_id": "turijobs",
-  "reviewed": "2026-11-06",
-  "outcome": "partially-verified",
-  "fields_not_found": "founded",
-  "note": "Fetch returned 503, so the headless reader was used. Languages and business model found; no founding year on the company profile or pricing pages.",
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Home, pricing and contact pages read with HTTP 200; no API, developer or partner page is linked.",
   "method": "browser"
  },
  "owners": [

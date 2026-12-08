@@ -44,11 +44,11 @@
  "connections": [],
  "review": {
   "board_id": "meteojob",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "business_model;api_status;partner_program",
-  "note": "Homepage and employer site read (HTTP 200); they state the French job site, parent Groupe CleverConnect and job posting, but no employer pricing, API or partner program.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program;ingest_methods",
+  "note": "Homepage read in the browser reader; recruiter link had no href and no API or partner page was linked.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],

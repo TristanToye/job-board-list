@@ -14,11 +14,11 @@ Receives jobs from applicant tracking systems. 35 entries in the directory.
 - [Gem](https://jobboardlist.com/boards/gem/): hr-tech
 - [Harver](https://jobboardlist.com/boards/harver/): hr-tech
 - [Radancy](https://jobboardlist.com/boards/radancy/): programmatic-distribution
-- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech
+- [First Advantage](https://jobboardlist.com/boards/first-advantage/): hr-tech, API key on request
 - [Criteria](https://jobboardlist.com/boards/criteria/): hr-tech
 - [Braintrust](https://jobboardlist.com/boards/braintrust/): freelance-platform
 - [freelancermap](https://jobboardlist.com/boards/freelancermap/): freelance-platform, API key on request
-- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats
+- [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats, API key on request
 - [Aplikuj.pl](https://jobboardlist.com/boards/aplikuj-pl/): board
 - [Sterling](https://jobboardlist.com/boards/sterling/): hr-tech, API key on request
 - [MeesterBaan](https://jobboardlist.com/boards/meesterbaan/): niche-board
@@ -29,8 +29,8 @@ Receives jobs from applicant tracking systems. 35 entries in the directory.
 - [Student.be](https://jobboardlist.com/boards/student-be/): niche-board
 - [Broadbean](https://jobboardlist.com/boards/broadbean/): multiposting, Partner-only API
 - [Cutshort](https://jobboardlist.com/boards/cutshort/): niche-board, API key on request
-- [VONQ](https://jobboardlist.com/boards/vonq/): programmatic-distribution
-- [Talroo](https://jobboardlist.com/boards/talroo/): programmatic-distribution
+- [VONQ](https://jobboardlist.com/boards/vonq/): programmatic-distribution, Partner-only API
+- [Talroo](https://jobboardlist.com/boards/talroo/): programmatic-distribution, Self-serve API key
 - [LinkedIn](https://jobboardlist.com/boards/linkedin/): social-network+board, Partner-only API
 - [Healthcarejobs.ie](https://jobboardlist.com/boards/healthcarejobs-ie/): niche-board
 - [hireDiverse](https://jobboardlist.com/boards/hirediverse/): multiposting

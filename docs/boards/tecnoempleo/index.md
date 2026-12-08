@@ -11,7 +11,7 @@ Tecnoempleo is a niche job board, focused on tech.
 - Partner program: unknown
 - Prominence: #262,052 globally, tier Small
 - Tags: Free to post, Job board, Technology
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters, founding year, API access, partner program.
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 Cloudflare security challenge in the browser reader, which reported blocked.
 - Data status: partly verified against its own site
 
 ## Quick answers

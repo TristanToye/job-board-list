@@ -24,7 +24,7 @@
  "ingest_methods": [
   "manual posting"
  ],
- "notes": "Employer prices shown: Scout $79/mo, Growth $199/mo, Scale $499/mo, billed monthly or yearly. Paid featured listings and credit packs are also shown. /api, /developers and /partners return HTTP 404. Footer has no API or partner link.",
+ "notes": "Employer prices shown: Scout $79/mo, Growth $199/mo, Scale $499/mo, billed monthly or yearly. Paid featured listings and credit packs are also shown. /api, /developers and /partners return HTTP 404. Footer has no API or partner link. Employers post jobs on the site, with a free first job and paid extra jobs. No API, developer or feed page was found.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/enroute-jobs/",
  "indexable": true,
@@ -44,11 +44,11 @@
  "connections": [],
  "review": {
   "board_id": "enroute-jobs",
-  "reviewed": "2026-11-09",
-  "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;parent;partner_program",
-  "note": "Homepage read in the browser reader (HTTP 200); employer pricing confirmed. /api, /developers and /partners return HTTP 404 and no language switcher was found.",
-  "method": "mixed"
+  "reviewed": "2026-12-08",
+  "outcome": "not-stated",
+  "fields_not_found": "api_status;partner_program",
+  "note": "Homepage, pricing and employers pages read; no API or partner program found.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
@@ -83,6 +83,14 @@
    "title": "Homepage listing review",
    "accessed": "2026-11-09",
    "quote": "Someone here read every listing before it went live.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "ingest_methods",
+   "url": "https://enroutejobs.com/employers",
+   "title": "For employers",
+   "accessed": "2026-12-08",
+   "quote": "Your first live job is free, no card.",
    "quote_check": "ok"
   }
  ]

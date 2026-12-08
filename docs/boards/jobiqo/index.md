@@ -11,7 +11,7 @@ Jobiqo is a programmatic job advertising platform based in Austria, focused on j
 - Partner program: yes
 - Prominence: #849,646 globally, tier Small
 - Tags: Crawl sourced, Job distribution, Partner program, Technology
-- Review: Reviewed 2026-11-12. Some facts checked against the board's own site. Not stated there: owner, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

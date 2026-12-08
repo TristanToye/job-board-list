@@ -11,7 +11,7 @@ CareerJunction is a job board.
 - Partner program: yes
 - Prominence: #343,744 globally, tier Small
 - Tags: Job board, Partner program
-- Review: Reviewed 2026-11-06. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, pricing and business model, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: API access, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

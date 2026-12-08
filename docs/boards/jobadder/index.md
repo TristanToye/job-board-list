@@ -7,16 +7,18 @@ JobAdder is an applicant tracking system, focused on ATS and recruitment CRM for
 - Founded: not recorded
 - Owner: SEEK Group
 - Languages: not recorded
-- API status: API status unknown (https://jobadder.com/resources/developer-tools)
-- Partner program: unknown
+- API status: API key on request (https://jobadder.com/resources/developer-tools)
+- Partner program: yes
 - Prominence: #79,404 globally, tier Established
-- Tags: Applicant tracking system
-- Review: Reviewed 2026-11-23. Some facts checked against the board's own site. Not stated there: headquarters, languages, pricing and business model, partner program.
+- Tags: API on request, Applicant tracking system, Partner program
+- Review: Reviewed 2026-12-08. Checked against the board's own site.
 - Data status: partly verified against its own site
 
 ## Quick answers
 
 **Who owns JobAdder?** This directory records the parent of JobAdder as SEEK Group.
+
+**Does JobAdder have an API?** According to this directory, JobAdder issues API keys or feeds on request. Documentation: https://jobadder.com/resources/developer-tools.
 
 **How large is JobAdder?** JobAdder ranks #79,404 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Established tier. This measures how widely the site is linked to, not traffic or job volume.
 
@@ -29,6 +31,8 @@ JobAdder is an applicant tracking system, focused on ATS and recruitment CRM for
 - [About us](https://jobadder.com/company/about-us) (Ownership, checked 2026-11-23): "Joining the SEEK Group gave JobAdder the resources to keep building for the long term"
 - [About us](https://jobadder.com/company/about-us) (Existence and description, checked 2026-11-23): "Founded in Sydney in 2007, JobAdder began by solving a single problem"
 - [Developer tools](https://jobadder.com/resources/developer-tools) (API access, checked 2026-11-23): "Build and test JobAdder integrations with open API access, a dedicated sandbox and expert support."
+- [Developer tools, partnership request](https://jobadder.com/resources/developer-tools) (Partner program, checked 2026-12-08): "Tell us about it and our partnership team will be in touch."
+- [Developer tools](https://jobadder.com/resources/developer-tools) (How jobs get in, checked 2026-12-08): "Build your own integration with direct API access, backed by dedicated support from our Australian API team."
 
 Canonical page: https://jobboardlist.com/boards/jobadder/
-Last updated: 2026-11-23
+Last updated: 2026-12-08

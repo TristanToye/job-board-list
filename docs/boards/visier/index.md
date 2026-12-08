@@ -11,7 +11,7 @@ Visier is a job data provider, focused on workforce analytics platform with a co
 - Partner program: yes
 - Prominence: Not in top 1M
 - Tags: Partner program
-- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: headquarters, owner, languages, pricing and business model, API access.
+- Review: Reviewed 2026-12-08. Some facts checked against the board's own site. Not stated there: partner program, how jobs get in.
 - Data status: partly verified against its own site
 
 ## Quick answers

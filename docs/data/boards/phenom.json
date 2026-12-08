@@ -20,7 +20,7 @@
  "partner_program": "yes",
  "partner_url": "https://www.phenom.com/marketplace",
  "ingest_methods": [],
- "notes": "Career-site CMS + ATS. Write API: partner. HR technology vendor (talent intelligence platform), not a standalone job board. Footer links to a partner marketplace with partner tiers. Headquarters, language options, API and parent company not stated on the pages read.",
+ "notes": "Career-site CMS + ATS. Write API: partner. HR technology vendor (talent intelligence platform), not a standalone job board. Footer links to a partner marketplace with partner tiers. Headquarters, language options, API and parent company not stated on the pages read. Partner marketplace with partner tiers. No developer or API page was linked from the homepage.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/phenom/",
  "indexable": true,
@@ -40,11 +40,11 @@
  "connections": [],
  "review": {
   "board_id": "phenom",
-  "reviewed": "2026-11-09",
+  "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;languages;business_model;api_status;parent;ingest_methods",
-  "note": "Homepage returned HTTP 200; the partner marketplace page it links to states a partner program. Its about page link was not captured.",
-  "method": "mixed"
+  "fields_not_found": "api_status;ingest_methods",
+  "note": "Homepage and partner marketplace state a partner program but no API access route was found.",
+  "method": "browser"
  },
  "owners": [],
  "scale": [],
