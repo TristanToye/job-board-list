@@ -1,0 +1,151 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Fantastic.jobs",
+      "url": "https://fantastic.jobs",
+      "type": "job-data",
+      "niche": "AI-enriched job posting data and jobs API from career sites and job boards",
+      "countries_served": [],
+      "api_status": "public-key",
+      "api_docs_url": "https://developer.fantastic.jobs/",
+      "business_model": "subscription plans with overage per job on the two largest plans; prices shown from $45 per month",
+      "sources": [
+        {"field": "existence", "url": "https://fantastic.jobs", "title": "Fantastic.jobs homepage", "quote": "Power your applications with near real-time job data."},
+        {"field": "note", "url": "https://fantastic.jobs", "title": "Fantastic.jobs homepage", "quote": "Feed your job board with millions of up-to-date job listings from various sources, over 275,000+ ATS & Career sites."},
+        {"field": "business_model", "url": "https://fantastic.jobs/api", "title": "Jobs API pricing", "quote": "Prices exclude tax; taxes may be added at checkout if applicable."},
+        {"field": "api_status", "url": "https://fantastic.jobs/api", "title": "Jobs API page", "quote": "Estimate your monthly usage with our job-count endpoints (included with the free trial), or browse our monthly job estimates by country."},
+        {"field": "note", "url": "https://fantastic.jobs/api", "title": "Jobs API page", "quote": "Every ATS is polled hourly for new jobs."},
+        {"field": "note", "url": "https://fantastic.jobs/api", "title": "Jobs API page", "quote": "Seed a new board instantly with the Backfill API: six months of historical ATS & Job Board jobs."}
+      ]
+    },
+    {
+      "name": "People Data Labs",
+      "url": "https://www.peopledatalabs.com",
+      "type": "job-data",
+      "niche": "job posting dataset with search API, scraped from employer career pages (labelled Beta on the page)",
+      "countries_served": [],
+      "business_model": "pay per record",
+      "sources": [
+        {"field": "existence", "url": "https://www.peopledatalabs.com/job-posting-data", "title": "Job Posting Data", "quote": "Job listings sourced directly from employer career pages with global coverage."},
+        {"field": "business_model", "url": "https://www.peopledatalabs.com/job-posting-data", "title": "Job Posting Data", "quote": "Only pay for each match record, and utilize that highly actionable data in your project or platform."},
+        {"field": "note", "url": "https://www.peopledatalabs.com/job-posting-data", "title": "Job Posting Data", "quote": "Search and filter our job posting dataset of 54,000+ companies and 28.8 million jobs."},
+        {"field": "note", "url": "https://www.peopledatalabs.com/job-posting-data", "title": "Job Posting Data", "quote": "Our job postings are scraped directly from company career pages and updated in our dataset within 24 hours."}
+      ]
+    },
+    {
+      "name": "Thinknum",
+      "url": "https://www.thinknum.com",
+      "type": "job-data",
+      "niche": "alternative data; job listings dataset tracking company hiring for investors and corporates",
+      "countries_served": [],
+      "sources": [
+        {"field": "existence", "url": "https://www.thinknum.com/about", "title": "Thinknum about page", "quote": "Thinknum Alternative Data indexes all of these data trails in one platform, providing investors with critical data points that others miss."},
+        {"field": "note", "url": "https://www.thinknum.com/datasets/job_listings", "title": "Job Listings dataset", "quote": "By tracking who and where a company is looking to hire, this dataset serves as an indicator on whether a company is growing or contracting."},
+        {"field": "note", "url": "https://www.thinknum.com/datasets/job_listings", "title": "Job Listings dataset", "quote": "Use Thinknum Alternative Data to discover movements across 35+ datasets covering public and private companies."}
+      ]
+    },
+    {
+      "name": "MixRank",
+      "url": "https://mixrank.com",
+      "type": "job-data",
+      "niche": "company, people and job postings data delivered as hourly bulk update files",
+      "countries_served": [],
+      "founded": 2011,
+      "api_status": "on-request",
+      "api_docs_url": "https://mixrank.com/api/documentation",
+      "sources": [
+        {"field": "existence", "url": "https://mixrank.com", "title": "MixRank homepage", "quote": "Bulk data feeds on companies, the people who work there, the jobs they post, and the technology they run."},
+        {"field": "note", "url": "https://mixrank.com/datasets/job-postings/", "title": "Job Postings Data", "quote": "MixRank keeps the full posting, salary, seniority, location, and the original description text, as real-time job postings data with hourly update files across 1.5B+ postings."},
+        {"field": "note", "url": "https://mixrank.com", "title": "MixRank homepage", "quote": "We collect all of it ourselves, ship hourly update files, and deliver them into your warehouse."},
+        {"field": "note", "url": "https://mixrank.com/about/", "title": "About MixRank", "quote": "In 2011, I started MixRank with the same mission and a different business model, on a server under my desk that I bought with money saved from tutoring math."},
+        {"field": "api_status", "url": "https://mixrank.com/api/documentation", "title": "MixRank API reference", "quote": "Please log in or request API access and we'll help you get started."}
+      ]
+    },
+    {
+      "name": "Xverum",
+      "url": "https://www.xverum.com",
+      "type": "job-data",
+      "niche": "B2B datasets including a jobs dataset of daily job postings",
+      "countries_served": [],
+      "sources": [
+        {"field": "existence", "url": "https://www.xverum.com/jobs-datasets/", "title": "Jobs Datasets", "quote": "Track 9M job posts, pre-processed and ready for your platform."},
+        {"field": "note", "url": "https://www.xverum.com/jobs-datasets/", "title": "Jobs Datasets", "quote": "Track 9M job posts, pre-processed and ready for your platform."}
+      ]
+    },
+    {
+      "name": "DataForSEO",
+      "url": "https://dataforseo.com",
+      "type": "job-data",
+      "niche": "SEO and marketing data APIs, including a Google Jobs SERP API",
+      "countries_served": [],
+      "business_model": "pay per SERP (standard queue listed from $0.60 per 1K SERPs)",
+      "sources": [
+        {"field": "existence", "url": "https://dataforseo.com/about-us", "title": "About DataForSEO", "quote": "At DataForSEO, we are experts in providing holistic data solutions that empower businesses with invaluable SEO and marketing insights."},
+        {"field": "business_model", "url": "https://dataforseo.com/pricing/serp/google-jobs-serp-api", "title": "Google Jobs SERP API pricing", "quote": "Each request returns one SERP (search engine results page) of up to 10 results, and you can request up to 200 results with the depth parameter."},
+        {"field": "note", "url": "https://dataforseo.com/pricing/serp/google-jobs-serp-api", "title": "Google Jobs SERP API pricing", "quote": "Google Jobs SERP API delivers results from the Google Jobs search engine: job listings for any keyword, location, and language, including job titles, employers, salaries, locations, and apply links."}
+      ]
+    },
+    {
+      "name": "SerpApi",
+      "url": "https://serpapi.com",
+      "type": "job-data",
+      "niche": "search engine results API including a Google Jobs results API",
+      "countries_served": [],
+      "business_model": "free plan, monthly subscriptions and enterprise plans",
+      "api_status": "public-key",
+      "api_docs_url": "https://serpapi.com/google-jobs-api",
+      "sources": [
+        {"field": "existence", "url": "https://serpapi.com", "title": "SerpApi homepage", "quote": "Scrape Google and other search engines from our fast, easy, and complete API."},
+        {"field": "business_model", "url": "https://serpapi.com/pricing", "title": "SerpApi pricing", "quote": "Start for free, upgrade as you grow, or contact our team about an enterprise plan tailored to your volume, performance, and compliance needs."},
+        {"field": "api_status", "url": "https://serpapi.com/pricing", "title": "SerpApi pricing", "quote": "Start for free, upgrade as you grow, or contact our team about an enterprise plan tailored to your volume, performance, and compliance needs."},
+        {"field": "note", "url": "https://serpapi.com/google-jobs-api", "title": "Google Jobs API", "quote": "The API endpoint is https://serpapi.com/search?engine=google_jobs Head to the playground for a live and interactive demo."}
+      ]
+    },
+    {
+      "name": "Decodo",
+      "url": "https://decodo.com",
+      "type": "job-data",
+      "niche": "web scraping platform with a Google Jobs scraper API",
+      "countries_served": [],
+      "business_model": "pay per use",
+      "sources": [
+        {"field": "existence", "url": "https://decodo.com/scraping/google-jobs", "title": "Google Jobs Scraper API", "quote": "Decodo’s Google Jobs Scraper API extracts job titles, salaries, employers, and posting dates at scale, powered by 125M+ IPs in 195+ locations with 99.99% uptime."},
+        {"field": "business_model", "url": "https://decodo.com/scraping/google-jobs", "title": "Google Jobs Scraper API", "quote": "Decodo's Google Jobs scraper API provides direct programmatic access to publicly visible job listing data with a flexible pricing model, where you only pay for what you actually use."}
+      ]
+    },
+    {
+      "name": "Grepsr",
+      "url": "https://www.grepsr.com",
+      "type": "job-data",
+      "niche": "managed web scraping service with jobs and human capital datasets",
+      "countries_served": [],
+      "business_model": "custom quote; one-time extractions priced on data records",
+      "sources": [
+        {"field": "existence", "url": "https://www.grepsr.com/industries/jobs-human-capital/", "title": "Jobs & Human Capital", "quote": "Gain access to extensive job market data that enhances your recruitment strategies and improves hiring outcomes."},
+        {"field": "business_model", "url": "https://www.grepsr.com/pricing-details/", "title": "Grepsr pricing", "quote": "Work with our experts to build a custom data pipeline for your projects."},
+        {"field": "note", "url": "https://www.grepsr.com/industries/jobs-human-capital/", "title": "Jobs & Human Capital", "quote": "Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns."}
+      ]
+    },
+    {
+      "name": "Arbeitnow",
+      "url": "https://www.arbeitnow.com",
+      "type": "job-data",
+      "niche": "free job listings API from a European job board, mostly from ATS sources",
+      "countries_served": [],
+      "api_status": "public-open",
+      "api_docs_url": "https://www.arbeitnow.com/blog/job-board-api",
+      "sources": [
+        {"field": "existence", "url": "https://www.arbeitnow.com/blog/job-board-api", "title": "Job Board API", "quote": "Today, I'm happy to open up a free Job Board API that contains some of the latest jobs in Europe."},
+        {"field": "api_status", "url": "https://www.arbeitnow.com/blog/job-board-api", "title": "Job Board API", "quote": "You can find the Free Job Search API on the job board, requires no API key and API has been documented."}
+      ]
+    }
+  ],
+  "blocked": [
+    {"name": "LinkUp", "url": "https://www.linkup.com", "reason": "Cloudflare security challenge (HTTP 403) in the fetch and in the browser reader"}
+  ],
+  "queue": [
+    {"name": "iQuery", "url": "", "reason": "Named on a Datarade listing as a job postings data seller; its own website was not identified in search results"}
+  ]
+}

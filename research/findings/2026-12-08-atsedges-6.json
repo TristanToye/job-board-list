@@ -1,0 +1,169 @@
+{
+  "mode": "relationships",
+  "edges": [
+    {
+      "from": "ApplicantStack",
+      "from_url": "https://www.applicantstack.com",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.applicantstack.com/partners/",
+        "title": "Partners",
+        "quote": "Post your job for free to LinkedIn Jobs and leverage the power of the LinkedIn professional networking platform."
+      }
+    },
+    {
+      "from": "ApplicantStack",
+      "from_url": "https://www.applicantstack.com",
+      "to": "CareerBuilder",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.applicantstack.com/partners/",
+        "title": "Partners",
+        "quote": "Get in front of the best and brightest job candidates with CareerBuilder’s Job Postings. Post from ApplicantStack with a Careerbuilder account."
+      }
+    },
+    {
+      "from": "ApplicantStack",
+      "from_url": "https://www.applicantstack.com",
+      "to": "Monster",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.applicantstack.com/partners/",
+        "title": "Partners",
+        "quote": "Post from ApplicantStack with a Monster account."
+      }
+    },
+    {
+      "from": "ApplicantStack",
+      "from_url": "https://www.applicantstack.com",
+      "to": "Dice",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.applicantstack.com/partners/",
+        "title": "Partners",
+        "quote": "Dice.com is a career website that serves information technology and engineering professionals. Post from ApplicantStack with a Dice.com account."
+      }
+    },
+    {
+      "from": "ApplicantStack",
+      "from_url": "https://www.applicantstack.com",
+      "to": "Glassdoor",
+      "to_url": "https://www.glassdoor.com/",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.applicantstack.com/partners/",
+        "title": "Partners",
+        "quote": "Glassdoor helps people find a job and company they love. Post for free from ApplicantStack."
+      }
+    },
+    {
+      "from": "Factorial ATS",
+      "from_url": "https://factorial.com/talent",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://factorial.com/apps",
+        "title": "Integrations with Factorial",
+        "quote": "Enhance your talent acquisition process with LinkedIn."
+      }
+    },
+    {
+      "from": "Factorial ATS",
+      "from_url": "https://factorial.com/talent",
+      "to": "Recruitee",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://factorial.com/apps",
+        "title": "Integrations with Factorial",
+        "quote": "Recruitee Automate hiring and onboarding with efficient new hire data transfers."
+      }
+    },
+    {
+      "from": "ClearCompany",
+      "from_url": "https://www.clearcompany.com",
+      "to": "Indeed",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://clearcompany.com/capabilities/integrations/page/4",
+        "title": "Integrations library, page 4",
+        "quote": "Indeed Find top-notch candidates for your business while streamlining the interviewing process."
+      }
+    },
+    {
+      "from": "ClearCompany",
+      "from_url": "https://www.clearcompany.com",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://clearcompany.com/capabilities/integrations",
+        "title": "HR Software Integrations & Connected Ecosystem",
+        "quote": "Post new jobs and increase applications with LinkedIn Recruiter System Connect and Apply Connect integrations."
+      }
+    },
+    {
+      "from": "ClearCompany",
+      "from_url": "https://www.clearcompany.com",
+      "to": "JobTarget",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://clearcompany.com/capabilities/integrations/page/5",
+        "title": "Integrations library, page 5",
+        "quote": "JobTarget offers automated job posting distribution and paid job sponsorships across thousands of job boards, integrated with ClearCo's ATS."
+      }
+    },
+    {
+      "from": "ClearCompany",
+      "from_url": "https://www.clearcompany.com",
+      "to": "Glassdoor",
+      "to_url": "https://www.glassdoor.com/",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://clearcompany.com/capabilities/integrations/page/3",
+        "title": "Integrations library, page 3",
+        "quote": "Glassdoor One of the world's largest job and recruiting sites."
+      }
+    },
+    {
+      "from": "ClearCompany",
+      "from_url": "https://www.clearcompany.com",
+      "to": "Monster",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://clearcompany.com/capabilities/integrations/page/5",
+        "title": "Integrations library, page 5",
+        "quote": "Monster Connecting people and job opportunities."
+      }
+    },
+    {
+      "from": "ClearCompany",
+      "from_url": "https://www.clearcompany.com",
+      "to": "ZipRecruiter",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://clearcompany.com/capabilities/integrations/page/9",
+        "title": "Integrations library, page 9",
+        "quote": "ZipRecruiter A leading online employment marketplace."
+      }
+    }
+  ],
+  "blocked": [],
+  "queue": [
+    {
+      "name": "Google for Jobs",
+      "url": "",
+      "reason": "Named in ApplicantStack Job Distribution section; the page does not say jobs are posted to it, and its site was not read"
+    }
+  ]
+}
