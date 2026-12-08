@@ -1,0 +1,64 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Workforce Australia",
+      "url": "https://www.workforceaustralia.gov.au/",
+      "primary_language": "en",
+      "business_model": "free",
+      "notes": "Employer page says hiring services are free. Language is English. Parent department, headquarters, API and ingest methods not stated on pages read.",
+      "sources": [
+        {"field": "business_model", "url": "https://www.workforceaustralia.gov.au/businesses", "title": "Recruit for your business", "quote": "Find and hire staff using our free services."},
+        {"field": "languages", "url": "https://www.workforceaustralia.gov.au/", "title": "Homepage", "quote": "Workforce Australia is a place Australians can search and apply for jobs or find more information on their pathway to employment."}
+      ]
+    },
+    {
+      "name": "Werken voor Nederland",
+      "url": "https://www.werkenvoornederland.nl",
+      "primary_language": "nl",
+      "parent": "Organisatie en Personeel Rijk (O&P Rijk)",
+      "notes": "Colofon names O&P Rijk as the platform operator. Dutch language confirmed by homepage text. Head office, pricing, API and ingest methods not stated on pages read.",
+      "sources": [
+        {"field": "parent", "url": "https://www.werkenvoornederland.nl/colofon", "title": "Colofon", "quote": "De site Werkenvoornederland.nl is een platform van Organisatie en Personeel Rijk (O&P Rijk)"},
+        {"field": "languages", "url": "https://www.werkenvoornederland.nl/", "title": "Homepage", "quote": "Je draagt bij aan onderwerpen als veiligheid, wonen, onderwijs en zorg, en helpt bouwen aan een duurzame, digitale en rechtvaardige samenleving."}
+      ]
+    },
+    {
+      "name": "Sharjah Department of Human Resources job seekers service",
+      "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers",
+      "primary_language": "en",
+      "parent": "Government of Sharjah, Department of Human Resources",
+      "notes": "Footer names the Government of Sharjah, Department of Human Resources. English page with an Arabic version link. Business model, API and ingest methods not stated on the page read.",
+      "sources": [
+        {"field": "parent", "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers", "title": "Footer copyright", "quote": "All rights reserved to the Government of Sharjah, Department of Human Resources"},
+        {"field": "languages", "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers", "title": "Job seekers services page", "quote": "If you have any questions about the service, please contact info@hr.sharjah.ae or call 065078806"}
+      ]
+    },
+    {
+      "name": "ANOFM (Romanian public employment service)",
+      "url": "https://www.anofm.ro",
+      "primary_language": "ro",
+      "languages_supported": ["ro", "en", "de", "fr", "hu"],
+      "hq_country": "RO",
+      "parent": "Ministerul Muncii, Familiei, Protecţiei Sociale şi Persoanelor Vârstnice",
+      "notes": "Agency is under the Ministry of Labour, Family, Social Protection and Elderly Persons per its statute page. Central headquarters address in Bucharest is listed on the contact page. Employer fees, API and ingest methods not stated on pages read.",
+      "sources": [
+        {"field": "parent", "url": "https://www.anofm.ro/legislatie-institutionala/", "title": "Legislatie institutionala (statute)", "quote": "aflată sub autoritatea Ministerului Muncii, Familiei, Protecţiei Sociale şi Persoanelor Vârstnice"},
+        {"field": "existence", "url": "https://www.anofm.ro/contact/", "title": "Contact page", "quote": "Sediul Central: Strada Avalanşei nr. 20-22, Sector 4, Bucureşti 040305"},
+        {"field": "languages", "url": "https://www.anofm.ro", "title": "Homepage", "quote": "Conținutul acestui material nu reprezintă în mod obligatoriu poziția oficială a Uniunii Europene sau a Guvernului României."},
+        {"field": "languages", "url": "https://www.anofm.ro", "title": "Homepage language switcher", "quote": "RO EN DE FR HU"}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "Workforce Australia", "url": "https://www.workforceaustralia.gov.au/", "outcome": "partially-verified", "fields_not_found": ["hq_country", "parent", "api_status", "ingest_methods", "languages"], "method": "browser", "note": "HTTP 200 on homepage, employer and contact pages. Employer hiring services are stated as free; no parent department name, API or language switcher found."},
+    {"name": "Werken voor Nederland", "url": "https://www.werkenvoornederland.nl", "outcome": "partially-verified", "fields_not_found": ["hq_country", "business_model", "api_status", "ingest_methods", "languages"], "method": "browser", "note": "HTTP 200 on homepage, colofon and contact pages. Colofon confirms the O&P Rijk platform operator; no pricing, head office or API text found."},
+    {"name": "Sharjah Department of Human Resources job seekers service", "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers", "outcome": "partially-verified", "fields_not_found": ["hq_country", "business_model", "api_status", "ingest_methods", "languages"], "method": "mixed", "note": "Browser reader timed out once, then returned HTTP 200 on retry. Footer names the Government of Sharjah Department of Human Resources; no employer fees, API or head office found."},
+    {"name": "ANOFM (Romanian public employment service)", "url": "https://www.anofm.ro", "outcome": "partially-verified", "fields_not_found": ["business_model", "api_status", "ingest_methods", "partner_program"], "method": "browser", "note": "HTTP 200 on 7 pages. Statute names the supervising ministry and contact page gives the central headquarters; employer pages state no posting fees, API or ingest method."},
+    {"name": "Agencia Publica de Empleo del SENA", "url": "https://ape.sena.edu.co", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "Browser reader returned a security policy block page (Pagina Web Bloqueada); fetch tool returned a page that could not be quoted verbatim."}
+  ],
+  "blocked": [
+    {"name": "Agencia Publica de Empleo del SENA", "url": "https://ape.sena.edu.co", "reason": "Browser reader returned a security policy block page"}
+  ]
+}
