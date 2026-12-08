@@ -1,0 +1,70 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "CIEE",
+      "url": "https://portal.ciee.org.br",
+      "partner_program": "yes",
+      "partner_url": "https://portal.ciee.org.br/quero-ser-parceiro",
+      "notes": "Partner page is a form for institutions with existing or prospective partnerships. No API, integration or job feed is described.",
+      "sources": [
+        {"field": "partner_program", "url": "https://portal.ciee.org.br/quero-ser-parceiro", "title": "Partner form", "quote": "Sua Instituição de Ensino já tem alguma parceria com CIEE?"}
+      ]
+    },
+    {
+      "name": "Landing.jobs",
+      "url": "https://landing.jobs",
+      "ingest_methods": ["ATS integration"],
+      "notes": "Employer page says the platform plugs into an existing ATS. No API, developer page or partner program text was found.",
+      "sources": [
+        {"field": "ingest_methods", "url": "https://landing.jobs/employers", "title": "Employers page", "quote": "Plug Landing.Jobs into your existing ATS and keep everything aligned, updated, and running smoothly."}
+      ]
+    },
+    {
+      "name": "PandoLogic",
+      "url": "https://pandologic.com",
+      "partner_program": "yes",
+      "partner_url": "https://pandologic.com/partners/",
+      "notes": "Partners page offers partnership options and links to a partner signup. No API, XML feed or developer documentation was found.",
+      "sources": [
+        {"field": "partner_program", "url": "https://pandologic.com/partners/", "title": "Partners page", "quote": "Partnering with complementary innovators has never made better business sense."}
+      ]
+    },
+    {
+      "name": "DirectEmployers Association",
+      "url": "https://directemployers.org",
+      "partner_program": "yes",
+      "partner_url": "https://directemployers.org/partnerships/",
+      "notes": "Partnerships page describes partnership access and a request form for partners. No API, XML feed or developer documentation was found.",
+      "sources": [
+        {"field": "partner_program", "url": "https://directemployers.org/partnerships/", "title": "Partnerships page", "quote": "Partner with DirectEmployers and gain immediate access to 1,100+ top employers committed to equal employment opportunities."},
+        {"field": "partner_program", "url": "https://directemployers.org/become-a-partner/", "title": "Become a partner page", "quote": "Fill out the form and someone from our partnerships team will review your request."}
+      ]
+    },
+    {
+      "name": "Expr3ss!",
+      "url": "https://expr3ss.com/",
+      "business_model": "subscription",
+      "notes": "Pricing page describes one fixed subscription. No API, job feed or partner program text was found; the FAQ question on third-party connections has no answer on the page.",
+      "sources": [
+        {"field": "business_model", "url": "https://expr3ss.com/pricing", "title": "Pricing page", "quote": "One fixed subscription, with any setup fees and usage-based charges explained upfront."}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "Kleinanzeigen", "url": "https://www.kleinanzeigen.de/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods", "languages"], "method": "fetch", "note": "Homepage read; no API, developer or partner text was found and no language switcher was shown."},
+    {"name": "Randstad", "url": "https://www.randstad.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods", "languages"], "method": "fetch", "note": "Homepage footer has no API, developer or partner links; the /developers path returned HTTP 404."},
+    {"name": "CIEE", "url": "https://portal.ciee.org.br", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "fetch", "note": "Partner form page confirmed; it states no API, integration or job feed."},
+    {"name": "Duunitori", "url": "https://duunitori.fi", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "fetch", "note": "Homepage and footer have no API, developer or partner text; only a free posting link was found."},
+    {"name": "CareerBeacon", "url": "https://www.careerbeacon.com", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "HTTP 403 Cloudflare security challenge in fetch; browser reader also reported blocked."},
+    {"name": "Landing.jobs", "url": "https://landing.jobs", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program", "languages"], "method": "fetch", "note": "Employers page confirms an ATS integration; no API, developer or partner program text was found."},
+    {"name": "PandoLogic", "url": "https://pandologic.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "fetch", "note": "Partners page confirmed; no API, XML feed or developer documentation was found."},
+    {"name": "DirectEmployers Association", "url": "https://directemployers.org", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "fetch", "note": "Partnerships page confirmed; no API, XML feed or developer documentation was found, and the become-a-partner page is a form."},
+    {"name": "Cloz", "url": "https://cloz.uz/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "fetch", "note": "Homepage and ATS page have no API, developer or partner link; intake is described only as Telegram and bot based."},
+    {"name": "Expr3ss!", "url": "https://expr3ss.com/", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program", "languages"], "method": "fetch", "note": "Pricing page confirmed as a subscription; no API, feed or partner program text was found."}
+  ],
+  "blocked": [
+    {"name": "CareerBeacon", "url": "https://www.careerbeacon.com", "reason": "HTTP 403 Cloudflare challenge; browser reader reported blocked"}
+  ]
+}
