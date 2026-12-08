@@ -167,7 +167,7 @@ MARK = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="1
 NAV_GROUPS = [
     ("Explore", [("Directory", "", "Every entry"), ("Regions", "regions/", "Where boards are based"), ("Countries", "countries/", "By country"), ("Languages", "languages/", "By language"), ("Types", "tags/", "Boards, ATS, staffing and more")]),
     ("Connect", [("APIs", "api/", "Who has one"), ("Integrations", "integrations/", "What plugs into what"), ("ATS systems", "ats/", "Hiring platforms and their feeds"), ("Job distribution", "distribution/", "Multiposting platforms")]),
-    ("Understand", [("Ecosystem", "ecosystem/", "How jobs flow to candidates"), ("Owners", "owners/", "Who owns what"), ("Rankings", "rankings/", "By web reach"), ("Timeline", "timeline/", "Deals and launches"), ("Closed", "closed/", "Closed, acquired and merged")]),
+    ("Understand", [("Ecosystem", "ecosystem/", "How jobs flow to candidates"), ("Graph", "graph/", "Explore every link visually"), ("Owners", "owners/", "Who owns what"), ("Rankings", "rankings/", "By web reach"), ("Timeline", "timeline/", "Deals and launches"), ("Closed", "closed/", "Closed, acquired and merged")]),
 ]
 FOOT_GROUPS = NAV_GROUPS + [("About", [("About and method", "about/", ""), ("Research log", "changelog/", ""), ("Job data APIs", "job-data-apis/", ""), ("Downloads (CSV)", "downloads/job_boards.csv", ""), ("For AI systems", "llms.txt", "")])]
 def _cur(path, canonical):
@@ -764,6 +764,93 @@ md_eco = ("# The hiring ecosystem map\n\nDocumented connections between applican
           + f'\n\nCanonical page: {BASE}/ecosystem/\n')
 write("ecosystem/index.html", layout(1, f"The hiring ecosystem map: how ATS systems, distribution platforms and job boards connect | {NAME}",
     f"Documented connections between applicant tracking systems, job distribution platforms and job boards: who sends jobs to whom, with a source for every link.", eco_body, "/ecosystem/", itemlist([by_id[i] for i, _ in deg_all.most_common(30) if i in by_id], 1), noindex=len(REL) < 10, md=len(REL) >= 10), indexed=len(REL) >= 10, md=md_eco, kind="tag")
+# ---------- knowledge graph ----------
+GCAT_LABEL = {"ats": "Applicant tracking systems", "dist": "Job distribution platforms", "board": "Job boards and aggregators", "owner": "Owners and groups", "other": "Staffing, HR tech and data", "ext": "Not yet in the directory"}
+def gcat(b):
+    t = b["type"]; tg = set(tags_of("board", b["id"]))
+    if t == "ats": return "ats"
+    if t in ("multiposting", "programmatic-distribution", "feed-aggregator") or "job-distribution" in tg: return "dist"
+    if "board" in t or "aggregator" in t or t in ("government", "freelance-platform"): return "board"
+    return "other"
+G_NODES, G_EDGES = {}, []
+def gnode_board(i):
+    k = "b:" + i
+    if k not in G_NODES:
+        b = by_id[i]; G_NODES[k] = {"id": k, "name": b["name"], "cat": gcat(b), "type": type_label(b), "cc": split(b["countries_served"])[:1][0] if split(b["countries_served"]) else "", "url": f"boards/{i}/"}
+    return k
+OWNER_BOARD = {oid: oid for oid in OWNERS if oid in by_id}
+def gnode_owner(oid):
+    if oid in OWNER_BOARD:
+        k = gnode_board(OWNER_BOARD[oid]); G_NODES[k]["owner"] = f"owners/{oid}/"; return k
+    k = "o:" + oid
+    if k not in G_NODES: o = OWNERS[oid]; G_NODES[k] = {"id": k, "name": o["name"], "cat": "owner", "type": "Owner or group", "cc": o.get("country", ""), "url": f"owners/{oid}/"}
+    return k
+def gnode_ext(name):
+    k = "x:" + slug(name)
+    if k not in G_NODES: G_NODES[k] = {"id": k, "name": name, "cat": "ext", "type": "Not yet in the directory", "cc": "", "url": ""}
+    return k
+_bname = {b["name"].lower(): b["id"] for b in boards}
+_oname = {}
+for oid, o in OWNERS.items():
+    for n in [o["name"]] + split(o.get("aliases", "")): _oname[n.lower()] = oid
+def gresolve(i, name):
+    if i and i in by_id: return gnode_board(i)
+    if i and i in OWNERS: return gnode_owner(i)
+    n = (name or "").strip(); low = n.lower()
+    if low in _bname: return gnode_board(_bname[low])
+    if low in _oname: return gnode_owner(_oname[low])
+    return gnode_ext(n) if n else None
+def gedge(s, t, kind, src, q, label=""):
+    if s and t and s != t: G_EDGES.append({"s": s, "t": t, "k": kind, "src": src, "q": _trim(q or "", 160), **({"l": label} if label else {})})
+for x in REL:
+    gedge(gresolve(x["from_id"], x["from_name"]), gresolve(x["to_id"], x["to_name"]), "send" if x["relation"] == "sends-jobs-to" else "int", x["source_url"], x["quote"])
+for h in HOLD:
+    if h["relation"] == "former" or h["owner_id"] not in OWNERS: continue
+    gedge(gnode_owner(h["owner_id"]), gresolve(h["board_id"], h["holding_name"]), "own", h["source_url"], h["quote"], h["relation"].replace("-", " "))
+for lf in LIFE:
+    if lf["status"] in ("acquired", "merged") and lf["successor_name"]:
+        gedge(gresolve(lf["successor_id"], lf["successor_name"]), gresolve(lf["board_id"], lf["name"]), "acq", lf["source_url"], lf["quote"], (lf["status"] + (" " + lf["year"] if lf["year"] else "")))
+# drop duplicate edges (same pair and kind), keep the first source
+_seen = set(); G_EDGES = [x for x in G_EDGES if not ((x["s"], x["t"], x["k"]) in _seen or _seen.add((x["s"], x["t"], x["k"])))]
+gdeg = collections.Counter()
+for x in G_EDGES: gdeg[x["s"]] += 1; gdeg[x["t"]] += 1
+G_NODES = {k: {**v, "deg": gdeg[k]} for k, v in G_NODES.items() if gdeg[k]}
+(OUT/"graph").mkdir(parents=True, exist_ok=True)
+(OUT/"graph"/"data.json").write_text(json.dumps({"generated": TODAY, "cats": GCAT_LABEL, "nodes": list(G_NODES.values()), "edges": G_EDGES}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+shutil.copy(ROOT/"site_src"/"graph.js", OUT/"assets"/"graph.js"); shutil.copy(ROOT/"site_src"/"vendor"/"d3.min.js", OUT/"assets"/"d3.min.js"); shutil.copy(ROOT/"site_src"/"vendor"/"d3-LICENSE.txt", OUT/"assets"/"d3-LICENSE.txt")
+gk = collections.Counter(x["k"] for x in G_EDGES); gc = collections.Counter(v["cat"] for v in G_NODES.values())
+G_KIND = {"send": ("sends jobs to", "receives jobs from"), "int": ("integrates with", "integrates with"), "own": ("owns", "owned by"), "acq": ("acquired", "acquired by")}
+def _gl(k): n = G_NODES[k]; return f'<a href="../{e(n["url"])}">{e(n["name"])}</a>' if n["url"] else e(n["name"])
+def _hub(k):
+    outs = collections.defaultdict(list)
+    for x in G_EDGES:
+        if x["s"] == k: outs[G_KIND[x["k"]][0]].append(x["t"])
+        elif x["t"] == k: outs[G_KIND[x["k"]][1]].append(x["s"])
+    parts = "; ".join(f'{lbl} ' + ", ".join(_gl(t) for t in sorted(set(v), key=lambda t: -G_NODES[t]["deg"])[:12]) + (f" and {len(set(v)) - 12} more" if len(set(v)) > 12 else "") for lbl, v in sorted(outs.items(), key=lambda kv: -len(kv[1])))
+    return f'<li><strong>{_gl(k)}</strong> <span class="muted small">{e(G_NODES[k]["type"])}, {G_NODES[k]["deg"]} links</span><br>{parts}</li>'
+hubs = [k for k, _ in gdeg.most_common() if k in G_NODES and G_NODES[k]["cat"] != "ext"][:24]
+KIND_KEY = (("send", "Sends jobs to", "solid line with an arrow"), ("int", "Integrates with", "dashed line"), ("own", "Owns", "thick line"), ("acq", "Acquired or merged into", "dotted line"))
+legend_nodes = "".join(f'<button type="button" class="gk-cat" data-cat="{c}" aria-pressed="true"><span class="gk-sw gk-{c}" aria-hidden="true"></span>{e(GCAT_LABEL[c])} <span class="muted">{gc[c]}</span></button>' for c in ("ats", "dist", "board", "owner", "other", "ext") if gc[c])
+legend_edges = "".join(f'<label class="gk-edge"><input type="checkbox" data-kind="{k}" checked><span class="gk-ln gk-ln-{k}" aria-hidden="true"></span>{e(l)} <span class="muted">{gk[k]}</span></label>' for k, l, _ in KIND_KEY if gk[k])
+graph_body = (f'<div class="wrap"><h1>The hiring ecosystem graph</h1><p class="lede">Explore how {len(G_NODES)} applicant tracking systems, distribution platforms, job boards and their owners connect, through {len(G_EDGES)} documented links. Every link comes from a page on one party\'s own site or a cited reference. Search for a name, or select any node to see what it connects to and the source for each link.</p></div>'
+    f'<section class="graphapp" aria-label="Interactive ecosystem graph">'
+    f'<div class="wrap gctl"><label class="gsearch">Find<input id="gsearch" type="search" list="gnames" placeholder="Indeed, Workday, SEEK..." autocomplete="off"></label><datalist id="gnames"></datalist>'
+    f'<label class="gopt"><input type="checkbox" id="gext"> Show partners not yet in the directory</label>'
+    f'<label class="gopt">Hide nodes with fewer than <select id="gmin"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="5">5</option></select> links</label>'
+    f'<button type="button" id="greset" class="gbtn">Reset view</button></div>'
+    f'<div class="wrap gkey"><div class="gk-row" role="group" aria-label="Show or hide node types">{legend_nodes}</div><div class="gk-row" role="group" aria-label="Show or hide link types">{legend_edges}</div></div>'
+    f'<div class="gstage"><canvas id="gcanvas" role="img" aria-label="Network graph of the hiring ecosystem. Use the search box or the lists below this graph to explore it without a pointer."></canvas><div id="gtip" class="gtip" hidden></div>'
+    f'<aside id="gpanel" class="gpanel" aria-live="polite"><p class="muted">Select a node to see its connections. Drag to move, scroll or pinch to zoom.</p></aside>'
+    f'<noscript><p class="wrap">The interactive graph needs JavaScript. The lists below and the <a href="../ecosystem/">ecosystem map</a> show the same connections.</p></noscript></div></section>'
+    f'<div class="wrap"><h2>How to read the graph</h2><p>Node colour shows the role: applicant tracking systems in blue, distribution platforms in orange, job boards and aggregators in green. Owners are dark squares, staffing, HR tech and data companies are grey diamonds, and names not yet in the directory are hollow rings. Larger nodes have more documented links. ' + " ".join(f'A {d} means {l.lower()}.' for _, l, d in KIND_KEY) + ' A missing link means we have not found it stated, not that it does not exist.</p>'
+    f'<h2>The biggest hubs and what they connect to</h2><ul class="plainlist ghubs">{"".join(_hub(k) for k in hubs)}</ul>'
+    f'<p class="muted small">Sources: platform integration pages for jobs and integrations, cited owner and lifecycle records for ownership and acquisitions. The full list of job connections is on the <a href="../ecosystem/">ecosystem map</a>, ownership on <a href="../owners/">owners</a> and deals on the <a href="../timeline/">timeline</a>. Graph data: <a href="data.json">data.json</a>. Drawn with <a href="https://d3js.org" rel="noopener nofollow">D3</a> (ISC licence).</p></div>'
+    f'<script src="../assets/d3.min.js" defer></script><script src="../assets/graph.js" defer></script>')
+md_graph = ("# The hiring ecosystem graph\n\n" + f"{len(G_NODES)} organisations and {len(G_EDGES)} documented links: job feeds, integrations, ownership and acquisitions.\n\n"
+    + "\n".join(f'- {G_NODES[x["s"]]["name"]} {G_KIND[x["k"]][0]} {G_NODES[x["t"]]["name"]} ({x["src"]})' for x in G_EDGES if x["s"] in G_NODES and x["t"] in G_NODES) + f"\n\nCanonical page: {BASE}/graph/\n")
+write("graph/index.html", layout(1, f"Hiring ecosystem graph: how ATS, job boards, distributors and owners connect | {NAME}",
+    f"Interactive knowledge graph of {len(G_NODES)} hiring platforms and {len(G_EDGES)} cited links: which ATS sends jobs to which boards, who owns whom, and who acquired whom.",
+    graph_body, "/graph/", itemlist([by_id[k[2:]] for k in hubs if k.startswith("b:")][:30], 1), md=True, wide=True), md=md_graph, kind="tag")
 # ---------- closed, acquired and merged ----------
 def life_li(lf):
     nm = f'<a href="../boards/{e(lf["board_id"])}/"><strong>{e(lf["name"])}</strong></a>' if lf["board_id"] in by_id else f'<strong>{e(lf["name"])}</strong>'
