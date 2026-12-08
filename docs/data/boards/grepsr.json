@@ -19,13 +19,13 @@
  "business_model": "custom quote; one-time extractions priced on data records",
  "api_status": "unknown",
  "api_docs_url": "",
- "partner_program": "unknown",
- "partner_url": "",
+ "partner_program": "yes",
+ "partner_url": "https://www.grepsr.com/partner-with-grepsr/",
  "ingest_methods": [],
- "notes": "Site says: \"Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.\"",
+ "notes": "Site says: \"Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.\" The API page offers custom scraper APIs through a Request Custom API button, with no public documentation page found. The partner page lists a Grepsr Partner Program. No headquarters, founding year, parent company or language options were stated on the pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/grepsr/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "",
   "label": "Not in top 1M",
@@ -34,9 +34,18 @@
   "source": "Majestic Million (CC BY 3.0)",
   "list_date": "2026-11-23"
  },
- "tags": [],
+ "tags": [
+  "partner-program"
+ ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "grepsr",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;languages",
+  "note": "Home, pricing, API, about, contact and partner pages read with HTTP 200; no headquarters, founding year or parent stated, and Terms of Service link URL not exposed by the reader.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -62,6 +71,14 @@
    "title": "Jobs & Human Capital",
    "accessed": "2026-12-08",
    "quote": "Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.grepsr.com/partner-with-grepsr/",
+   "title": "Partner with Grepsr",
+   "accessed": "2026-12-08",
+   "quote": "Grepsr Partner Program connects data professionals from around the world to deliver cutting-edge solutions",
    "quote_check": "ok"
   }
  ]

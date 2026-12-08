@@ -18,11 +18,11 @@
  "parent": "",
  "business_model": "",
  "api_status": "unknown",
- "api_docs_url": "",
+ "api_docs_url": "https://developers.explorium.ai/",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Site says: \"The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.\" Site says: \"This information is sourced from employment records, job postings, and public workforce data to provide real-time visibility into corporate workforce dynamics.\"",
+ "notes": "Site says: \"The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.\" Site says: \"This information is sourced from employment records, job postings, and public workforce data to provide real-time visibility into corporate workforce dynamics.\" The developer docs describe the AgentSource v2 API and say requests use an api_key header, but the pages read do not say how a key is obtained, so api_status is left out. The homepage says AgentSource will be discontinued on December 2, 2026, while the company site remains live. The privacy policy a",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/explorium/",
  "indexable": false,
@@ -40,8 +40,8 @@
   "board_id": "explorium",
   "reviewed": "2026-12-08",
   "outcome": "partially-verified",
-  "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program",
-  "note": "Workforce trends endpoint docs show an api_key header; how a key is obtained is not stated on the pages read.",
+  "fields_not_found": "hq_country;founded;parent;languages;business_model;api_status;partner_program",
+  "note": "Home, about, terms, privacy and developer pages read with HTTP 200; API docs found, site notes AgentSource discontinuation on December 2, 2026, but no founding, parent or access process stated.",
   "method": "browser"
  },
  "owners": [],
@@ -61,6 +61,14 @@
    "title": "Workforce trends by company department",
    "accessed": "2026-12-08",
    "quote": "The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://developers.explorium.ai/",
+   "title": "AgentSource v2 API docs",
+   "accessed": "2026-12-08",
+   "quote": "AgentSource v2 is a full re-cut of the API surface",
    "quote_check": "ok"
   }
  ]

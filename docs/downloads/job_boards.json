@@ -17267,11 +17267,11 @@
   "parent": "",
   "business_model": "",
   "api_status": "unknown",
-  "api_docs_url": "",
+  "api_docs_url": "http://docs.thinknum.com",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "Site says: \"By tracking who and where a company is looking to hire, this dataset serves as an indicator on whether a company is growing or contracting.\" Site says: \"Use Thinknum Alternative Data to discover movements across 35+ datasets covering public and private companies.\"",
+  "notes": "Site says: \"By tracking who and where a company is looking to hire, this dataset serves as an indicator on whether a company is growing or contracting.\" Site says: \"Use Thinknum Alternative Data to discover movements across 35+ datasets covering public and private companies.\" Referral partner program and API documentation linked; headquarters, founding date, parent company, pricing and language options not stated on pages read. API documentation does not say how a token is obtained.",
   "confidence": "partially-verified"
  },
  {
@@ -17315,13 +17315,13 @@
   "niche": "B2B datasets including a jobs dataset of daily job postings",
   "segment": "",
   "parent": "",
-  "business_model": "",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "business_model": "credit subscription with free tier",
+  "api_status": "public-key",
+  "api_docs_url": "https://ask.xverum.com/docs/overview",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "Site says: \"Track 9M job posts, pre-processed and ready for your platform.\"",
+  "notes": "Site says: \"Track 9M job posts, pre-processed and ready for your platform.\" Free tier of 200 credits per month with no card; REST API authenticated with an x-api-key header. Headquarters, founding date, parent company and partner program not stated on pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -17342,11 +17342,11 @@
   "parent": "",
   "business_model": "pay per SERP (standard queue listed from $0.60 per 1K SERPs)",
   "api_status": "unknown",
-  "api_docs_url": "",
+  "api_docs_url": "https://docs.dataforseo.com/v3",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "Site says: \"Google Jobs SERP API delivers results from the Google Jobs search engine: job listings for any keyword, location, and language, including job titles, employers, salaries, locations, and apply links.\"",
+  "notes": "Site says: \"Google Jobs SERP API delivers results from the Google Jobs search engine: job listings for any keyword, location, and language, including job titles, employers, salaries, locations, and apply links.\" Pay-as-you-go API pricing; affiliate program via PartnerStack. Office addresses in Tallinn and Kharkiv are not labelled headquarters; no founding date or parent company stated.",
   "confidence": "partially-verified"
  },
  {
@@ -17380,7 +17380,7 @@
   "url": "https://decodo.com",
   "domains": "",
   "type": "job-data",
-  "hq_country": "",
+  "hq_country": "LT",
   "founded": "",
   "markets": "",
   "countries_served": "ZZ",
@@ -17391,12 +17391,12 @@
   "segment": "",
   "parent": "",
   "business_model": "pay per use",
-  "api_status": "unknown",
-  "api_docs_url": "",
+  "api_status": "public-key",
+  "api_docs_url": "https://decodo.com/developers",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "",
+  "notes": "Site says: \"Find relevant sources, discover pages, and collect the data your agents need with a single API.\" Homepage footer and legal page give a Vilnius, Lithuania address; the legal entity UAB Data troops operates under the Decodo brand. Founding date, parent company and partner program not stated on pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -17418,10 +17418,10 @@
   "business_model": "custom quote; one-time extractions priced on data records",
   "api_status": "unknown",
   "api_docs_url": "",
-  "partner_program": "unknown",
-  "partner_url": "",
+  "partner_program": "yes",
+  "partner_url": "https://www.grepsr.com/partner-with-grepsr/",
   "ingest_methods": "",
-  "notes": "Site says: \"Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.\"",
+  "notes": "Site says: \"Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.\" The API page offers custom scraper APIs through a Request Custom API button, with no public documentation page found. The partner page lists a Grepsr Partner Program. No headquarters, founding year, parent company or language options were stated on the pages read.",
   "confidence": "partially-verified"
  },
  {
@@ -17467,11 +17467,11 @@
   "parent": "",
   "business_model": "",
   "api_status": "unknown",
-  "api_docs_url": "",
+  "api_docs_url": "https://www.visier.com/resources/developer/",
   "partner_program": "yes",
   "partner_url": "https://www.visier.com/company/partners/",
   "ingest_methods": "",
-  "notes": "Site says: \"With the Compensation Benchmarks API, you can access comprehensive base salary data for thousands of US jobs across 28 industries.\" Site says: \"To use APIs, you must have a Visier account and authenticate.\"",
+  "notes": "Site says: \"With the Compensation Benchmarks API, you can access comprehensive base salary data for thousands of US jobs across 28 industries.\" Site says: \"To use APIs, you must have a Visier account and authenticate.\" The company page says the company was started sixteen years before 2026 and lists 2010 on its timeline. The developer page links to documentation and a developer trial, but does not say how an API key is issued, so api_status is left out. The contact page lists Vancouver (Corporate) and a Beatty Str",
   "confidence": "partially-verified"
  },
  {
@@ -17542,11 +17542,11 @@
   "parent": "",
   "business_model": "",
   "api_status": "unknown",
-  "api_docs_url": "",
+  "api_docs_url": "https://developers.explorium.ai/",
   "partner_program": "unknown",
   "partner_url": "",
   "ingest_methods": "",
-  "notes": "Site says: \"The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.\" Site says: \"This information is sourced from employment records, job postings, and public workforce data to provide real-time visibility into corporate workforce dynamics.\"",
+  "notes": "Site says: \"The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.\" Site says: \"This information is sourced from employment records, job postings, and public workforce data to provide real-time visibility into corporate workforce dynamics.\" The developer docs describe the AgentSource v2 API and say requests use an api_key header, but the pages read do not say how a key is obtained, so api_status is left out. The homepage says AgentSource will be discontinued on December 2, 2026, while the company site remains live. The privacy policy a",
   "confidence": "partially-verified"
  }
 ]

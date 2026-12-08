@@ -18,11 +18,11 @@
  "parent": "",
  "business_model": "",
  "api_status": "unknown",
- "api_docs_url": "",
+ "api_docs_url": "http://docs.thinknum.com",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Site says: \"By tracking who and where a company is looking to hire, this dataset serves as an indicator on whether a company is growing or contracting.\" Site says: \"Use Thinknum Alternative Data to discover movements across 35+ datasets covering public and private companies.\"",
+ "notes": "Site says: \"By tracking who and where a company is looking to hire, this dataset serves as an indicator on whether a company is growing or contracting.\" Site says: \"Use Thinknum Alternative Data to discover movements across 35+ datasets covering public and private companies.\" Referral partner program and API documentation linked; headquarters, founding date, parent company, pricing and language options not stated on pages read. API documentation does not say how a token is obtained.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/thinknum/",
  "indexable": false,
@@ -36,7 +36,14 @@
  },
  "tags": [],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "thinknum",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;business_model;api_status;languages",
+  "note": "Homepage, about, terms, referral and API docs read; referral partner and API docs confirmed, no headquarters, founding, parent, pricing or language options stated.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -54,6 +61,14 @@
    "title": "Job Listings dataset",
    "accessed": "2026-12-08",
    "quote": "By tracking who and where a company is looking to hire, this dataset serves as an indicator on whether a company is growing or contracting.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "http://docs.thinknum.com",
+   "title": "API documentation",
+   "accessed": "2026-12-08",
+   "quote": "Every interaction with Thinknum data services is authenticated.",
    "quote_check": "ok"
   }
  ]

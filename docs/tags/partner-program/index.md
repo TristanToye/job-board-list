@@ -1,6 +1,6 @@
 # Partner program
 
-Has a partner or integration program. 128 entries in the directory.
+Has a partner or integration program. 129 entries in the directory.
 
 - [Indeed](https://jobboardlist.com/boards/indeed/): aggregator+board, Partner-only API
 - [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats

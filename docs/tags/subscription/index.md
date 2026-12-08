@@ -1,6 +1,6 @@
 # Subscription
 
-Employers pay a recurring fee or plan. 124 entries in the directory.
+Employers pay a recurring fee or plan. 125 entries in the directory.
 
 - [Monster](https://jobboardlist.com/boards/monster/): board, Partner-only API
 - [51job](https://jobboardlist.com/boards/51job/): board, No known API

@@ -1,0 +1,178 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Thinknum",
+      "url": "https://www.thinknum.com",
+      "api_docs_url": "http://docs.thinknum.com",
+      "partner_program": null,
+      "partner_url": null,
+      "notes": "Referral partner program and API documentation linked; headquarters, founding date, parent company, pricing and language options not stated on pages read. API documentation does not say how a token is obtained.",
+      "sources": [
+        {
+          "field": "api_status",
+          "url": "http://docs.thinknum.com",
+          "title": "API documentation",
+          "quote": "Every interaction with Thinknum data services is authenticated.",
+          "check": "ok"
+        }
+      ]
+    },
+    {
+      "name": "Xverum",
+      "url": "https://www.xverum.com",
+      "business_model": "credit subscription with free tier",
+      "api_status": "public-key",
+      "api_docs_url": "https://ask.xverum.com/docs/overview",
+      "notes": "Free tier of 200 credits per month with no card; REST API authenticated with an x-api-key header. Headquarters, founding date, parent company and partner program not stated on pages read.",
+      "sources": [
+        {
+          "field": "business_model",
+          "url": "https://ask.xverum.com/pricing",
+          "title": "Pricing page",
+          "quote": "One credit pool for people and company search, verified contact data, and Next Move Signal.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://ask.xverum.com/pricing",
+          "title": "Pricing page",
+          "quote": "Start with 200 free credits every month, no credit card required.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://ask.xverum.com/docs/overview",
+          "title": "Developer docs overview",
+          "quote": "The Ask Xverum API is a stateless, resource-oriented API under /v1, authenticated with an x-api-key header.",
+          "check": "ok"
+        }
+      ]
+    },
+    {
+      "name": "DataForSEO",
+      "url": "https://dataforseo.com",
+      "business_model": null,
+      "api_docs_url": "https://docs.dataforseo.com/v3",
+      "partner_program": null,
+      "partner_url": null,
+      "notes": "Pay-as-you-go API pricing; affiliate program via PartnerStack. Office addresses in Tallinn and Kharkiv are not labelled headquarters; no founding date or parent company stated.",
+      "sources": [
+        {
+          "field": "api_status",
+          "url": "https://docs.dataforseo.com/v3",
+          "title": "API documentation",
+          "quote": "Follow our recommended learning path to master DataForSEO APIs.",
+          "check": "ok"
+        }
+      ]
+    },
+    {
+      "name": "Decodo",
+      "url": "https://decodo.com",
+      "primary_language": "en",
+      "business_model": "pay per request, priced by request complexity",
+      "api_status": "public-key",
+      "api_docs_url": "https://decodo.com/developers",
+      "hq_country": "LT",
+      "notes": "Homepage footer and legal page give a Vilnius, Lithuania address; the legal entity UAB Data troops operates under the Decodo brand. Founding date, parent company and partner program not stated on pages read.",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://decodo.com",
+          "title": "Homepage footer",
+          "quote": "HEADQUARTERS Švitrigailos str. 34, Vilnius, Lithuania",
+          "check": "ok"
+        },
+        {
+          "field": "existence",
+          "url": "https://decodo.com/legal",
+          "title": "Privacy policy",
+          "quote": "registered address: Švitrigailos str. 34, Vilnius, Lithuania",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://decodo.com",
+          "title": "Homepage",
+          "quote": "Scrape, map, crawl, and search through one API, and pay based on request complexity.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://decodo.com/developers",
+          "title": "Developer hub",
+          "quote": "Get an API key for the Web Data API or credentials for proxies and start collecting data in a few clicks.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://decodo.com",
+          "title": "Homepage",
+          "quote": "Find relevant sources, discover pages, and collect the data your agents need with a single API.",
+          "check": "ok"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Thinknum",
+      "url": "https://www.thinknum.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "languages"
+      ],
+      "method": "mixed",
+      "note": "Homepage, about, terms, referral and API docs read; referral partner and API docs confirmed, no headquarters, founding, parent, pricing or language options stated."
+    },
+    {
+      "name": "Xverum",
+      "url": "https://www.xverum.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "partner_program",
+        "languages"
+      ],
+      "method": "mixed",
+      "note": "Homepage, about, legal, terms, pricing and API docs read; pricing and API key access confirmed, no headquarters or partner program stated."
+    },
+    {
+      "name": "DataForSEO",
+      "url": "https://dataforseo.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "api_status",
+        "languages"
+      ],
+      "method": "mixed",
+      "note": "Homepage, about, pricing, affiliate and API docs read; pay-as-you-go pricing and affiliate program confirmed, office addresses not labelled headquarters."
+    },
+    {
+      "name": "Decodo",
+      "url": "https://decodo.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "founded",
+        "parent",
+        "partner_program",
+        "languages"
+      ],
+      "method": "mixed",
+      "note": "Homepage, legal, developer hub and pricing read; footer headquarters address and self-serve API key access confirmed."
+    }
+  ],
+  "blocked": []
+}

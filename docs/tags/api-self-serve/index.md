@@ -1,6 +1,6 @@
 # Self-serve API
 
-Provides a documented API with a self-serve key. 42 entries in the directory.
+Provides a documented API with a self-serve key. 44 entries in the directory.
 
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
 - [BambooHR](https://jobboardlist.com/boards/bamboohr/): ats, Self-serve API key
@@ -40,9 +40,11 @@ Provides a documented API with a self-serve key. 42 entries in the directory.
 - [Oracle Recruiting Cloud](https://jobboardlist.com/boards/oracle-recruiting/): ats, Self-serve API key
 - [Atlas](https://jobboardlist.com/boards/atlas/): ats, Self-serve API key
 - [Crustdata](https://jobboardlist.com/boards/crustdata/): job-data, Self-serve API key
+- [Decodo](https://jobboardlist.com/boards/decodo/): job-data, Self-serve API key
 - [Fantastic.jobs](https://jobboardlist.com/boards/fantastic-jobs/): job-data, Self-serve API key
 - [People Data Labs](https://jobboardlist.com/boards/people-data-labs/): job-data, Self-serve API key
 - [SerpApi](https://jobboardlist.com/boards/serpapi/): job-data, Self-serve API key
 - [Techmap](https://jobboardlist.com/boards/techmap/): job-data, Self-serve API key
+- [Xverum](https://jobboardlist.com/boards/xverum/): job-data, Self-serve API key
 
 Canonical page: https://jobboardlist.com/tags/api-self-serve/

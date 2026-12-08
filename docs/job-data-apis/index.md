@@ -19,7 +19,7 @@
 - [Japan Institute for Labour Policy and Training](https://jobboardlist.com/boards/japan-institute-for-labour-policy-and-training/): labour market information source, API status unknown
 - [Crustdata](https://jobboardlist.com/boards/crustdata/): job data provider, Self-serve API key
 - [DataForSEO](https://jobboardlist.com/boards/dataforseo/): job data provider, API status unknown
-- [Decodo](https://jobboardlist.com/boards/decodo/): job data provider, API status unknown
+- [Decodo](https://jobboardlist.com/boards/decodo/): job data provider, Self-serve API key
 - [ESCO (European Commission)](https://jobboardlist.com/boards/esco/): labour market information source, API status unknown
 - [Explorium](https://jobboardlist.com/boards/explorium/): job data provider, API status unknown
 - [Fantastic.jobs](https://jobboardlist.com/boards/fantastic-jobs/): job data provider, Self-serve API key
@@ -31,7 +31,7 @@
 - [Techmap](https://jobboardlist.com/boards/techmap/): job data provider, Self-serve API key
 - [Thinknum](https://jobboardlist.com/boards/thinknum/): job data provider, API status unknown
 - [Visier](https://jobboardlist.com/boards/visier/): job data provider, API status unknown
-- [Xverum](https://jobboardlist.com/boards/xverum/): job data provider, API status unknown
+- [Xverum](https://jobboardlist.com/boards/xverum/): job data provider, Self-serve API key
 - [Remotive](https://jobboardlist.com/boards/remotive/): niche job board, Open API (no key)
 - [Arbeitnow](https://jobboardlist.com/boards/arbeitnow/): niche job board, Open API (no key)
 - [Google for Jobs](https://jobboardlist.com/boards/google-jobs/): search-aggregator, Open API (no key)

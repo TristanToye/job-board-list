@@ -16,16 +16,16 @@
  "niche": "B2B datasets including a jobs dataset of daily job postings",
  "segment": "",
  "parent": "",
- "business_model": "",
- "api_status": "unknown",
- "api_docs_url": "",
+ "business_model": "credit subscription with free tier",
+ "api_status": "public-key",
+ "api_docs_url": "https://ask.xverum.com/docs/overview",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Site says: \"Track 9M job posts, pre-processed and ready for your platform.\"",
+ "notes": "Site says: \"Track 9M job posts, pre-processed and ready for your platform.\" Free tier of 200 credits per month with no card; REST API authenticated with an x-api-key header. Headquarters, founding date, parent company and partner program not stated on pages read.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/xverum/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "",
   "label": "Not in top 1M",
@@ -34,9 +34,20 @@
   "source": "Majestic Million (CC BY 3.0)",
   "list_date": "2026-11-23"
  },
- "tags": [],
+ "tags": [
+  "api-self-serve",
+  "freemium",
+  "subscription"
+ ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "xverum",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;partner_program;languages",
+  "note": "Homepage, about, legal, terms, pricing and API docs read; pricing and API key access confirmed, no headquarters or partner program stated.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -54,6 +65,30 @@
    "title": "Jobs Datasets",
    "accessed": "2026-12-08",
    "quote": "Track 9M job posts, pre-processed and ready for your platform.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://ask.xverum.com/pricing",
+   "title": "Pricing page",
+   "accessed": "2026-12-08",
+   "quote": "One credit pool for people and company search, verified contact data, and Next Move Signal.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://ask.xverum.com/pricing",
+   "title": "Pricing page",
+   "accessed": "2026-12-08",
+   "quote": "Start with 200 free credits every month, no credit card required.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://ask.xverum.com/docs/overview",
+   "title": "Developer docs overview",
+   "accessed": "2026-12-08",
+   "quote": "The Ask Xverum API is a stateless, resource-oriented API under /v1, authenticated with an x-api-key header.",
    "quote_check": "ok"
   }
  ]
