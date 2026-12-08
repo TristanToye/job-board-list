@@ -1,0 +1,115 @@
+{
+  "boards": [
+    {
+      "name": "JobTech (Arbetsformedlingen)",
+      "url": "https://jobtechdev.se",
+      "country": "",
+      "already_recorded": {
+        "hq_country": "SE",
+        "parent": "Swedish PES",
+        "business_model": "free",
+        "api_status": "public-open",
+        "api_docs_url": "https://jobtechdev.se",
+        "partner_program": "n/a",
+        "partner_url": "https://jobtechdev.se",
+        "ingest_methods": "JobStream;JobSearch open APIs",
+        "primary_language": "sv"
+      },
+      "missing": [
+        "founded"
+      ]
+    },
+    {
+      "name": "publicjobs.ie",
+      "url": "https://publicjobs.ie",
+      "country": "IE",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "jobs.govt.nz",
+      "url": "https://jobs.govt.nz/",
+      "country": "NZ",
+      "already_recorded": {
+        "parent": "Te Kawa Mataaho Public Service Commission",
+        "primary_language": "en"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods"
+      ]
+    },
+    {
+      "name": "Actiris",
+      "url": "https://www.actiris.brussels",
+      "country": "BE",
+      "already_recorded": {
+        "ingest_methods": "manual posting",
+        "primary_language": "fr"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url"
+      ]
+    },
+    {
+      "name": "Karirhub (Kemnaker)",
+      "url": "https://karirhub.kemnaker.go.id",
+      "country": "ID",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Bolsa Nacional de Empleo (BNE)",
+      "url": "https://www.bne.cl",
+      "country": "CL",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    }
+  ]
+}

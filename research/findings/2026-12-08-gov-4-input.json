@@ -1,0 +1,97 @@
+{
+  "boards": [
+    {
+      "name": "Find an Apprenticeship",
+      "url": "https://www.findapprenticeship.service.gov.uk",
+      "country": "UK",
+      "already_recorded": {
+        "parent": "Department for Education (DfE)"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Empleo Leon (Chambamodulo)",
+      "url": "https://empleo.leon.gob.mx",
+      "country": "MX",
+      "already_recorded": {
+        "ingest_methods": "manual posting",
+        "primary_language": "es"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url"
+      ]
+    },
+    {
+      "name": "Dubai Careers",
+      "url": "https://dubaicareers.ae/en/pages/default.aspx",
+      "country": "AE",
+      "already_recorded": {
+        "parent": "Government of Dubai"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Úřad práce ČR vacancy listings (Jednotný portál MPSV)",
+      "url": "https://portal.gov.cz/sluzby-vs/zverejneni-volnych-pracovnich-mist-uradem-S14470",
+      "country": "CZ",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Trabajo, Empleo y Seguridad Social (Argentina government)",
+      "url": "https://www.argentina.gob.ar/trabajo",
+      "country": "AR",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    }
+  ]
+}

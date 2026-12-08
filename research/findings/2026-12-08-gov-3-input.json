@@ -1,0 +1,97 @@
+{
+  "boards": [
+    {
+      "name": "Alberta Job Banks (ALIS)",
+      "url": "https://alis.alberta.ca/look-for-work/find-work/job-search-tools/",
+      "country": "CA",
+      "already_recorded": {
+        "hq_country": "CA",
+        "parent": "Alberta Learning Information Service",
+        "primary_language": "en"
+      },
+      "missing": [
+        "founded",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods"
+      ]
+    },
+    {
+      "name": "Portal del Empleo",
+      "url": "https://www.empleo.gob.mx",
+      "country": "MX",
+      "already_recorded": {
+        "business_model": "free",
+        "primary_language": "es"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods"
+      ]
+    },
+    {
+      "name": "Employment Services of South Africa (ESSA)",
+      "url": "https://essa.labour.gov.za",
+      "country": "ZA",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Valtiolle.fi",
+      "url": "https://www.valtiolle.fi",
+      "country": "FI",
+      "already_recorded": {
+        "hq_country": "FI",
+        "primary_language": "fi"
+      },
+      "missing": [
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods"
+      ]
+    },
+    {
+      "name": "Public Service Commission of Kenya portal",
+      "url": "https://www.publicservice.go.ke",
+      "country": "KE",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    }
+  ]
+}

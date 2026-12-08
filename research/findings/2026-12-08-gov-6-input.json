@@ -1,0 +1,97 @@
+{
+  "boards": [
+    {
+      "name": "Sistema Nacional de Emprego (SINE)",
+      "url": "https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine",
+      "country": "BR",
+      "already_recorded": {
+        "hq_country": "BR",
+        "parent": "Ministério do Trabalho e Emprego (MTE)"
+      },
+      "missing": [
+        "founded",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Werken bij de Overheid",
+      "url": "https://www.werkenbijdeoverheid.nl",
+      "country": "NL",
+      "already_recorded": {
+        "business_model": "per post"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Ras Al Khaimah Careers",
+      "url": "https://careers.rak.ae/",
+      "country": "AE",
+      "already_recorded": {
+        "primary_language": "en"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods"
+      ]
+    },
+    {
+      "name": "Public Institution Recruitment Information System (job.alio.go.kr)",
+      "url": "https://job.alio.go.kr",
+      "country": "KR",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Sistema de Información del Servicio de Empleo (SPE)",
+      "url": "https://personas.serviciodeempleo.gov.co",
+      "country": "CO",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "boards": [
+    {
+      "name": "Workforce Australia",
+      "url": "https://www.workforceaustralia.gov.au/",
+      "country": "AU",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Werken voor Nederland",
+      "url": "https://www.werkenvoornederland.nl",
+      "country": "NL",
+      "already_recorded": {
+        "parent": "Organisatie en Personeel Rijk (O&P Rijk)",
+        "primary_language": "nl"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods"
+      ]
+    },
+    {
+      "name": "Sharjah Department of Human Resources job seekers service",
+      "url": "https://dhr.gov.ae/en/e-services/services-for-job-seekers",
+      "country": "AE",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "ANOFM (Romanian public employment service)",
+      "url": "https://www.anofm.ro",
+      "country": "RO",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Agencia Pública de Empleo del SENA",
+      "url": "https://ape.sena.edu.co",
+      "country": "CO",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    }
+  ]
+}

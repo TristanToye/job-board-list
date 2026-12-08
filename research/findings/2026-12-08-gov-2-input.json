@@ -1,0 +1,97 @@
+{
+  "boards": [
+    {
+      "name": "Arbeidsplassen (NAV)",
+      "url": "https://arbeidsplassen.nav.no",
+      "country": "",
+      "already_recorded": {
+        "hq_country": "NO",
+        "parent": "NAV",
+        "business_model": "free",
+        "api_status": "public-key",
+        "api_docs_url": "https://navikt.github.io/pam-stilling-feed",
+        "partner_program": "n/a",
+        "ingest_methods": "Public feed API",
+        "primary_language": "no"
+      },
+      "missing": [
+        "founded",
+        "partner_url"
+      ]
+    },
+    {
+      "name": "localgovernmentjobs.ie",
+      "url": "https://www.localgovernmentjobs.ie",
+      "country": "IE",
+      "already_recorded": {
+        "parent": "Local Government Management Agency",
+        "primary_language": "en"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods"
+      ]
+    },
+    {
+      "name": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg",
+      "country": "SG",
+      "already_recorded": {
+        "hq_country": "SG"
+      },
+      "missing": [
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "talent.brussels",
+      "url": "https://www.talent.brussels",
+      "country": "BE",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "MYFutureJobs",
+      "url": "https://myfuturejobs.gov.my",
+      "country": "MY",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "ingest_methods",
+        "primary_language"
+      ]
+    }
+  ]
+}
