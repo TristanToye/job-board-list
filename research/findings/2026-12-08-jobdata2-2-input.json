@@ -1,0 +1,54 @@
+{
+  "boards": [
+    {
+      "name": "Grepsr",
+      "url": "https://www.grepsr.com",
+      "already_recorded": {
+        "business_model": "custom quote; one-time extractions priced on data records"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Visier",
+      "url": "https://www.visier.com",
+      "already_recorded": {
+        "partner_program": "yes",
+        "partner_url": "https://www.visier.com/company/partners/"
+      },
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "primary_language"
+      ]
+    },
+    {
+      "name": "Explorium",
+      "url": "https://www.explorium.ai",
+      "already_recorded": {},
+      "missing": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "api_docs_url",
+        "partner_program",
+        "partner_url",
+        "primary_language"
+      ]
+    }
+  ]
+}
