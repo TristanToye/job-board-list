@@ -1,0 +1,85 @@
+{
+ "id": "esco",
+ "name": "ESCO (European Commission)",
+ "url": "https://esco.ec.europa.eu/en",
+ "domains": "",
+ "type": "lmi",
+ "hq_country": "",
+ "founded": "",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Europe",
+ "niche": "",
+ "segment": "",
+ "parent": "European Commission",
+ "business_model": "",
+ "api_status": "unknown",
+ "api_docs_url": "",
+ "partner_program": "unknown",
+ "partner_url": "",
+ "ingest_methods": [],
+ "notes": "Site says: \"ESCO is available in 28 languages, allowing jobseekers and employers to better communicate about skills, competences and occupations in any chosen European language.\" Site says: \"As part of the upgrade, users will need to request and obtain an API key to access the API.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/esco/",
+ "indexable": false,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [
+  "lmi"
+ ],
+ "connections": [],
+ "review": {
+  "board_id": "esco",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;partner_program;business_model;api_status",
+  "note": "API page describes the web-service API, and the news page says a future upgrade will require an API key; current key requirements are not stated.",
+  "method": "browser"
+ },
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://esco.ec.europa.eu/en",
+   "title": "ESCO homepage",
+   "accessed": "2026-12-08",
+   "quote": "ESCO is the multilingual classification of European Skills, Competences, and Occupations.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "parent",
+   "url": "https://esco.ec.europa.eu/en",
+   "title": "ESCO homepage",
+   "accessed": "2026-12-08",
+   "quote": "DG Employment, Social Affairs and Inclusion of the European Commission developed ESCO in collaboration with stakeholders.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://esco.ec.europa.eu/en",
+   "title": "ESCO homepage",
+   "accessed": "2026-12-08",
+   "quote": "ESCO is available in 28 languages, allowing jobseekers and employers to better communicate about skills, competences and occupations in any chosen European language.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://esco.ec.europa.eu/en/news/upcoming-change-esco-api",
+   "title": "Upcoming change to the ESCO API",
+   "accessed": "2026-12-08",
+   "quote": "As part of the upgrade, users will need to request and obtain an API key to access the API.",
+   "quote_check": "ok"
+  }
+ ]
+}

@@ -11,6 +11,7 @@ Indeed is an aggregator and board based in the United States. It was founded in 
 - Partner program: yes
 - Prominence: #340 globally, tier Major
 - Tags: Partner-only API, Apply integration, ATS integration, Crawl sourced, General, Job aggregator, Job board, Partner program, Pay per click, XML feed
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. HTTP 403 Request Blocked in the browser reader.
 - Data status: partly verified against its own site
 
 ## Quick answers

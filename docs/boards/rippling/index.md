@@ -29,6 +29,8 @@ Rippling Recruiting is an applicant tracking system based in the United States.
 
 **How large is Rippling Recruiting?** Rippling Recruiting ranks #12,584 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Established tier. This measures how widely the site is linked to, not traffic or job volume.
 
+**Which platforms does Rippling Recruiting connect to?** According to this directory, Rippling Recruiting integrates with LinkedIn, Indeed.
+
 **How do you get API access to Rippling Recruiting?** According to Rippling Recruiting's own documentation, access works like this: API tokens created by a user, inheriting that user's permissions and selected scopes; requests authenticate with Bearer token.
 
 ## Sources

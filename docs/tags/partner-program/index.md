@@ -1,6 +1,6 @@
 # Partner program
 
-Has a partner or integration program. 125 entries in the directory.
+Has a partner or integration program. 128 entries in the directory.
 
 - [Indeed](https://jobboardlist.com/boards/indeed/): aggregator+board, Partner-only API
 - [ADP Recruiting Management](https://jobboardlist.com/boards/adp-recruiting-management/): ats
@@ -30,6 +30,7 @@ Has a partner or integration program. 125 entries in the directory.
 - [Gupy](https://jobboardlist.com/boards/gupy/): ats
 - [Rippling Recruiting](https://jobboardlist.com/boards/rippling/): ats, Self-serve API key
 - [Reed](https://jobboardlist.com/boards/reed/): board, Self-serve API key
+- [Apify](https://jobboardlist.com/boards/apify/): job-data, Self-serve API key
 - [TaskRabbit](https://jobboardlist.com/boards/taskrabbit/): freelance-platform
 - [Personio](https://jobboardlist.com/boards/personio/): ats, Self-serve API key
 - [InfoJobs](https://jobboardlist.com/boards/infojobs/): board, Partner-only API
@@ -81,6 +82,5 @@ Has a partner or integration program. 125 entries in the directory.
 - [Jobtrain](https://jobboardlist.com/boards/jobtrain/): ats
 - [SeekOut](https://jobboardlist.com/boards/seekout/): hr-tech
 - [Sterling](https://jobboardlist.com/boards/sterling/): hr-tech, API key on request
-- [AgCareers](https://jobboardlist.com/boards/agcareers/): board
 
 Canonical page: https://jobboardlist.com/tags/partner-program/

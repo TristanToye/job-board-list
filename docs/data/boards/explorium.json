@@ -1,0 +1,67 @@
+{
+ "id": "explorium",
+ "name": "Explorium",
+ "url": "https://www.explorium.ai",
+ "domains": "",
+ "type": "job-data",
+ "hq_country": "",
+ "founded": "",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Global",
+ "niche": "business data API including workforce trends from job postings",
+ "segment": "",
+ "parent": "",
+ "business_model": "",
+ "api_status": "unknown",
+ "api_docs_url": "",
+ "partner_program": "unknown",
+ "partner_url": "",
+ "ingest_methods": [],
+ "notes": "Site says: \"The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.\" Site says: \"This information is sourced from employment records, job postings, and public workforce data to provide real-time visibility into corporate workforce dynamics.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/explorium/",
+ "indexable": false,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [],
+ "connections": [],
+ "review": {
+  "board_id": "explorium",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program",
+  "note": "Workforce trends endpoint docs show an api_key header; how a key is obtained is not stated on the pages read.",
+  "method": "browser"
+ },
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://www.explorium.ai/",
+   "title": "Explorium home",
+   "accessed": "2026-12-08",
+   "quote": "Explorium’s unified API, powered by MCP and SSE, simplifies data integration and accelerates AI agent development.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://developers.explorium.ai/reference/businesses/enrichments/workforce_trends",
+   "title": "Workforce trends by company department",
+   "accessed": "2026-12-08",
+   "quote": "The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.",
+   "quote_check": "ok"
+  }
+ ]
+}

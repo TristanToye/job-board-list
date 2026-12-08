@@ -1,0 +1,93 @@
+{
+ "id": "crustdata",
+ "name": "Crustdata",
+ "url": "https://crustdata.com",
+ "domains": "",
+ "type": "job-data",
+ "hq_country": "",
+ "founded": "",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Global",
+ "niche": "company, people and job postings data API with hiring signals",
+ "segment": "",
+ "parent": "",
+ "business_model": "credit-based; self-serve plans and custom enterprise pricing",
+ "api_status": "public-key",
+ "api_docs_url": "https://docs.crustdata.com/job-docs/search/introduction",
+ "partner_program": "unknown",
+ "partner_url": "",
+ "ingest_methods": [],
+ "notes": "Site says: \"On a job posting, date_added is the day the listing was posted and date_updated is the day Crustdata last refreshed it.\" Site says: \"Treat this endpoint as a query interface over Crustdata’s indexed dataset, not as a direct poll of an employer-managed listings feed.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/crustdata/",
+ "indexable": true,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [
+  "api-self-serve"
+ ],
+ "connections": [],
+ "review": {
+  "board_id": "crustdata",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;partner_program",
+  "note": "Pricing is in credits with no public dollar rate; the homepage address is not labelled headquarters.",
+  "method": "browser"
+ },
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://crustdata.com/",
+   "title": "Crustdata home",
+   "accessed": "2026-12-08",
+   "quote": "Job changes, hiring and funding signals pushed into every account.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://docs.crustdata.com/general/pricing",
+   "title": "Pricing",
+   "accessed": "2026-12-08",
+   "quote": "Search charges a base price per result, plus a per-field price for premium fields.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://docs.crustdata.com/job-docs/search/introduction",
+   "title": "Job Postings Search API",
+   "accessed": "2026-12-08",
+   "quote": "Send Authorization: Bearer YOUR_API_KEY and x-api-version: 2025-11-01 with every request.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://docs.crustdata.com/general/data-updates",
+   "title": "Data updates",
+   "accessed": "2026-12-08",
+   "quote": "On a job posting, date_added is the day the listing was posted and date_updated is the day Crustdata last refreshed it.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://docs.crustdata.com/job-docs/search/introduction",
+   "title": "Job Postings Search API",
+   "accessed": "2026-12-08",
+   "quote": "Treat this endpoint as a query interface over Crustdata’s indexed dataset, not as a direct poll of an employer-managed listings feed.",
+   "quote_check": "ok"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Subscription
 
-Employers pay a recurring fee or plan. 118 entries in the directory.
+Employers pay a recurring fee or plan. 124 entries in the directory.
 
 - [Monster](https://jobboardlist.com/boards/monster/): board, Partner-only API
 - [51job](https://jobboardlist.com/boards/51job/): board, No known API
@@ -25,6 +25,7 @@ Employers pay a recurring fee or plan. 118 entries in the directory.
 - [Gupy](https://jobboardlist.com/boards/gupy/): ats
 - [Reed](https://jobboardlist.com/boards/reed/): board, Self-serve API key
 - [Naukri](https://jobboardlist.com/boards/naukri/): board, Partner-only API
+- [Apify](https://jobboardlist.com/boards/apify/): job-data, Self-serve API key
 - [InfoJobs](https://jobboardlist.com/boards/infojobs/): board, Partner-only API
 - [Totaljobs](https://jobboardlist.com/boards/totaljobs/): board, Partner-only API
 - [Hellowork](https://jobboardlist.com/boards/hellowork/): board
@@ -63,6 +64,7 @@ Employers pay a recurring fee or plan. 118 entries in the directory.
 - [Kenjo](https://jobboardlist.com/boards/kenjo/): ats
 - [PNet](https://jobboardlist.com/boards/pnet/): board
 - [Crelate](https://jobboardlist.com/boards/crelate/): ats
+- [Coresignal](https://jobboardlist.com/boards/coresignal/): job-data, Self-serve API key
 - [Wanted](https://jobboardlist.com/boards/wanted/): board
 - [Jobberman](https://jobboardlist.com/boards/jobberman/): board
 - [SeekOut](https://jobboardlist.com/boards/seekout/): hr-tech
@@ -80,7 +82,5 @@ Employers pay a recurring fee or plan. 118 entries in the directory.
 - [Student.be](https://jobboardlist.com/boards/student-be/): niche-board
 - [BrighterMonday](https://jobboardlist.com/boards/brightermonday/): board
 - [Broadbean](https://jobboardlist.com/boards/broadbean/): multiposting, Partner-only API
-- [Cutshort](https://jobboardlist.com/boards/cutshort/): niche-board, API key on request
-- [ApplyToEducation](https://jobboardlist.com/boards/applytoeducation/): board
 
 Canonical page: https://jobboardlist.com/tags/subscription/

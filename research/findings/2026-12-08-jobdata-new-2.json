@@ -1,600 +1,538 @@
 {
- "mode": "verify",
- "country": "ZZ",
- "boards": [
-  {
-   "name": "Salary.com",
-   "url": "https://www.salary.com",
-   "type": "job-data",
-   "api_status": "on-request",
-   "api_docs_url": "https://developers.salary.com/apis/welcome",
-   "partner_program": "yes",
-   "partner_url": "https://www.salary.com/partner",
-   "sources": [
+  "mode": "discover",
+  "country": "ZZ",
+  "boards": [
     {
-     "field": "existence",
-     "url": "https://www.salary.com/partner/data-as-a-service",
-     "title": "Data as a Service",
-     "quote": "Salary.com delivers HR-reported compensation data and real-time labor market intelligence directly into your systems.",
-     "check": "ok"
+      "name": "Salary.com",
+      "url": "https://www.salary.com",
+      "type": "job-data",
+      "api_status": "on-request",
+      "api_docs_url": "https://developers.salary.com/apis/welcome",
+      "partner_program": "yes",
+      "partner_url": "https://www.salary.com/partner",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://www.salary.com/partner/data-as-a-service",
+          "title": "Data as a Service",
+          "quote": "Salary.com delivers HR-reported compensation data and real-time labor market intelligence directly into your systems.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://www.salary.com/partner/data-as-a-service",
+          "title": "Data as a Service",
+          "quote": "Fill out the form to see how Salary.com data can support your HR and analytics initiatives.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.salary.com/partner",
+          "title": "Partnership Program",
+          "quote": "Salary.com offers strategic partnerships, technology integrations, co-marketing opportunities, and association collaborations.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://www.salary.com/partner/data-as-a-service",
+          "title": "Data as a Service",
+          "quote": "You can access data via high-volume Cube Data Feeds for analytics and forecasting, or through RESTful APIs for real-time integration into your systems.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://www.salary.com/partner/data-as-a-service",
+          "title": "Data as a Service",
+          "quote": "Salary.API includes HR-reported compensation data, real-time job postings, compensable factors, skills intelligence, and analytics-ready datasets.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://developers.salary.com/",
+          "title": "Salary.com Developer Documentation",
+          "quote": "Get started with REST APIs for compensation data, jobs, and pricing endpoints.",
+          "check": "ok"
+        }
+      ],
+      "niche": "compensation data and job postings data via API and data feeds"
     },
     {
-     "field": "api_status",
-     "url": "https://www.salary.com/partner/data-as-a-service",
-     "title": "Data as a Service",
-     "quote": "Fill out the form to see how Salary.com data can support your HR and analytics initiatives.",
-     "check": "ok"
+      "name": "Visier",
+      "url": "https://www.visier.com",
+      "type": "job-data",
+      "api_docs_url": "https://docs.visier.com/developer/apis/compensation-benchmarks/compensation-benchmarks-api.htm",
+      "partner_program": "yes",
+      "partner_url": "https://www.visier.com/company/partners/",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://www.visier.com/",
+          "title": "Visier home",
+          "quote": "Visier Workforce AI turns scattered people data into workforce context that adapts as your organization changes.",
+          "check": "ok"
+        },
+        {
+          "field": "partner_program",
+          "url": "https://www.visier.com/company/partners/",
+          "title": "Partner with Visier",
+          "quote": "Ready to join the Visier Partner program?",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://docs.visier.com/developer/apis/compensation-benchmarks/compensation-benchmarks-api.htm",
+          "title": "Compensation Benchmarks API",
+          "quote": "With the Compensation Benchmarks API, you can access comprehensive base salary data for thousands of US jobs across 28 industries.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://docs.visier.com/developer/apis/compensation-benchmarks/compensation-benchmarks-api.htm",
+          "title": "Compensation Benchmarks API",
+          "quote": "To use APIs, you must have a Visier account and authenticate.",
+          "check": "ok"
+        }
+      ],
+      "niche": "workforce analytics platform with a compensation benchmarks API"
     },
     {
-     "field": "partner_program",
-     "url": "https://www.salary.com/partner",
-     "title": "Partnership Program",
-     "quote": "Salary.com offers strategic partnerships, technology integrations, co-marketing opportunities, and association collaborations.",
-     "check": "ok"
+      "name": "Crustdata",
+      "url": "https://crustdata.com",
+      "type": "job-data",
+      "business_model": "credit-based; self-serve plans and custom enterprise pricing",
+      "api_status": "public-key",
+      "api_docs_url": "https://docs.crustdata.com/job-docs/search/introduction",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://crustdata.com/",
+          "title": "Crustdata home",
+          "quote": "Job changes, hiring and funding signals pushed into every account.",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://docs.crustdata.com/general/pricing",
+          "title": "Pricing",
+          "quote": "Search charges a base price per result, plus a per-field price for premium fields.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://docs.crustdata.com/job-docs/search/introduction",
+          "title": "Job Postings Search API",
+          "quote": "Send Authorization: Bearer YOUR_API_KEY and x-api-version: 2025-11-01 with every request.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://docs.crustdata.com/general/data-updates",
+          "title": "Data updates",
+          "quote": "On a job posting, date_added is the day the listing was posted and date_updated is the day Crustdata last refreshed it.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://docs.crustdata.com/job-docs/search/introduction",
+          "title": "Job Postings Search API",
+          "quote": "Treat this endpoint as a query interface over Crustdata’s indexed dataset, not as a direct poll of an employer-managed listings feed.",
+          "check": "ok"
+        }
+      ],
+      "niche": "company, people and job postings data API with hiring signals"
     },
     {
-     "field": "note",
-     "url": "https://www.salary.com/partner/data-as-a-service",
-     "title": "Data as a Service",
-     "quote": "You can access data via high-volume Cube Data Feeds for analytics and forecasting, or through RESTful APIs for real-time integration into your systems.",
-     "check": "ok"
+      "name": "Jobgether",
+      "url": "https://jobgether.com",
+      "type": "board",
+      "api_status": "public-open",
+      "api_docs_url": "https://jobgether.com/developers",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://jobgether.com/about-us",
+          "title": "About Jobgether",
+          "quote": "We're an AI-powered career coach and matching platform helping people land remote and flexible jobs faster.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://jobgether.com/developers",
+          "title": "Job Search API",
+          "quote": "The API is public and unauthenticated.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://jobgether.com/developers",
+          "title": "Job Search API",
+          "quote": "Results are capped at 25 per page.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://jobgether.com/developers",
+          "title": "Job Search API",
+          "quote": "We rate-limit at the edge rather than issuing keys, so keep request volume reasonable and cache what you can.",
+          "check": "ok"
+        }
+      ],
+      "niche": "remote and flexible jobs platform with a public jobs API"
     },
     {
-     "field": "note",
-     "url": "https://www.salary.com/partner/data-as-a-service",
-     "title": "Data as a Service",
-     "quote": "Salary.API includes HR-reported compensation data, real-time job postings, compensable factors, skills intelligence, and analytics-ready datasets.",
-     "check": "ok"
+      "name": "Explorium",
+      "url": "https://www.explorium.ai",
+      "type": "job-data",
+      "api_docs_url": "https://developers.explorium.ai/",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://www.explorium.ai/",
+          "title": "Explorium home",
+          "quote": "Explorium’s unified API, powered by MCP and SSE, simplifies data integration and accelerates AI agent development.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://developers.explorium.ai/reference/businesses/enrichments/workforce_trends",
+          "title": "Workforce trends by company department",
+          "quote": "The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://developers.explorium.ai/reference/businesses/enrichments/workforce_trends",
+          "title": "Workforce trends by company department",
+          "quote": "This information is sourced from employment records, job postings, and public workforce data to provide real-time visibility into corporate workforce dynamics.",
+          "check": "ok"
+        }
+      ],
+      "niche": "business data API including workforce trends from job postings"
     },
     {
-     "field": "note",
-     "url": "https://developers.salary.com/",
-     "title": "Salary.com Developer Documentation",
-     "quote": "Get started with REST APIs for compensation data, jobs, and pricing endpoints.",
-     "check": "ok"
+      "name": "Arbeitnow",
+      "url": "https://www.arbeitnow.com",
+      "type": "job-data",
+      "business_model": "free public API; commercial use by monthly fee",
+      "api_status": "public-open",
+      "api_docs_url": "https://www.arbeitnow.com/blog/job-board-api",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://www.arbeitnow.com/blog/job-board-api",
+          "title": "Job Board API",
+          "quote": "Today, I'm happy to open up a free Job Board API that contains some of the latest jobs in Europe.",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://www.arbeitnow.com/blog/job-board-api",
+          "title": "Job Board API",
+          "quote": "For commercial use of the API, please get in touch and propose a monthly fee in €.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://www.arbeitnow.com/blog/job-board-api",
+          "title": "Job Board API",
+          "quote": "You can find the Free Job Search API on the job board, requires no API key and API has been documented.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://www.arbeitnow.com/blog/job-board-api",
+          "title": "Job Board API",
+          "quote": "Includes a field remote which indicates if the job posting is a remote job or not.",
+          "check": "ok"
+        }
+      ]
+    },
+    {
+      "name": "Remotive",
+      "url": "https://remotive.com",
+      "type": "job-data",
+      "business_model": "free public API; paid private API",
+      "api_docs_url": "https://remotive.com/remote-jobs/api",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://remotive.com/",
+          "title": "Remotive home",
+          "quote": "Browse 140,000+ fully remote jobs from vetted companies and get more jobs interviews.",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://remotive.com/remote-jobs/api",
+          "title": "Remote Jobs API",
+          "quote": "We offer a private, paid-for API, please email us at hello(at)remotive(dot)com for more information.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://remotive.com/remote-jobs/api",
+          "title": "Remote Jobs API",
+          "quote": "Jobs displayed are delayed by 24 hours, the goal being that jobs are attributed to Remotive on various platforms.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://remotive.com/remote-jobs/api",
+          "title": "Remote Jobs API",
+          "quote": "Please note that API documentation and access is granted so that developers can share our jobs further.",
+          "check": "ok"
+        }
+      ]
+    },
+    {
+      "name": "People Data Labs",
+      "url": "https://www.peopledatalabs.com",
+      "type": "job-data",
+      "business_model": "credit-based; free plan, self-serve subscriptions, custom enterprise pricing",
+      "api_status": "public-key",
+      "api_docs_url": "https://docs.peopledatalabs.com/docs/intro",
+      "sources": [
+        {
+          "field": "existence",
+          "url": "https://www.peopledatalabs.com/",
+          "title": "People Data Labs home",
+          "quote": "We build workforce data, so you don't have to.",
+          "check": "ok"
+        },
+        {
+          "field": "business_model",
+          "url": "https://www.peopledatalabs.com/pricing/person",
+          "title": "Person Data Pricing",
+          "quote": "Access our full suite of APIs and higher credit limits for real-world usage.",
+          "check": "ok"
+        },
+        {
+          "field": "api_status",
+          "url": "https://www.peopledatalabs.com/pricing/person",
+          "title": "Person Data Pricing",
+          "quote": "Get started for free and explore our Person APIs.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://www.peopledatalabs.com/",
+          "title": "People Data Labs home",
+          "quote": "Refreshed and delivered daily, our global job posting dataset is sourced directly from company career pages.",
+          "check": "ok"
+        },
+        {
+          "field": "note",
+          "url": "https://www.peopledatalabs.com/",
+          "title": "People Data Labs home",
+          "quote": "License custom data feeds delivered via AWS, GCP, or Snowflake.",
+          "check": "ok"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "Visier",
-   "url": "https://www.visier.com",
-   "type": "job-data",
-   "api_docs_url": "https://docs.visier.com/developer/apis/compensation-benchmarks/compensation-benchmarks-api.htm",
-   "partner_program": "yes",
-   "partner_url": "https://www.visier.com/company/partners/",
-   "sources": [
+  ],
+  "reviews": [
     {
-     "field": "existence",
-     "url": "https://www.visier.com/",
-     "title": "Visier home",
-     "quote": "Visier Workforce AI turns scattered people data into workforce context that adapts as your organization changes.",
-     "check": "ok"
+      "name": "Salary.com",
+      "url": "https://www.salary.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model"
+      ],
+      "method": "browser",
+      "note": "Partner, DaaS and developer pages state API delivery and a demo request form; the contact page shows a Waltham, MA headquarters address without a country."
     },
     {
-     "field": "partner_program",
-     "url": "https://www.visier.com/company/partners/",
-     "title": "Partner with Visier",
-     "quote": "Ready to join the Visier Partner program?",
-     "check": "ok"
+      "name": "Visier",
+      "url": "https://www.visier.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status"
+      ],
+      "method": "browser",
+      "note": "Compensation Benchmarks API docs say access requires a Visier account and an administrator, with no public key or self-serve sign-up stated; the company page gives no founding year."
     },
     {
-     "field": "note",
-     "url": "https://docs.visier.com/developer/apis/compensation-benchmarks/compensation-benchmarks-api.htm",
-     "title": "Compensation Benchmarks API",
-     "quote": "With the Compensation Benchmarks API, you can access comprehensive base salary data for thousands of US jobs across 28 industries.",
-     "check": "ok"
+      "name": "PayScale",
+      "url": "https://www.payscale.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status"
+      ],
+      "method": "browser",
+      "note": "Pricing page lists plans as Contact Sales only; the data API page at the tested paths returned 404 or redirected to the homepage."
     },
     {
-     "field": "note",
-     "url": "https://docs.visier.com/developer/apis/compensation-benchmarks/compensation-benchmarks-api.htm",
-     "title": "Compensation Benchmarks API",
-     "quote": "To use APIs, you must have a Visier account and authenticate.",
-     "check": "ok"
+      "name": "ESCO (European Commission)",
+      "url": "https://esco.ec.europa.eu/en",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "partner_program",
+        "business_model",
+        "api_status"
+      ],
+      "method": "browser",
+      "note": "API page describes the web-service API, and the news page says a future upgrade will require an API key; current key requirements are not stated."
+    },
+    {
+      "name": "Crustdata",
+      "url": "https://crustdata.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Pricing is in credits with no public dollar rate; the homepage address is not labelled headquarters."
+    },
+    {
+      "name": "Jobgether",
+      "url": "https://jobgether.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "parent",
+        "business_model",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Developer page states the API is public and unauthenticated; the about page gives a founding year of 2020 in Brussels but no headquarters label, and no usable quote under 25 words was found for it."
+    },
+    {
+      "name": "Explorium",
+      "url": "https://www.explorium.ai",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "business_model",
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Workforce trends endpoint docs show an api_key header; how a key is obtained is not stated on the pages read."
+    },
+    {
+      "name": "Arbeitnow",
+      "url": "https://www.arbeitnow.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Blog page states the free job search API needs no key and that commercial use carries a monthly fee."
+    },
+    {
+      "name": "Remotive",
+      "url": "https://remotive.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "api_status",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "API terms page states access is granted for developers and that jobs are delayed by 24 hours; key requirement is not stated."
+    },
+    {
+      "name": "People Data Labs",
+      "url": "https://www.peopledatalabs.com",
+      "outcome": "partially-verified",
+      "fields_not_found": [
+        "hq_country",
+        "founded",
+        "parent",
+        "partner_program"
+      ],
+      "method": "browser",
+      "note": "Pricing and home pages state self-serve sign-up, credit plans, daily job posting refresh and custom data feed delivery."
+    },
+    {
+      "name": "Levels.fyi",
+      "url": "https://www.levels.fyi",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "HTTP 403 request blocked in the browser reader for the API access page and the homepage."
+    },
+    {
+      "name": "Indeed Hiring Lab API",
+      "url": "https://docs.indeed.com/ja/hiring-lab-api/",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "HTTP 403 Request Blocked in the browser reader."
+    },
+    {
+      "name": "Reed",
+      "url": "https://www.reed.co.uk",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "Homepage returned a Just a moment challenge page in the browser reader, so the site was recorded as blocked."
+    },
+    {
+      "name": "The Muse",
+      "url": "https://www.themuse.com",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "Developer API page returned a Just a moment challenge page in the browser reader."
+    },
+    {
+      "name": "S&P Global Headcount Analytics",
+      "url": "https://www.spglobal.com",
+      "outcome": "blocked",
+      "fields_not_found": [],
+      "method": "browser",
+      "note": "Headcount Analytics product page returned HTTP 403 Access Denied in the browser reader."
     }
-   ]
-  },
-  {
-   "name": "PayScale",
-   "url": "https://www.payscale.com",
-   "type": "job-data",
-   "partner_program": "yes",
-   "partner_url": "https://www.payscale.com/marketplace",
-   "sources": [
+  ],
+  "blocked": [
     {
-     "field": "existence",
-     "url": "https://www.payscale.com/products/pricing",
-     "title": "Pricing and Plans",
-     "quote": "Payscale offers a wealth of data, technology, and services.",
-     "check": "ok"
+      "name": "Levels.fyi",
+      "url": "https://www.levels.fyi",
+      "reason": "HTTP 403 in the browser reader"
     },
     {
-     "field": "partner_program",
-     "url": "https://www.payscale.com/marketplace",
-     "title": "Partner Marketplace",
-     "quote": "Discover how our trusted partners can help extend your compensation journey with Payscale.",
-     "check": "ok"
+      "name": "Indeed Hiring Lab API",
+      "url": "https://docs.indeed.com/ja/hiring-lab-api/",
+      "reason": "HTTP 403 in the browser reader"
     },
     {
-     "field": "note",
-     "url": "https://www.payscale.com/marketplace",
-     "title": "Partner Marketplace",
-     "quote": "Payscale empowers you to make informed, real-time pay decisions without system hopping thanks to our 14 seamless API integrations with leading HRIS providers.",
-     "check": "ok"
+      "name": "Reed",
+      "url": "https://www.reed.co.uk",
+      "reason": "Challenge page on homepage in the browser reader"
+    },
+    {
+      "name": "The Muse",
+      "url": "https://www.themuse.com",
+      "reason": "Challenge page on developer API page in the browser reader"
+    },
+    {
+      "name": "S&P Global Headcount Analytics",
+      "url": "https://www.spglobal.com",
+      "reason": "HTTP 403 on product page in the browser reader"
     }
-   ]
-  },
-  {
-   "name": "ESCO (European Commission)",
-   "url": "https://esco.ec.europa.eu/en",
-   "type": "job-data",
-   "parent": "European Commission",
-   "api_docs_url": "https://esco.ec.europa.eu/en/use-esco/use-esco-services-api/esco-web-service-api",
-   "sources": [
-    {
-     "field": "existence",
-     "url": "https://esco.ec.europa.eu/en",
-     "title": "ESCO homepage",
-     "quote": "ESCO is the multilingual classification of European Skills, Competences, and Occupations.",
-     "check": "ok"
-    },
-    {
-     "field": "parent",
-     "url": "https://esco.ec.europa.eu/en",
-     "title": "ESCO homepage",
-     "quote": "DG Employment, Social Affairs and Inclusion of the European Commission developed ESCO in collaboration with stakeholders.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://esco.ec.europa.eu/en",
-     "title": "ESCO homepage",
-     "quote": "ESCO is available in 28 languages, allowing jobseekers and employers to better communicate about skills, competences and occupations in any chosen European language.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://esco.ec.europa.eu/en/news/upcoming-change-esco-api",
-     "title": "Upcoming change to the ESCO API",
-     "quote": "As part of the upgrade, users will need to request and obtain an API key to access the API.",
-     "check": "ok"
-    }
-   ]
-  },
-  {
-   "name": "Crustdata",
-   "url": "https://crustdata.com",
-   "type": "job-data",
-   "business_model": "credit-based; self-serve plans and custom enterprise pricing",
-   "api_status": "public-key",
-   "api_docs_url": "https://docs.crustdata.com/job-docs/search/introduction",
-   "sources": [
-    {
-     "field": "existence",
-     "url": "https://crustdata.com/",
-     "title": "Crustdata home",
-     "quote": "Job changes, hiring and funding signals pushed into every account.",
-     "check": "ok"
-    },
-    {
-     "field": "business_model",
-     "url": "https://docs.crustdata.com/general/pricing",
-     "title": "Pricing",
-     "quote": "Search charges a base price per result, plus a per-field price for premium fields.",
-     "check": "ok"
-    },
-    {
-     "field": "api_status",
-     "url": "https://docs.crustdata.com/job-docs/search/introduction",
-     "title": "Job Postings Search API",
-     "quote": "Send Authorization: Bearer YOUR_API_KEY and x-api-version: 2025-11-01 with every request.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://docs.crustdata.com/general/data-updates",
-     "title": "Data updates",
-     "quote": "On a job posting, date_added is the day the listing was posted and date_updated is the day Crustdata last refreshed it.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://docs.crustdata.com/job-docs/search/introduction",
-     "title": "Job Postings Search API",
-     "quote": "Treat this endpoint as a query interface over Crustdata’s indexed dataset, not as a direct poll of an employer-managed listings feed.",
-     "check": "ok"
-    }
-   ]
-  },
-  {
-   "name": "Jobgether",
-   "url": "https://jobgether.com",
-   "type": "job-data",
-   "api_status": "public-open",
-   "api_docs_url": "https://jobgether.com/developers",
-   "sources": [
-    {
-     "field": "existence",
-     "url": "https://jobgether.com/about-us",
-     "title": "About Jobgether",
-     "quote": "We're an AI-powered career coach and matching platform helping people land remote and flexible jobs faster.",
-     "check": "ok"
-    },
-    {
-     "field": "api_status",
-     "url": "https://jobgether.com/developers",
-     "title": "Job Search API",
-     "quote": "The API is public and unauthenticated.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://jobgether.com/developers",
-     "title": "Job Search API",
-     "quote": "Results are capped at 25 per page.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://jobgether.com/developers",
-     "title": "Job Search API",
-     "quote": "We rate-limit at the edge rather than issuing keys, so keep request volume reasonable and cache what you can.",
-     "check": "ok"
-    }
-   ]
-  },
-  {
-   "name": "Explorium",
-   "url": "https://www.explorium.ai",
-   "type": "job-data",
-   "api_docs_url": "https://developers.explorium.ai/",
-   "sources": [
-    {
-     "field": "existence",
-     "url": "https://www.explorium.ai/",
-     "title": "Explorium home",
-     "quote": "Explorium’s unified API, powered by MCP and SSE, simplifies data integration and accelerates AI agent development.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://developers.explorium.ai/reference/businesses/enrichments/workforce_trends",
-     "title": "Workforce trends by company department",
-     "quote": "The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://developers.explorium.ai/reference/businesses/enrichments/workforce_trends",
-     "title": "Workforce trends by company department",
-     "quote": "This information is sourced from employment records, job postings, and public workforce data to provide real-time visibility into corporate workforce dynamics.",
-     "check": "ok"
-    }
-   ]
-  },
-  {
-   "name": "Arbeitnow",
-   "url": "https://www.arbeitnow.com",
-   "type": "job-data",
-   "business_model": "free public API; commercial use by monthly fee",
-   "api_status": "public-open",
-   "api_docs_url": "https://www.arbeitnow.com/blog/job-board-api",
-   "sources": [
-    {
-     "field": "existence",
-     "url": "https://www.arbeitnow.com/blog/job-board-api",
-     "title": "Job Board API",
-     "quote": "Today, I'm happy to open up a free Job Board API that contains some of the latest jobs in Europe.",
-     "check": "ok"
-    },
-    {
-     "field": "business_model",
-     "url": "https://www.arbeitnow.com/blog/job-board-api",
-     "title": "Job Board API",
-     "quote": "For commercial use of the API, please get in touch and propose a monthly fee in €.",
-     "check": "ok"
-    },
-    {
-     "field": "api_status",
-     "url": "https://www.arbeitnow.com/blog/job-board-api",
-     "title": "Job Board API",
-     "quote": "You can find the Free Job Search API on the job board, requires no API key and API has been documented.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://www.arbeitnow.com/blog/job-board-api",
-     "title": "Job Board API",
-     "quote": "Includes a field remote which indicates if the job posting is a remote job or not.",
-     "check": "ok"
-    }
-   ]
-  },
-  {
-   "name": "Remotive",
-   "url": "https://remotive.com",
-   "type": "job-data",
-   "business_model": "free public API; paid private API",
-   "api_docs_url": "https://remotive.com/remote-jobs/api",
-   "sources": [
-    {
-     "field": "existence",
-     "url": "https://remotive.com/",
-     "title": "Remotive home",
-     "quote": "Browse 140,000+ fully remote jobs from vetted companies and get more jobs interviews.",
-     "check": "ok"
-    },
-    {
-     "field": "business_model",
-     "url": "https://remotive.com/remote-jobs/api",
-     "title": "Remote Jobs API",
-     "quote": "We offer a private, paid-for API, please email us at hello(at)remotive(dot)com for more information.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://remotive.com/remote-jobs/api",
-     "title": "Remote Jobs API",
-     "quote": "Jobs displayed are delayed by 24 hours, the goal being that jobs are attributed to Remotive on various platforms.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://remotive.com/remote-jobs/api",
-     "title": "Remote Jobs API",
-     "quote": "Please note that API documentation and access is granted so that developers can share our jobs further.",
-     "check": "ok"
-    }
-   ]
-  },
-  {
-   "name": "People Data Labs",
-   "url": "https://www.peopledatalabs.com",
-   "type": "job-data",
-   "business_model": "credit-based; free plan, self-serve subscriptions, custom enterprise pricing",
-   "api_status": "public-key",
-   "api_docs_url": "https://docs.peopledatalabs.com/docs/intro",
-   "sources": [
-    {
-     "field": "existence",
-     "url": "https://www.peopledatalabs.com/",
-     "title": "People Data Labs home",
-     "quote": "We build workforce data, so you don't have to.",
-     "check": "ok"
-    },
-    {
-     "field": "business_model",
-     "url": "https://www.peopledatalabs.com/pricing/person",
-     "title": "Person Data Pricing",
-     "quote": "Access our full suite of APIs and higher credit limits for real-world usage.",
-     "check": "ok"
-    },
-    {
-     "field": "api_status",
-     "url": "https://www.peopledatalabs.com/pricing/person",
-     "title": "Person Data Pricing",
-     "quote": "Get started for free and explore our Person APIs.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://www.peopledatalabs.com/",
-     "title": "People Data Labs home",
-     "quote": "Refreshed and delivered daily, our global job posting dataset is sourced directly from company career pages.",
-     "check": "ok"
-    },
-    {
-     "field": "note",
-     "url": "https://www.peopledatalabs.com/",
-     "title": "People Data Labs home",
-     "quote": "License custom data feeds delivered via AWS, GCP, or Snowflake.",
-     "check": "ok"
-    }
-   ]
-  }
- ],
- "reviews": [
-  {
-   "name": "Salary.com",
-   "url": "https://www.salary.com",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "parent",
-    "business_model"
-   ],
-   "method": "browser",
-   "note": "Partner, DaaS and developer pages state API delivery and a demo request form; the contact page shows a Waltham, MA headquarters address without a country."
-  },
-  {
-   "name": "Visier",
-   "url": "https://www.visier.com",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "parent",
-    "business_model",
-    "api_status"
-   ],
-   "method": "browser",
-   "note": "Compensation Benchmarks API docs say access requires a Visier account and an administrator, with no public key or self-serve sign-up stated; the company page gives no founding year."
-  },
-  {
-   "name": "PayScale",
-   "url": "https://www.payscale.com",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "parent",
-    "business_model",
-    "api_status"
-   ],
-   "method": "browser",
-   "note": "Pricing page lists plans as Contact Sales only; the data API page at the tested paths returned 404 or redirected to the homepage."
-  },
-  {
-   "name": "ESCO (European Commission)",
-   "url": "https://esco.ec.europa.eu/en",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "partner_program",
-    "business_model",
-    "api_status"
-   ],
-   "method": "browser",
-   "note": "API page describes the web-service API, and the news page says a future upgrade will require an API key; current key requirements are not stated."
-  },
-  {
-   "name": "Crustdata",
-   "url": "https://crustdata.com",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "parent",
-    "partner_program"
-   ],
-   "method": "browser",
-   "note": "Pricing is in credits with no public dollar rate; the homepage address is not labelled headquarters."
-  },
-  {
-   "name": "Jobgether",
-   "url": "https://jobgether.com",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "parent",
-    "business_model",
-    "partner_program"
-   ],
-   "method": "browser",
-   "note": "Developer page states the API is public and unauthenticated; the about page gives a founding year of 2020 in Brussels but no headquarters label, and no usable quote under 25 words was found for it."
-  },
-  {
-   "name": "Explorium",
-   "url": "https://www.explorium.ai",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "parent",
-    "business_model",
-    "api_status",
-    "partner_program"
-   ],
-   "method": "browser",
-   "note": "Workforce trends endpoint docs show an api_key header; how a key is obtained is not stated on the pages read."
-  },
-  {
-   "name": "Arbeitnow",
-   "url": "https://www.arbeitnow.com",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "parent",
-    "partner_program"
-   ],
-   "method": "browser",
-   "note": "Blog page states the free job search API needs no key and that commercial use carries a monthly fee."
-  },
-  {
-   "name": "Remotive",
-   "url": "https://remotive.com",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "parent",
-    "api_status",
-    "partner_program"
-   ],
-   "method": "browser",
-   "note": "API terms page states access is granted for developers and that jobs are delayed by 24 hours; key requirement is not stated."
-  },
-  {
-   "name": "People Data Labs",
-   "url": "https://www.peopledatalabs.com",
-   "outcome": "partially-verified",
-   "fields_not_found": [
-    "hq_country",
-    "founded",
-    "parent",
-    "partner_program"
-   ],
-   "method": "browser",
-   "note": "Pricing and home pages state self-serve sign-up, credit plans, daily job posting refresh and custom data feed delivery."
-  },
-  {
-   "name": "Levels.fyi",
-   "url": "https://www.levels.fyi",
-   "outcome": "blocked",
-   "fields_not_found": [],
-   "method": "browser",
-   "note": "HTTP 403 request blocked in the browser reader for the API access page and the homepage."
-  },
-  {
-   "name": "Indeed Hiring Lab API",
-   "url": "https://docs.indeed.com/ja/hiring-lab-api/",
-   "outcome": "blocked",
-   "fields_not_found": [],
-   "method": "browser",
-   "note": "HTTP 403 Request Blocked in the browser reader."
-  },
-  {
-   "name": "Reed",
-   "url": "https://www.reed.co.uk",
-   "outcome": "blocked",
-   "fields_not_found": [],
-   "method": "browser",
-   "note": "Homepage returned a Just a moment challenge page in the browser reader, so the site was recorded as blocked."
-  },
-  {
-   "name": "The Muse",
-   "url": "https://www.themuse.com",
-   "outcome": "blocked",
-   "fields_not_found": [],
-   "method": "browser",
-   "note": "Developer API page returned a Just a moment challenge page in the browser reader."
-  },
-  {
-   "name": "S&P Global Headcount Analytics",
-   "url": "https://www.spglobal.com",
-   "outcome": "blocked",
-   "fields_not_found": [],
-   "method": "browser",
-   "note": "Headcount Analytics product page returned HTTP 403 Access Denied in the browser reader."
-  }
- ],
- "blocked": [
-  {
-   "name": "Levels.fyi",
-   "url": "https://www.levels.fyi",
-   "reason": "HTTP 403 in the browser reader"
-  },
-  {
-   "name": "Indeed Hiring Lab API",
-   "url": "https://docs.indeed.com/ja/hiring-lab-api/",
-   "reason": "HTTP 403 in the browser reader"
-  },
-  {
-   "name": "Reed",
-   "url": "https://www.reed.co.uk",
-   "reason": "Challenge page on homepage in the browser reader"
-  },
-  {
-   "name": "The Muse",
-   "url": "https://www.themuse.com",
-   "reason": "Challenge page on developer API page in the browser reader"
-  },
-  {
-   "name": "S&P Global Headcount Analytics",
-   "url": "https://www.spglobal.com",
-   "reason": "HTTP 403 on product page in the browser reader"
-  }
- ]
+  ]
 }

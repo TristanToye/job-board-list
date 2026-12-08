@@ -1,0 +1,94 @@
+{
+ "id": "salary-com",
+ "name": "Salary.com",
+ "url": "https://www.salary.com",
+ "domains": "",
+ "type": "job-data",
+ "hq_country": "",
+ "founded": "",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Global",
+ "niche": "compensation data and job postings data via API and data feeds",
+ "segment": "",
+ "parent": "",
+ "business_model": "",
+ "api_status": "on-request",
+ "api_docs_url": "https://developers.salary.com/apis/welcome",
+ "partner_program": "yes",
+ "partner_url": "https://www.salary.com/partner",
+ "ingest_methods": [],
+ "notes": "Site says: \"You can access data via high-volume Cube Data Feeds for analytics and forecasting, or through RESTful APIs for real-time integration into your systems.\" Site says: \"Salary.API includes HR-reported compensation data, real-time job postings, compensable factors, skills intelligence, and analytics-ready datasets.\" Site says: \"Get started with REST APIs for compensation data, jobs, and pricing endpoints.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/salary-com/",
+ "indexable": true,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [
+  "api-on-request",
+  "partner-program"
+ ],
+ "connections": [],
+ "review": {
+  "board_id": "salary-com",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;business_model",
+  "note": "Partner, DaaS and developer pages state API delivery and a demo request form; the contact page shows a Waltham, MA headquarters address without a country.",
+  "method": "browser"
+ },
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://www.salary.com/partner/data-as-a-service",
+   "title": "Data as a Service",
+   "accessed": "2026-12-08",
+   "quote": "Salary.com delivers HR-reported compensation data and real-time labor market intelligence directly into your systems.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://www.salary.com/partner/data-as-a-service",
+   "title": "Data as a Service",
+   "accessed": "2026-12-08",
+   "quote": "Fill out the form to see how Salary.com data can support your HR and analytics initiatives.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.salary.com/partner",
+   "title": "Partnership Program",
+   "accessed": "2026-12-08",
+   "quote": "Salary.com offers strategic partnerships, technology integrations, co-marketing opportunities, and association collaborations.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://www.salary.com/partner/data-as-a-service",
+   "title": "Data as a Service",
+   "accessed": "2026-12-08",
+   "quote": "You can access data via high-volume Cube Data Feeds for analytics and forecasting, or through RESTful APIs for real-time integration into your systems.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://developers.salary.com/",
+   "title": "Salary.com Developer Documentation",
+   "accessed": "2026-12-08",
+   "quote": "Get started with REST APIs for compensation data, jobs, and pricing endpoints.",
+   "quote_check": "ok"
+  }
+ ]
+}

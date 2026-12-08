@@ -1,0 +1,79 @@
+{
+ "id": "jobgether",
+ "name": "Jobgether",
+ "url": "https://jobgether.com",
+ "domains": "",
+ "type": "board",
+ "hq_country": "",
+ "founded": "",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Global",
+ "niche": "remote and flexible jobs platform with a public jobs API",
+ "segment": "",
+ "parent": "",
+ "business_model": "",
+ "api_status": "public-open",
+ "api_docs_url": "https://jobgether.com/developers",
+ "partner_program": "unknown",
+ "partner_url": "",
+ "ingest_methods": [],
+ "notes": "Site says: \"Results are capped at 25 per page.\" Site says: \"We rate-limit at the edge rather than issuing keys, so keep request volume reasonable and cache what you can.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/jobgether/",
+ "indexable": false,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [
+  "api-open",
+  "job-board",
+  "remote"
+ ],
+ "connections": [],
+ "review": {
+  "board_id": "jobgether",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;parent;business_model;partner_program",
+  "note": "Developer page states the API is public and unauthenticated; the about page gives a founding year of 2020 in Brussels but no headquarters label, and no usable quote under 25 words was found for it.",
+  "method": "browser"
+ },
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://jobgether.com/about-us",
+   "title": "About Jobgether",
+   "accessed": "2026-12-08",
+   "quote": "We're an AI-powered career coach and matching platform helping people land remote and flexible jobs faster.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://jobgether.com/developers",
+   "title": "Job Search API",
+   "accessed": "2026-12-08",
+   "quote": "The API is public and unauthenticated.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://jobgether.com/developers",
+   "title": "Job Search API",
+   "accessed": "2026-12-08",
+   "quote": "Results are capped at 25 per page.",
+   "quote_check": "ok"
+  }
+ ]
+}

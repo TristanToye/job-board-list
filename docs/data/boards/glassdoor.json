@@ -90,6 +90,33 @@
    "to_id": "glassdoor",
    "source": "https://recruitbpm.com/integration",
    "quote": "Glassdoor delivers 2x better applicant quality at an average 30% lower cost per hire."
+  },
+  {
+   "relation": "sends-jobs-to",
+   "from": "ADP Recruiting Management",
+   "from_id": "adp-recruiting-management",
+   "to": "Glassdoor",
+   "to_id": "glassdoor",
+   "source": "https://apps.adp.com/en-US/apps/225628",
+   "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+  },
+  {
+   "relation": "sends-jobs-to",
+   "from": "ApplicantStack",
+   "from_id": "applicantstack",
+   "to": "Glassdoor",
+   "to_id": "glassdoor",
+   "source": "https://www.applicantstack.com/partners/",
+   "quote": "Glassdoor helps people find a job and company they love. Post for free from ApplicantStack."
+  },
+  {
+   "relation": "integrates-with",
+   "from": "ClearCompany",
+   "from_id": "clearcompany",
+   "to": "Glassdoor",
+   "to_id": "glassdoor",
+   "source": "https://clearcompany.com/capabilities/integrations/page/3",
+   "quote": "Glassdoor One of the world's largest job and recruiting sites."
   }
  ],
  "review": null,

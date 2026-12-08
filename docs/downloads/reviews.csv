@@ -463,3 +463,21 @@ hirebridge,2026-11-26,partially-verified,hq_country;languages;business_model;api
 clearcompany,2026-11-26,partially-verified,hq_country;languages;parent;api_status;ingest_methods,"Homepage, pricing, partnerships, integrations and about pages were read; pricing by request and partner program are stated.",browser
 talentech,2026-11-26,partially-verified,hq_country;languages;parent,"Homepage, about, pricing, legal, partner network and developer portal were read; API access, pricing and partner program are stated.",browser
 hireful,2026-11-26,partially-verified,languages;parent;api_status;ingest_methods,"Homepage, pricing, software partners, about and terms pages were read; registered address, pricing and partner program are stated.",browser
+coresignal,2026-12-08,partially-verified,hq_country;parent;languages;partner_program,"Pages state founding year, plans and API key access but no headquarters, parent company or language options.",mixed
+theirstack,2026-12-08,partially-verified,hq_country;parent;languages;partner_program,"Pages state founding year, credit-based plans and API key access but no headquarters, parent company or language options.",mixed
+techmap,2026-12-08,partially-verified,founded;parent;languages,Imprint and about pages state a German headquarters; pricing and API pages state access terms; no founding year or parent named.,mixed
+jobspikr,2026-12-08,partially-verified,hq_country;languages;api_status;partner_program,About page names parent company and launch year; contact page lists an address without a headquarters label.,mixed
+apify,2026-12-08,partially-verified,hq_country;founded;parent;languages,"Pricing, API and partner pages state access terms; about page gives Founded in 2015, too short to quote as a sentence.",mixed
+bright-data,2026-12-08,blocked,,"Headless browser reader returned blocked: true, so no facts were recorded.",mixed
+salary-com,2026-12-08,partially-verified,hq_country;founded;parent;business_model,"Partner, DaaS and developer pages state API delivery and a demo request form; the contact page shows a Waltham, MA headquarters address without a country.",browser
+visier,2026-12-08,partially-verified,hq_country;founded;parent;business_model;api_status,"Compensation Benchmarks API docs say access requires a Visier account and an administrator, with no public key or self-serve sign-up stated; the company page gives no founding year.",browser
+esco,2026-12-08,partially-verified,hq_country;founded;partner_program;business_model;api_status,"API page describes the web-service API, and the news page says a future upgrade will require an API key; current key requirements are not stated.",browser
+crustdata,2026-12-08,partially-verified,hq_country;founded;parent;partner_program,Pricing is in credits with no public dollar rate; the homepage address is not labelled headquarters.,browser
+jobgether,2026-12-08,partially-verified,hq_country;parent;business_model;partner_program,"Developer page states the API is public and unauthenticated; the about page gives a founding year of 2020 in Brussels but no headquarters label, and no usable quote under 25 words was found for it.",browser
+explorium,2026-12-08,partially-verified,hq_country;founded;parent;business_model;api_status;partner_program,Workforce trends endpoint docs show an api_key header; how a key is obtained is not stated on the pages read.,browser
+arbeitnow,2026-12-08,partially-verified,hq_country;founded;parent;partner_program,Blog page states the free job search API needs no key and that commercial use carries a monthly fee.,browser
+remotive,2026-12-08,partially-verified,hq_country;founded;parent;api_status;partner_program,API terms page states access is granted for developers and that jobs are delayed by 24 hours; key requirement is not stated.,browser
+people-data-labs,2026-12-08,partially-verified,hq_country;founded;parent;partner_program,"Pricing and home pages state self-serve sign-up, credit plans, daily job posting refresh and custom data feed delivery.",browser
+indeed,2026-12-08,blocked,,HTTP 403 Request Blocked in the browser reader.,browser
+reed,2026-12-08,blocked,,"Homepage returned a Just a moment challenge page in the browser reader, so the site was recorded as blocked.",browser
+themuse,2026-12-08,blocked,,Developer API page returned a Just a moment challenge page in the browser reader.,browser

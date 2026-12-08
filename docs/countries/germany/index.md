@@ -1,6 +1,6 @@
 # Job boards in Germany
 
-24 job boards and related entries based in or serving Germany.
+25 job boards and related entries based in or serving Germany.
 
 - [CareerBuilder](https://jobboardlist.com/boards/careerbuilder/): board, Large tier
 - [StepStone](https://jobboardlist.com/boards/stepstone/): board, Established tier, Partner-only API
@@ -26,5 +26,6 @@
 - [Workeer](https://jobboardlist.com/boards/workeer/): board
 - [CuratorSearch](https://jobboardlist.com/boards/curatorsearch/): board
 - [Jobdigger](https://jobboardlist.com/boards/jobdigger/): feed-aggregator
+- [Techmap](https://jobboardlist.com/boards/techmap/): job-data, Self-serve API key
 
 Canonical page: https://jobboardlist.com/countries/germany/

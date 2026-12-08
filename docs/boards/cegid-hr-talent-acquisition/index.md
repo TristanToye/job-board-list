@@ -15,7 +15,7 @@ Cegid HR Talent Acquisition is an applicant tracking system, focused on recruitm
 
 ## Quick answers
 
-**Which platforms does Cegid HR Talent Acquisition connect to?** According to this directory, Cegid HR Talent Acquisition sends jobs to Indeed.
+**Which platforms does Cegid HR Talent Acquisition connect to?** According to this directory, Cegid HR Talent Acquisition sends jobs to Indeed, Pôle Emploi; integrates with Broadbean.
 
 ## Sources
 

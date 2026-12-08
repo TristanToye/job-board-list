@@ -1,6 +1,6 @@
 # Pay per post
 
-Employers pay for each job posting. 47 entries in the directory.
+Employers pay for each job posting. 49 entries in the directory.
 
 - [Dice](https://jobboardlist.com/boards/dice/): niche-board, Partner-only API
 - [GovernmentJobs.com](https://jobboardlist.com/boards/governmentjobs-com/): government
@@ -40,6 +40,7 @@ Employers pay for each job posting. 47 entries in the directory.
 - [Career Poster](https://jobboardlist.com/boards/career-poster/): multiposting
 - [Careers.Indigenous.Link](https://jobboardlist.com/boards/careers-indigenous-link/): niche-board, No known API
 - [CuratorSearch](https://jobboardlist.com/boards/curatorsearch/): board
+- [Fantastic.jobs](https://jobboardlist.com/boards/fantastic-jobs/): job-data, Self-serve API key
 - [Gippslander](https://jobboardlist.com/boards/gippslander/): board
 - [Go Zambia Jobs](https://jobboardlist.com/boards/go-zambia-jobs/): board
 - [Healthcarejobs.ie](https://jobboardlist.com/boards/healthcarejobs-ie/): niche-board
@@ -47,6 +48,7 @@ Employers pay for each job posting. 47 entries in the directory.
 - [JobAlert](https://jobboardlist.com/boards/jobalert/): aggregator
 - [Kumara Vine](https://jobboardlist.com/boards/kumara-vine/): niche-board
 - [Szukam Pracy](https://jobboardlist.com/boards/szukam-pracy/): board
+- [Techmap](https://jobboardlist.com/boards/techmap/): job-data, Self-serve API key
 - [Verde Talent](https://jobboardlist.com/boards/verde-talent/): board
 - [Yakka](https://jobboardlist.com/boards/yakka/): niche-board, No known API
 

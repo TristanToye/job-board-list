@@ -42,7 +42,17 @@
   "subscription",
   "tech"
  ],
- "connections": [],
+ "connections": [
+  {
+   "relation": "integrates-with",
+   "from": "Gupy",
+   "from_id": "gupy",
+   "to": "LinkedIn",
+   "to_id": "linkedin",
+   "source": "https://www.gupy.io/software-de-recrutamento-e-selecao",
+   "quote": "Conte com as integrações com o LinkedIn para impulsionar hunting e simplificar inscrições."
+  }
+ ],
  "review": {
   "board_id": "gupy",
   "reviewed": "2026-11-26",

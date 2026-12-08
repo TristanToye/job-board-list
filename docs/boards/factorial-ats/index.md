@@ -18,6 +18,8 @@ Factorial ATS is an applicant tracking system, focused on recruiting module of t
 
 **Does Factorial ATS have an API?** According to this directory, Factorial ATS offers an API you can use with a self-serve key. Documentation: https://apidoc.factorialhr.com/docs/getting-started.
 
+**Which platforms does Factorial ATS connect to?** According to this directory, Factorial ATS integrates with LinkedIn.
+
 ## Sources
 
 - [Factorial talent](https://factorial.com/talent) (Existence and description, checked 2026-11-23): "Software to recruit talent faster and better"

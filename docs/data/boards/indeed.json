@@ -332,9 +332,52 @@
    "to_id": "indeed",
    "source": "https://hireserve.com/multiple-job-board-integrations/",
    "quote": "automatically distribute it to leading platforms like Indeed, Monster, Reed and more"
+  },
+  {
+   "relation": "sends-jobs-to",
+   "from": "ADP Recruiting Management",
+   "from_id": "adp-recruiting-management",
+   "to": "Indeed",
+   "to_id": "indeed",
+   "source": "https://apps.adp.com/en-US/apps/225628",
+   "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+  },
+  {
+   "relation": "sends-jobs-to",
+   "from": "iCIMS",
+   "from_id": "icims",
+   "to": "Indeed",
+   "to_id": "indeed",
+   "source": "https://www.icims.com/company/newsroom/applynetworkmilestone/",
+   "quote": "Available to all iCIMS customers, the iCIMS Apply Network is supported by job sites such as Indeed, LinkedIn, ZipRecruiter and Hire Intelligence."
+  },
+  {
+   "relation": "integrates-with",
+   "from": "Rippling Recruiting",
+   "from_id": "rippling",
+   "to": "Indeed",
+   "to_id": "indeed",
+   "source": "https://www.rippling.com/products/hr/recruiting",
+   "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+  },
+  {
+   "relation": "integrates-with",
+   "from": "ClearCompany",
+   "from_id": "clearcompany",
+   "to": "Indeed",
+   "to_id": "indeed",
+   "source": "https://clearcompany.com/capabilities/integrations/page/4",
+   "quote": "Indeed Find top-notch candidates for your business while streamlining the interviewing process."
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "indeed",
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "HTTP 403 Request Blocked in the browser reader.",
+  "method": "browser"
+ },
  "owners": [
   {
    "id": "recruit",

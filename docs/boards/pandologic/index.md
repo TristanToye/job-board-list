@@ -18,6 +18,8 @@ PandoLogic is a programmatic job advertising platform based in the United States
 
 **How large is PandoLogic?** PandoLogic ranks #428,954 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Small tier. This measures how widely the site is linked to, not traffic or job volume.
 
+**Which platforms does PandoLogic connect to?** According to this directory, PandoLogic receives jobs from Jobvite.
+
 ## Sources
 
 - [Programmatic Recruitment Software Powered by AI | Pandologic](https://pandologic.com) (Existence and description, checked 2026-11-11): "Programmatic Recruitment Software Powered by AI"

@@ -191,7 +191,14 @@
    "quote": "automatically distribute it to leading platforms like Indeed, Monster, Reed and more"
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "reed",
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "Homepage returned a Just a moment challenge page in the browser reader, so the site was recorded as blocked.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
  "sources": [

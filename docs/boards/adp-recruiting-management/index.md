@@ -20,6 +20,8 @@ ADP Recruiting Management is an applicant tracking system, focused on HCM suite 
 
 **How large is ADP Recruiting Management?** ADP Recruiting Management ranks #1,809 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Large tier. This measures how widely the site is linked to, not traffic or job volume.
 
+**Which platforms does ADP Recruiting Management connect to?** According to this directory, ADP Recruiting Management sends jobs to JobTarget, ZipRecruiter, Indeed, Glassdoor.
+
 ## Sources
 
 - [Talent | ADP](https://www.adp.com/what-we-offer/talent) (Existence and description, checked 2026-11-23): "No matter your business’s size or industry, we can help you excel at recruitment and onboarding, learning and development, performance management and more."

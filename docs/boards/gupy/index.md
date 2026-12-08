@@ -18,6 +18,8 @@ Gupy is an applicant tracking system, focused on AI recruitment and selection so
 
 **How large is Gupy?** Gupy ranks #12,266 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Established tier. This measures how widely the site is linked to, not traffic or job volume.
 
+**Which platforms does Gupy connect to?** According to this directory, Gupy integrates with LinkedIn.
+
 ## Sources
 
 - [Software de Recrutamento e Seleção com IA | Gupy ATS](https://www.gupy.io/software-de-recrutamento-e-selecao) (Existence and description, checked 2026-11-23): "Nossa solução oferece automação inteligente, integrações robustas por API, múltiplas páginas de carreira, portal de vagas com divulgação ilimitada"

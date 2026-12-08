@@ -5,7 +5,7 @@
  "domains": "",
  "type": "job-data",
  "hq_country": "",
- "founded": "",
+ "founded": "2016",
  "markets": "",
  "countries_served": [
   "ZZ"
@@ -16,16 +16,16 @@
  "niche": "B2B company, employee and job posting data",
  "segment": "",
  "parent": "",
- "business_model": "",
- "api_status": "unknown",
- "api_docs_url": "",
+ "business_model": "free trial, then monthly subscription plans from $49",
+ "api_status": "public-key",
+ "api_docs_url": "https://docs.coresignal.com/",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Site says: \"1 million new jobs added daily, all active jobs rescraped every 24 hours\" Site says: \"Deduplicated, multi-source records from job boards, company websites, and ATS\"",
+ "notes": "Site says: \"1 million new jobs added daily, all active jobs rescraped every 24 hours\" Site says: \"Deduplicated, multi-source records from job boards, company websites, and ATS\" Site says: \"Deduplicated active and historical job listings from multiple sources for HR tech, sales tech, and market research\" Site says: \"Query fresh company, employee, and jobs data as native Snowflake tables.\" Multi-source company, employee and jobs data; job listings can be delivered via API, flat files to S3 or Snowflake tables.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/coresignal/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Small",
   "label": "Small",
@@ -34,9 +34,20 @@
   "source": "Majestic Million (CC BY 3.0)",
   "list_date": "2026-11-23"
  },
- "tags": [],
+ "tags": [
+  "api-self-serve",
+  "free-to-post",
+  "subscription"
+ ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "coresignal",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;parent;languages;partner_program",
+  "note": "Pages state founding year, plans and API key access but no headquarters, parent company or language options.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -78,6 +89,54 @@
    "title": "Jobs API: Access a Large-Scale Jobs Database",
    "accessed": "2026-11-20",
    "quote": "Get API key from self-service",
+   "quote_check": "ok"
+  },
+  {
+   "field": "existence",
+   "url": "https://coresignal.com/about-us/",
+   "title": "About us",
+   "accessed": "2026-12-08",
+   "quote": "Founded in 2016, Coresignal now employs over 80 technology specialists.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://coresignal.com/integrations/",
+   "title": "Integrations",
+   "accessed": "2026-12-08",
+   "quote": "Plans start at $49 per month",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://coresignal.com/pricing/",
+   "title": "Pricing",
+   "accessed": "2026-12-08",
+   "quote": "Pay for what you need, scale when you're ready.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://docs.coresignal.com/api-introduction/authorization",
+   "title": "Authorization",
+   "accessed": "2026-12-08",
+   "quote": "You can get the API Key from Coresignal's self-service platform.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://coresignal.com/",
+   "title": "Homepage",
+   "accessed": "2026-12-08",
+   "quote": "Deduplicated active and historical job listings from multiple sources for HR tech, sales tech, and market research",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://coresignal.com/integrations/",
+   "title": "Integrations",
+   "accessed": "2026-12-08",
+   "quote": "Query fresh company, employee, and jobs data as native Snowflake tables.",
    "quote_check": "ok"
   }
  ]

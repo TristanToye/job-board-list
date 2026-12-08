@@ -1,0 +1,77 @@
+{
+ "id": "visier",
+ "name": "Visier",
+ "url": "https://www.visier.com",
+ "domains": "",
+ "type": "job-data",
+ "hq_country": "",
+ "founded": "",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Global",
+ "niche": "workforce analytics platform with a compensation benchmarks API",
+ "segment": "",
+ "parent": "",
+ "business_model": "",
+ "api_status": "unknown",
+ "api_docs_url": "",
+ "partner_program": "yes",
+ "partner_url": "https://www.visier.com/company/partners/",
+ "ingest_methods": [],
+ "notes": "Site says: \"With the Compensation Benchmarks API, you can access comprehensive base salary data for thousands of US jobs across 28 industries.\" Site says: \"To use APIs, you must have a Visier account and authenticate.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/visier/",
+ "indexable": false,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [
+  "partner-program"
+ ],
+ "connections": [],
+ "review": {
+  "board_id": "visier",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;business_model;api_status",
+  "note": "Compensation Benchmarks API docs say access requires a Visier account and an administrator, with no public key or self-serve sign-up stated; the company page gives no founding year.",
+  "method": "browser"
+ },
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://www.visier.com/",
+   "title": "Visier home",
+   "accessed": "2026-12-08",
+   "quote": "Visier Workforce AI turns scattered people data into workforce context that adapts as your organization changes.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://www.visier.com/company/partners/",
+   "title": "Partner with Visier",
+   "accessed": "2026-12-08",
+   "quote": "Ready to join the Visier Partner program?",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://docs.visier.com/developer/apis/compensation-benchmarks/compensation-benchmarks-api.htm",
+   "title": "Compensation Benchmarks API",
+   "accessed": "2026-12-08",
+   "quote": "With the Compensation Benchmarks API, you can access comprehensive base salary data for thousands of US jobs across 28 industries.",
+   "quote_check": "ok"
+  }
+ ]
+}

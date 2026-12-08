@@ -1,6 +1,6 @@
 # Self-serve API
 
-Provides a documented API with a self-serve key. 34 entries in the directory.
+Provides a documented API with a self-serve key. 42 entries in the directory.
 
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
 - [BambooHR](https://jobboardlist.com/boards/bamboohr/): ats, Self-serve API key
@@ -16,6 +16,7 @@ Provides a documented API with a self-serve key. 34 entries in the directory.
 - [Breezy HR](https://jobboardlist.com/boards/breezy/): ats, Self-serve API key
 - [Rippling Recruiting](https://jobboardlist.com/boards/rippling/): ats, Self-serve API key
 - [Reed](https://jobboardlist.com/boards/reed/): board, Self-serve API key
+- [Apify](https://jobboardlist.com/boards/apify/): job-data, Self-serve API key
 - [Personio](https://jobboardlist.com/boards/personio/): ats, Self-serve API key
 - [Saramin](https://jobboardlist.com/boards/saramin/): board, Self-serve API key
 - [SAP SuccessFactors Recruiting](https://jobboardlist.com/boards/successfactors/): ats, Self-serve API key
@@ -27,8 +28,10 @@ Provides a documented API with a self-serve key. 34 entries in the directory.
 - [Fountain](https://jobboardlist.com/boards/fountain/): ats, Self-serve API key
 - [Taleez](https://jobboardlist.com/boards/taleez/): ats, Self-serve API key
 - [Flatchr](https://jobboardlist.com/boards/flatchr/): ats, Self-serve API key
+- [Coresignal](https://jobboardlist.com/boards/coresignal/): job-data, Self-serve API key
 - [Kula](https://jobboardlist.com/boards/kula/): ats, Self-serve API key
 - [Happy Monday](https://jobboardlist.com/boards/happy-monday/): board, Self-serve API key
+- [TheirStack](https://jobboardlist.com/boards/theirstack/): job-data, Self-serve API key
 - [Jobsuche (Bundesagentur fur Arbeit)](https://jobboardlist.com/boards/jobsuche-ba/): government, Self-serve API key
 - [France Travail](https://jobboardlist.com/boards/francetravail/): government, Self-serve API key
 - [The Muse](https://jobboardlist.com/boards/themuse/): board+employer-brand, Self-serve API key
@@ -36,5 +39,10 @@ Provides a documented API with a self-serve key. 34 entries in the directory.
 - [Arbeidsplassen (NAV)](https://jobboardlist.com/boards/nav-arbeidsplassen/): government, Self-serve API key
 - [Oracle Recruiting Cloud](https://jobboardlist.com/boards/oracle-recruiting/): ats, Self-serve API key
 - [Atlas](https://jobboardlist.com/boards/atlas/): ats, Self-serve API key
+- [Crustdata](https://jobboardlist.com/boards/crustdata/): job-data, Self-serve API key
+- [Fantastic.jobs](https://jobboardlist.com/boards/fantastic-jobs/): job-data, Self-serve API key
+- [People Data Labs](https://jobboardlist.com/boards/people-data-labs/): job-data, Self-serve API key
+- [SerpApi](https://jobboardlist.com/boards/serpapi/): job-data, Self-serve API key
+- [Techmap](https://jobboardlist.com/boards/techmap/): job-data, Self-serve API key
 
 Canonical page: https://jobboardlist.com/tags/api-self-serve/

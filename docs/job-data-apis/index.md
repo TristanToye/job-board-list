@@ -5,20 +5,37 @@
 - [Australian Bureau of Statistics](https://jobboardlist.com/boards/australian-bureau-of-statistics/): labour market information source, API status unknown
 - [O*NET](https://jobboardlist.com/boards/o-net/): labour market information source, Self-serve API key
 - [Statistics Austria](https://jobboardlist.com/boards/statistics-austria/): labour market information source, API status unknown
-- [Apify](https://jobboardlist.com/boards/apify/): job data provider, API status unknown
+- [Apify](https://jobboardlist.com/boards/apify/): job data provider, Self-serve API key
 - [Bright Data](https://jobboardlist.com/boards/bright-data/): job data provider, API status unknown
 - [Lightcast](https://jobboardlist.com/boards/lightcast/): labour market information source, API status unknown
 - [Nomis](https://jobboardlist.com/boards/nomis/): labour market information source, Open API (no key)
 - [Revelio Labs](https://jobboardlist.com/boards/revelio-labs/): labour market information source, API status unknown
-- [Coresignal](https://jobboardlist.com/boards/coresignal/): job data provider, API status unknown
+- [Coresignal](https://jobboardlist.com/boards/coresignal/): job data provider, Self-serve API key
 - [Burning Glass Institute](https://jobboardlist.com/boards/burning-glass-institute/): labour market information source, API status unknown
 - [Textkernel](https://jobboardlist.com/boards/textkernel/): labour market information source, API status unknown
-- [TheirStack](https://jobboardlist.com/boards/theirstack/): job data provider, API status unknown
+- [TheirStack](https://jobboardlist.com/boards/theirstack/): job data provider, Self-serve API key
 - [JobsPikr](https://jobboardlist.com/boards/jobspikr/): job data provider, API status unknown
 - [Eurostat](https://jobboardlist.com/boards/eurostat/): labour market information source, API status unknown
 - [Japan Institute for Labour Policy and Training](https://jobboardlist.com/boards/japan-institute-for-labour-policy-and-training/): labour market information source, API status unknown
-- [Techmap](https://jobboardlist.com/boards/techmap/): job data provider, API status unknown
+- [Crustdata](https://jobboardlist.com/boards/crustdata/): job data provider, Self-serve API key
+- [DataForSEO](https://jobboardlist.com/boards/dataforseo/): job data provider, API status unknown
+- [Decodo](https://jobboardlist.com/boards/decodo/): job data provider, API status unknown
+- [ESCO (European Commission)](https://jobboardlist.com/boards/esco/): labour market information source, API status unknown
+- [Explorium](https://jobboardlist.com/boards/explorium/): job data provider, API status unknown
+- [Fantastic.jobs](https://jobboardlist.com/boards/fantastic-jobs/): job data provider, Self-serve API key
+- [Grepsr](https://jobboardlist.com/boards/grepsr/): job data provider, API status unknown
+- [MixRank](https://jobboardlist.com/boards/mixrank/): job data provider, API key on request
+- [People Data Labs](https://jobboardlist.com/boards/people-data-labs/): job data provider, Self-serve API key
+- [Salary.com](https://jobboardlist.com/boards/salary-com/): job data provider, API key on request
+- [SerpApi](https://jobboardlist.com/boards/serpapi/): job data provider, Self-serve API key
+- [Techmap](https://jobboardlist.com/boards/techmap/): job data provider, Self-serve API key
+- [Thinknum](https://jobboardlist.com/boards/thinknum/): job data provider, API status unknown
+- [Visier](https://jobboardlist.com/boards/visier/): job data provider, API status unknown
+- [Xverum](https://jobboardlist.com/boards/xverum/): job data provider, API status unknown
+- [Remotive](https://jobboardlist.com/boards/remotive/): niche job board, Open API (no key)
+- [Arbeitnow](https://jobboardlist.com/boards/arbeitnow/): niche job board, Open API (no key)
 - [Google for Jobs](https://jobboardlist.com/boards/google-jobs/): search-aggregator, Open API (no key)
+- [Jobgether](https://jobboardlist.com/boards/jobgether/): job board, Open API (no key)
 - [Remotli](https://jobboardlist.com/boards/remotli/): job board, Open API (no key)
 - [USAJOBS](https://jobboardlist.com/boards/usajobs/): government job site, Self-serve API key
 - [Reed](https://jobboardlist.com/boards/reed/): job board, Self-serve API key

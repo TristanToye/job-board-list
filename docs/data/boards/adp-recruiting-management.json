@@ -38,7 +38,44 @@
   "ats",
   "partner-program"
  ],
- "connections": [],
+ "connections": [
+  {
+   "relation": "sends-jobs-to",
+   "from": "ADP Recruiting Management",
+   "from_id": "adp-recruiting-management",
+   "to": "JobTarget",
+   "to_id": "jobtarget",
+   "source": "https://apps.adp.com/en-US/apps/225628",
+   "quote": "Leverage ADP Workforce Now’s integration with JobTarget and its programmatic advertising capability to post requisitions across 25,000+ job sites."
+  },
+  {
+   "relation": "sends-jobs-to",
+   "from": "ADP Recruiting Management",
+   "from_id": "adp-recruiting-management",
+   "to": "ZipRecruiter",
+   "to_id": "ziprecruiter",
+   "source": "https://apps.adp.com/en-US/apps/225628",
+   "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+  },
+  {
+   "relation": "sends-jobs-to",
+   "from": "ADP Recruiting Management",
+   "from_id": "adp-recruiting-management",
+   "to": "Indeed",
+   "to_id": "indeed",
+   "source": "https://apps.adp.com/en-US/apps/225628",
+   "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+  },
+  {
+   "relation": "sends-jobs-to",
+   "from": "ADP Recruiting Management",
+   "from_id": "adp-recruiting-management",
+   "to": "Glassdoor",
+   "to_id": "glassdoor",
+   "source": "https://apps.adp.com/en-US/apps/225628",
+   "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+  }
+ ],
  "review": {
   "board_id": "adp-recruiting-management",
   "reviewed": "2026-11-26",

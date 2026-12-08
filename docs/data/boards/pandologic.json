@@ -38,7 +38,17 @@
   "job-distribution",
   "partner-program"
  ],
- "connections": [],
+ "connections": [
+  {
+   "relation": "sends-jobs-to",
+   "from": "Jobvite",
+   "from_id": "jobvite",
+   "to": "PandoLogic",
+   "to_id": "pandologic",
+   "source": "https://www.jobvite.com/marketplace/providers/pandologic",
+   "quote": "Jobs are shared in real time from Jobvite to PandoLogic."
+  }
+ ],
  "review": {
   "board_id": "pandologic",
   "reviewed": "2026-11-12",

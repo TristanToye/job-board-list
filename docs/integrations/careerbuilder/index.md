@@ -4,6 +4,7 @@ Platforms CareerBuilder connects to, each from a page on one party's own site.
 
 ## Applicant tracking systems
 
+- ApplicantStack: receives jobs from (https://www.applicantstack.com/partners/)
 - Ceipal: receives jobs from (https://www.ceipal.com/staffing-agency-software/applicant-tracking-system)
 - Crelate: integrates with (https://www.crelate.com/pricing)
 - JobDiva: integrates with (https://www.jobdiva.com/recruiting-software-third-party-integrations)

@@ -5,6 +5,7 @@ Platforms Broadbean connects to, each from a page on one party's own site.
 ## Applicant tracking systems
 
 - Atlas: integrates with (https://recruitwithatlas.com/integrations/)
+- Cegid HR Talent Acquisition: integrates with (https://www.cegid.com/global/isv-partners/)
 - iCIMS: integrates with (https://www.broadbean.com/partners/)
 - JobAdder: integrates with (https://jobadder.com/platform/operations/integrations)
 - JobDiva: integrates with (https://www.jobdiva.com/recruiting-software-third-party-integrations)

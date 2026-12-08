@@ -40,7 +40,17 @@
   "partner-program",
   "subscription"
  ],
- "connections": [],
+ "connections": [
+  {
+   "relation": "integrates-with",
+   "from": "Factorial ATS",
+   "from_id": "factorial-ats",
+   "to": "LinkedIn",
+   "to_id": "linkedin",
+   "source": "https://factorial.com/apps",
+   "quote": "Enhance your talent acquisition process with LinkedIn."
+  }
+ ],
  "review": {
   "board_id": "factorial-ats",
   "reviewed": "2026-11-26",

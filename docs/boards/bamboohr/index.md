@@ -28,7 +28,7 @@ BambooHR is an applicant tracking system based in the United States. It was foun
 
 **How large is BambooHR?** BambooHR ranks #3,235 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Large tier. This measures how widely the site is linked to, not traffic or job volume.
 
-**Which platforms does BambooHR connect to?** According to this directory, BambooHR sends jobs to SEEK, JobStreet, Jobsdb; integrates with Greenhouse Software.
+**Which platforms does BambooHR connect to?** According to this directory, BambooHR sends jobs to SEEK, JobStreet, Jobsdb; integrates with Greenhouse Software, ZipRecruiter.
 
 **How do you get API access to BambooHR?** According to BambooHR's own documentation, access works like this: Free developer portal account, where applications are registered for a client ID and secret; requests authenticate with API key sent over HTTP Basic authentication; OAuth authorization flow for registered applications.
 

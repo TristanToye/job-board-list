@@ -39,7 +39,26 @@
   "partner-program",
   "smb"
  ],
- "connections": [],
+ "connections": [
+  {
+   "relation": "integrates-with",
+   "from": "Rippling Recruiting",
+   "from_id": "rippling",
+   "to": "LinkedIn",
+   "to_id": "linkedin",
+   "source": "https://www.rippling.com/products/hr/recruiting",
+   "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+  },
+  {
+   "relation": "integrates-with",
+   "from": "Rippling Recruiting",
+   "from_id": "rippling",
+   "to": "Indeed",
+   "to_id": "indeed",
+   "source": "https://www.rippling.com/products/hr/recruiting",
+   "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+  }
+ ],
  "review": {
   "board_id": "rippling",
   "reviewed": "2026-11-06",

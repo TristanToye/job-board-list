@@ -1,13 +1,15 @@
 # Free to post
 
-Employers can post jobs without paying. 55 entries in the directory.
+Employers can post jobs without paying. 60 entries in the directory.
 
 - [Workable](https://jobboardlist.com/boards/workable/): ats, Self-serve API key
 - [BambooHR](https://jobboardlist.com/boards/bamboohr/): ats, Self-serve API key
 - [Freelancer.com](https://jobboardlist.com/boards/freelancer-com/): freelance-platform
 - [USAJOBS](https://jobboardlist.com/boards/usajobs/): government, Self-serve API key
 - [Wellfound](https://jobboardlist.com/boards/wellfound/): niche-board, No known API
+- [Apify](https://jobboardlist.com/boards/apify/): job-data, Self-serve API key
 - [VDAB](https://jobboardlist.com/boards/vdab/): government, API key on request
+- [Remotive](https://jobboardlist.com/boards/remotive/): niche-board, Open API (no key)
 - [VelvetJobs](https://jobboardlist.com/boards/velvetjobs/): outplacement
 - [Internshala](https://jobboardlist.com/boards/internshala/): niche-board
 - [Le Forem](https://jobboardlist.com/boards/le-forem/): government
@@ -17,6 +19,7 @@ Employers can post jobs without paying. 55 entries in the directory.
 - [jobup.ch](https://jobboardlist.com/boards/jobup-ch/): board
 - [Profession.hu](https://jobboardlist.com/boards/profession-hu/): board
 - [WorkInDenmark](https://jobboardlist.com/boards/workindenmark/): government
+- [Coresignal](https://jobboardlist.com/boards/coresignal/): job-data, Self-serve API key
 - [JobScout24](https://jobboardlist.com/boards/jobscout24/): board
 - [Work at a Startup](https://jobboardlist.com/boards/yc-waas/): niche-board, No known API
 - [Arbeitnow](https://jobboardlist.com/boards/arbeitnow/): niche-board, Open API (no key)
@@ -25,6 +28,7 @@ Employers can post jobs without paying. 55 entries in the directory.
 - [Trabajos.com](https://jobboardlist.com/boards/trabajos-com/): board
 - [Empregos.com.br](https://jobboardlist.com/boards/empregos-com-br/): board
 - [Torre.ai](https://jobboardlist.com/boards/torre-ai/): board
+- [TheirStack](https://jobboardlist.com/boards/theirstack/): job-data, Self-serve API key
 - [StudentJob FR](https://jobboardlist.com/boards/studentjob-fr/): niche-board
 - [Freelancer.nl](https://jobboardlist.com/boards/freelancer-nl/): board
 - [Moka ATS (MokaHR)](https://jobboardlist.com/boards/moka-ats-mokahr/): ats
@@ -52,6 +56,7 @@ Employers can post jobs without paying. 55 entries in the directory.
 - [Maison de Talents](https://jobboardlist.com/boards/maison-de-talents/): board
 - [Portal del Empleo](https://jobboardlist.com/boards/portal-del-empleo/): government
 - [Remotli](https://jobboardlist.com/boards/remotli/): board, Open API (no key)
+- [SerpApi](https://jobboardlist.com/boards/serpapi/): job-data, Self-serve API key
 - [StudentJob Sweden](https://jobboardlist.com/boards/studentjob-sweden/): niche-board
 - [TopTrabajos](https://jobboardlist.com/boards/toptrabajos/): board
 - [Trovolavoro](https://jobboardlist.com/boards/trovolavoro/): board

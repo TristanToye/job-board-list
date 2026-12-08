@@ -1,0 +1,80 @@
+{
+ "id": "serpapi",
+ "name": "SerpApi",
+ "url": "https://serpapi.com",
+ "domains": "",
+ "type": "job-data",
+ "hq_country": "",
+ "founded": "",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Global",
+ "niche": "search engine results API including a Google Jobs results API",
+ "segment": "",
+ "parent": "",
+ "business_model": "free plan, monthly subscriptions and enterprise plans",
+ "api_status": "public-key",
+ "api_docs_url": "https://serpapi.com/google-jobs-api",
+ "partner_program": "unknown",
+ "partner_url": "",
+ "ingest_methods": [],
+ "notes": "Site says: \"The API endpoint is https://serpapi.com/search?engine=google_jobs Head to the playground for a live and interactive demo.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/serpapi/",
+ "indexable": true,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [
+  "api-self-serve",
+  "free-to-post",
+  "subscription"
+ ],
+ "connections": [],
+ "review": null,
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://serpapi.com",
+   "title": "SerpApi homepage",
+   "accessed": "2026-12-08",
+   "quote": "Scrape Google and other search engines from our fast, easy, and complete API.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://serpapi.com/pricing",
+   "title": "SerpApi pricing",
+   "accessed": "2026-12-08",
+   "quote": "Start for free, upgrade as you grow, or contact our team about an enterprise plan tailored to your volume, performance, and compliance needs.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://serpapi.com/pricing",
+   "title": "SerpApi pricing",
+   "accessed": "2026-12-08",
+   "quote": "Start for free, upgrade as you grow, or contact our team about an enterprise plan tailored to your volume, performance, and compliance needs.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://serpapi.com/google-jobs-api",
+   "title": "Google Jobs API",
+   "accessed": "2026-12-08",
+   "quote": "The API endpoint is https://serpapi.com/search?engine=google_jobs Head to the playground for a live and interactive demo.",
+   "quote_check": "ok"
+  }
+ ]
+}

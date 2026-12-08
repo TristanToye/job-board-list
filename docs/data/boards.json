@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-08",
- "count": 687,
+ "count": 702,
  "boards": [
   {
    "id": "indeed",
@@ -336,9 +336,52 @@
      "to_id": "indeed",
      "source": "https://hireserve.com/multiple-job-board-integrations/",
      "quote": "automatically distribute it to leading platforms like Indeed, Monster, Reed and more"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ADP Recruiting Management",
+     "from_id": "adp-recruiting-management",
+     "to": "Indeed",
+     "to_id": "indeed",
+     "source": "https://apps.adp.com/en-US/apps/225628",
+     "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "Indeed",
+     "to_id": "indeed",
+     "source": "https://www.icims.com/company/newsroom/applynetworkmilestone/",
+     "quote": "Available to all iCIMS customers, the iCIMS Apply Network is supported by job sites such as Indeed, LinkedIn, ZipRecruiter and Hire Intelligence."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Rippling Recruiting",
+     "from_id": "rippling",
+     "to": "Indeed",
+     "to_id": "indeed",
+     "source": "https://www.rippling.com/products/hr/recruiting",
+     "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "Indeed",
+     "to_id": "indeed",
+     "source": "https://clearcompany.com/capabilities/integrations/page/4",
+     "quote": "Indeed Find top-notch candidates for your business while streamlining the interviewing process."
     }
    ],
-   "review": null,
+   "review": {
+    "board_id": "indeed",
+    "reviewed": "2026-12-08",
+    "outcome": "blocked",
+    "fields_not_found": "",
+    "note": "HTTP 403 Request Blocked in the browser reader.",
+    "method": "browser"
+   },
    "owners": [
     {
      "id": "recruit",
@@ -694,6 +737,51 @@
      "to_id": "linkedin",
      "source": "https://www.homerun.co/integrations",
      "quote": "Apply with LinkedIn"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Gupy",
+     "from_id": "gupy",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://www.gupy.io/software-de-recrutamento-e-selecao",
+     "quote": "Conte com as integrações com o LinkedIn para impulsionar hunting e simplificar inscrições."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Rippling Recruiting",
+     "from_id": "rippling",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://www.rippling.com/products/hr/recruiting",
+     "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Post your job for free to LinkedIn Jobs and leverage the power of the LinkedIn professional networking platform."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Factorial ATS",
+     "from_id": "factorial-ats",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://factorial.com/apps",
+     "quote": "Enhance your talent acquisition process with LinkedIn."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://clearcompany.com/capabilities/integrations",
+     "quote": "Post new jobs and increase applications with LinkedIn Recruiter System Connect and Apply Connect integrations."
     }
    ],
    "review": null,
@@ -1054,6 +1142,51 @@
      "to_id": "ziprecruiter",
      "source": "https://www.applicantstack.com/partners/",
      "quote": "ZipRecruiter posts your jobs to 200+ of the most visited job boards, websites and social networks on the Internet."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ADP Recruiting Management",
+     "from_id": "adp-recruiting-management",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://apps.adp.com/en-US/apps/225628",
+     "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "BambooHR",
+     "from_id": "bamboohr",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://www.bamboohr.com/integrations/newly-launched-integrations",
+     "quote": "ZipRecruiter helps you find qualified candidates with the experience you need for your role"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://www.icims.com/company/newsroom/applynetworkmilestone/",
+     "quote": "Available to all iCIMS customers, the iCIMS Apply Network is supported by job sites such as Indeed, LinkedIn, ZipRecruiter and Hire Intelligence."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://www.jobvite.com/products/job-broadcast",
+     "quote": "Publish your job postings to over 20 job boards including LinkedIn, Indeed, GlassDoor, and ZipRecruiter"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://clearcompany.com/capabilities/integrations/page/9",
+     "quote": "ZipRecruiter A leading online employment marketplace."
     }
    ],
    "review": null,
@@ -1178,6 +1311,33 @@
      "to_id": "glassdoor",
      "source": "https://recruitbpm.com/integration",
      "quote": "Glassdoor delivers 2x better applicant quality at an average 30% lower cost per hire."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ADP Recruiting Management",
+     "from_id": "adp-recruiting-management",
+     "to": "Glassdoor",
+     "to_id": "glassdoor",
+     "source": "https://apps.adp.com/en-US/apps/225628",
+     "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "Glassdoor",
+     "to_id": "glassdoor",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Glassdoor helps people find a job and company they love. Post for free from ApplicantStack."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "Glassdoor",
+     "to_id": "glassdoor",
+     "source": "https://clearcompany.com/capabilities/integrations/page/3",
+     "quote": "Glassdoor One of the world's largest job and recruiting sites."
     }
    ],
    "review": null,
@@ -1372,6 +1532,33 @@
      "to_id": "monster",
      "source": "https://hireserve.com/multiple-job-board-integrations/",
      "quote": "automatically distribute it to leading platforms like Indeed, Monster, Reed and more"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "Monster",
+     "to_id": "monster",
+     "source": "https://www.jobvite.com/products/job-broadcast",
+     "quote": "DISTRIBUTION REACH 20+ job boards & networks L LinkedIn I Indeed G GlassDoor Z ZipRecruiter M Monster"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "Monster",
+     "to_id": "monster",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Post from ApplicantStack with a Monster account."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "Monster",
+     "to_id": "monster",
+     "source": "https://clearcompany.com/capabilities/integrations/page/5",
+     "quote": "Monster Connecting people and job opportunities."
     }
    ],
    "review": null,
@@ -1565,6 +1752,15 @@
      "to_id": "careerbuilder",
      "source": "https://www.zoho.com/recruit/integrations.html",
      "quote": "Post jobs on CareerBuilder and get your postings in front of the highest-quality and most relevant job-seekers in no time."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "CareerBuilder",
+     "to_id": "careerbuilder",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Get in front of the best and brightest job candidates with CareerBuilder’s Job Postings. Post from ApplicantStack with a Careerbuilder account."
     }
    ],
    "review": null,
@@ -1795,6 +1991,15 @@
      "to_id": "dice",
      "source": "https://www.zoho.com/recruit/supported-job-boards.html",
      "quote": "Unlock employment insights by powering Dice technology (formerly The IT Job Board)."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "Dice",
+     "to_id": "dice",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Dice.com is a career website that serves information technology and engineering professionals. Post from ApplicantStack with a Dice.com account."
     }
    ],
    "review": null,
@@ -3601,7 +3806,14 @@
      "quote": "automatically distribute it to leading platforms like Indeed, Monster, Reed and more"
     }
    ],
-   "review": null,
+   "review": {
+    "board_id": "reed",
+    "reviewed": "2026-12-08",
+    "outcome": "blocked",
+    "fields_not_found": "",
+    "note": "Homepage returned a Just a moment challenge page in the browser reader, so the site was recorded as blocked.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -4250,7 +4462,9 @@
    "hq_country": "DE",
    "founded": "",
    "markets": "DE;EU",
-   "countries_served": [],
+   "countries_served": [
+    "ZZ"
+   ],
    "primary_language": "en",
    "languages_supported": [
     "en",
@@ -4260,18 +4474,18 @@
    "niche": "tech/visa-sponsorship",
    "segment": "",
    "parent": "",
-   "business_model": "free",
+   "business_model": "free public API; commercial use by monthly fee",
    "api_status": "public-open",
-   "api_docs_url": "https://www.arbeitnow.com/api/job-board-api",
+   "api_docs_url": "https://www.arbeitnow.com/blog/job-board-api",
    "partner_program": "n/a",
    "partner_url": "",
    "ingest_methods": [
     "JSON API (no key)"
    ],
-   "notes": "",
-   "confidence": "seed-unverified",
+   "notes": "Site says: \"Includes a field remote which indicates if the job posting is a remote job or not.\"",
+   "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/arbeitnow/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Small",
     "label": "Small",
@@ -4297,10 +4511,50 @@
      "quote": "Here's a list of our partners with built-in integrations: Appcast Arbeitnow Blind Indeed Levels.fyi LinkedIn Monster Nexxt integration OfferUp integration Ramped Secret Tel Aviv X ZipRecruiter"
     }
    ],
-   "review": null,
+   "review": {
+    "board_id": "arbeitnow",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;partner_program",
+    "note": "Blog page states the free job search API needs no key and that commercial use carries a monthly fee.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
-   "sources": []
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://www.arbeitnow.com/blog/job-board-api",
+     "title": "Job Board API",
+     "accessed": "2026-12-08",
+     "quote": "Today, I'm happy to open up a free Job Board API that contains some of the latest jobs in Europe.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://www.arbeitnow.com/blog/job-board-api",
+     "title": "Job Board API",
+     "accessed": "2026-12-08",
+     "quote": "You can find the Free Job Search API on the job board, requires no API key and API has been documented.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://www.arbeitnow.com/blog/job-board-api",
+     "title": "Job Board API",
+     "accessed": "2026-12-08",
+     "quote": "For commercial use of the API, please get in touch and propose a monthly fee in €.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.arbeitnow.com/blog/job-board-api",
+     "title": "Job Board API",
+     "accessed": "2026-12-08",
+     "quote": "Includes a field remote which indicates if the job posting is a remote job or not.",
+     "quote_check": "ok"
+    }
+   ]
   },
   {
    "id": "francetravail",
@@ -6988,7 +7242,9 @@
    "hq_country": "Global",
    "founded": "",
    "markets": "Global",
-   "countries_served": [],
+   "countries_served": [
+    "ZZ"
+   ],
    "primary_language": "en",
    "languages_supported": [
     "en"
@@ -6997,7 +7253,7 @@
    "niche": "remote",
    "segment": "",
    "parent": "",
-   "business_model": "paid listings",
+   "business_model": "free public API; paid private API",
    "api_status": "public-open",
    "api_docs_url": "https://github.com/remotive-com/remote-jobs-api",
    "partner_program": "n/a",
@@ -7005,10 +7261,10 @@
    "ingest_methods": [
     "JSON API"
    ],
-   "notes": "",
-   "confidence": "seed-unverified",
+   "notes": "Site says: \"Jobs displayed are delayed by 24 hours, the goal being that jobs are attributed to Remotive on various platforms.\" Site says: \"Please note that API documentation and access is granted so that developers can share our jobs further.\"",
+   "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/remotive/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Established",
     "label": "Established",
@@ -7019,14 +7275,47 @@
    },
    "tags": [
     "api-open",
+    "free-to-post",
     "job-board",
     "remote"
    ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "remotive",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;api_status;partner_program",
+    "note": "API terms page states access is granted for developers and that jobs are delayed by 24 hours; key requirement is not stated.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
-   "sources": []
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://remotive.com/",
+     "title": "Remotive home",
+     "accessed": "2026-12-08",
+     "quote": "Browse 140,000+ fully remote jobs from vetted companies and get more jobs interviews.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://remotive.com/remote-jobs/api",
+     "title": "Remote Jobs API",
+     "accessed": "2026-12-08",
+     "quote": "We offer a private, paid-for API, please email us at hello(at)remotive(dot)com for more information.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://remotive.com/remote-jobs/api",
+     "title": "Remote Jobs API",
+     "accessed": "2026-12-08",
+     "quote": "Jobs displayed are delayed by 24 hours, the goal being that jobs are attributed to Remotive on various platforms.",
+     "quote_check": "ok"
+    }
+   ]
   },
   {
    "id": "weworkremotely",
@@ -7183,7 +7472,14 @@
      "quote": "Career Resources and Advice The Muse Job Board"
     }
    ],
-   "review": null,
+   "review": {
+    "board_id": "themuse",
+    "reviewed": "2026-12-08",
+    "outcome": "blocked",
+    "fields_not_found": "",
+    "note": "Developer API page returned a Just a moment challenge page in the browser reader.",
+    "method": "browser"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -7827,6 +8123,15 @@
      "to_id": "joveo",
      "source": "https://www.lever.co/marketplace",
      "quote": "The Joveo End-to-end platform connects the dots between programmatic distribution, career sites/candidate journey, and building talent communities for candidate re-engagement."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "Joveo",
+     "to_id": "joveo",
+     "source": "https://www.jobvite.com/marketplace/providers/joveo",
+     "quote": "Joveo, the AI-led fully-integrated recruitment marketing platform, teams up with Jobvite"
     }
    ],
    "review": null,
@@ -8073,6 +8378,15 @@
      "to_id": "broadbean",
      "source": "https://recruitcrm.io/pricing/",
      "quote": "LogicMelon, Broadbean and CV-Library"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Cegid HR Talent Acquisition",
+     "from_id": "cegid-hr-talent-acquisition",
+     "to": "Broadbean",
+     "to_id": "broadbean",
+     "source": "https://www.cegid.com/global/isv-partners/",
+     "quote": "Broadbean A global leader in job distribution and recruitment advertising, we connect you with 5000+ job boards and 120 ATS."
     }
    ],
    "review": {
@@ -28426,6 +28740,15 @@
      "to_id": "",
      "source": "https://www.bamboohr.com/integrations/listings/greenhouse-software",
      "quote": "Home Applicant Tracking Systems Greenhouse Software"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "BambooHR",
+     "from_id": "bamboohr",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://www.bamboohr.com/integrations/newly-launched-integrations",
+     "quote": "ZipRecruiter helps you find qualified candidates with the experience you need for your role"
     }
    ],
    "review": {
@@ -28643,6 +28966,105 @@
      "to_id": "icims",
      "source": "https://www.jobtarget.com/job-advertising-solutions",
      "quote": "Prebuilt connections with major ATS, Payroll, and HRIS platforms including ADP, iCIMS, Rippling, and 80+ others."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "Indeed",
+     "to_id": "indeed",
+     "source": "https://www.icims.com/company/newsroom/applynetworkmilestone/",
+     "quote": "Available to all iCIMS customers, the iCIMS Apply Network is supported by job sites such as Indeed, LinkedIn, ZipRecruiter and Hire Intelligence."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://www.icims.com/company/newsroom/applynetworkmilestone/",
+     "quote": "Available to all iCIMS customers, the iCIMS Apply Network is supported by job sites such as Indeed, LinkedIn, ZipRecruiter and Hire Intelligence."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "Hire Intelligence",
+     "to_id": "",
+     "source": "https://www.icims.com/company/newsroom/applynetworkmilestone/",
+     "quote": "Available to all iCIMS customers, the iCIMS Apply Network is supported by job sites such as Indeed, LinkedIn, ZipRecruiter and Hire Intelligence."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "LogicMelon",
+     "to_id": "logicmelon",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "Job Distribution solution by LogicMelon"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "Recruitology",
+     "to_id": "",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "Job Posting solution by Recruitology"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "VONQ",
+     "to_id": "vonq",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "VONQ Job Post is an automation solution for high volume recruitment"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "Casino Careers",
+     "to_id": "",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "Job Posting solution by Casino Careers, L.L.C"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "eQuest",
+     "to_id": "",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "eQuest provides iCIMs Customers the ability to distribute their jobs to multiple media channels."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "Circa",
+     "to_id": "circa",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "Circa is a catalyst for 21st century companies to build high-performing diverse teams"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "TalentCircles",
+     "to_id": "",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "Job Distribution solution by TalentCircles"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "Healthcare Research, LLC",
+     "to_id": "",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "Job Distribution solution by Healthcare Research, LLC"
     }
    ],
    "review": {
@@ -29304,6 +29726,69 @@
      "to_id": "cv-library",
      "source": "https://www.jobvite.com/marketplace/",
      "quote": "Candidate/Job Matching CV-Library Learn More"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://www.jobvite.com/products/job-broadcast",
+     "quote": "Publish your job postings to over 20 job boards including LinkedIn, Indeed, GlassDoor, and ZipRecruiter"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "Monster",
+     "to_id": "monster",
+     "source": "https://www.jobvite.com/products/job-broadcast",
+     "quote": "DISTRIBUTION REACH 20+ job boards & networks L LinkedIn I Indeed G GlassDoor Z ZipRecruiter M Monster"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "JobTarget",
+     "to_id": "jobtarget",
+     "source": "https://www.jobvite.com/marketplace/providers/jobtarget",
+     "quote": "Jobvite partners with JobTarget to bring the most value."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "Joveo",
+     "to_id": "joveo",
+     "source": "https://www.jobvite.com/marketplace/providers/joveo",
+     "quote": "Joveo, the AI-led fully-integrated recruitment marketing platform, teams up with Jobvite"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "DirectEmployers Association",
+     "to_id": "directemployers-association",
+     "source": "https://www.jobvite.com/marketplace/providers/direct-employers",
+     "quote": "DirectEmployers Association is a nonprofit HR trade organization and a recognized leader in OFCCP compliance solutions and online recruitment."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "Resume-Library",
+     "to_id": "",
+     "source": "https://www.jobvite.com/marketplace/providers/resume-library",
+     "quote": "Jobvite partners with Resume-Library to bring the most value."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "PandoLogic",
+     "to_id": "pandologic",
+     "source": "https://www.jobvite.com/marketplace/providers/pandologic",
+     "quote": "Jobs are shared in real time from Jobvite to PandoLogic."
     }
    ],
    "review": {
@@ -29692,7 +30177,26 @@
     "partner-program",
     "smb"
    ],
-   "connections": [],
+   "connections": [
+    {
+     "relation": "integrates-with",
+     "from": "Rippling Recruiting",
+     "from_id": "rippling",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://www.rippling.com/products/hr/recruiting",
+     "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Rippling Recruiting",
+     "from_id": "rippling",
+     "to": "Indeed",
+     "to_id": "indeed",
+     "source": "https://www.rippling.com/products/hr/recruiting",
+     "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+    }
+   ],
    "review": {
     "board_id": "rippling",
     "reviewed": "2026-11-06",
@@ -48988,6 +49492,33 @@
      "to_id": "jobtarget",
      "source": "https://www.applicantstack.com/job-boards/",
      "quote": "Effortlessly upload job posts and updates from ApplicantStack to Indeed, JobTarget and more"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ADP Recruiting Management",
+     "from_id": "adp-recruiting-management",
+     "to": "JobTarget",
+     "to_id": "jobtarget",
+     "source": "https://apps.adp.com/en-US/apps/225628",
+     "quote": "Leverage ADP Workforce Now’s integration with JobTarget and its programmatic advertising capability to post requisitions across 25,000+ job sites."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "JobTarget",
+     "to_id": "jobtarget",
+     "source": "https://www.jobvite.com/marketplace/providers/jobtarget",
+     "quote": "Jobvite partners with JobTarget to bring the most value."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "JobTarget",
+     "to_id": "jobtarget",
+     "source": "https://clearcompany.com/capabilities/integrations/page/5",
+     "quote": "JobTarget offers automated job posting distribution and paid job sponsorships across thousands of job boards, integrated with ClearCo's ATS."
     }
    ],
    "review": {
@@ -49473,7 +50004,17 @@
     "job-distribution",
     "partner-program"
    ],
-   "connections": [],
+   "connections": [
+    {
+     "relation": "sends-jobs-to",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "PandoLogic",
+     "to_id": "pandologic",
+     "source": "https://www.jobvite.com/marketplace/providers/pandologic",
+     "quote": "Jobs are shared in real time from Jobvite to PandoLogic."
+    }
+   ],
    "review": {
     "board_id": "pandologic",
     "reviewed": "2026-11-12",
@@ -49624,6 +50165,15 @@
      "to_id": "",
      "source": "https://directemployers.org/programmatic-job-advertising/",
      "quote": "DE Amplify integrates with major applicant tracking systems including Workday, Greenhouse, iCIMS, Taleo, Oracle, SAP SuccessFactors, and more via standard XML feed."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Jobvite",
+     "from_id": "jobvite",
+     "to": "DirectEmployers Association",
+     "to_id": "directemployers-association",
+     "source": "https://www.jobvite.com/marketplace/providers/direct-employers",
+     "quote": "DirectEmployers Association is a nonprofit HR trade organization and a recognized leader in OFCCP compliance solutions and online recruitment."
     }
    ],
    "review": {
@@ -50061,6 +50611,15 @@
      "to_id": "vonq",
      "source": "https://www.fountain.com/integrations",
      "quote": "VONQ is an intelligent, data-driven platform designed to streamline the distribution of job listings, ensuring they reach the most suitable candidates."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "VONQ",
+     "to_id": "vonq",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "VONQ Job Post is an automation solution for high volume recruitment"
     }
    ],
    "review": {
@@ -50295,6 +50854,15 @@
      "to_id": "",
      "source": "https://circaworks.com/deib-job-board-solutions/",
      "quote": "Access to hundreds of diverse job boards, including specialized platforms like the Employment Service Delivery System (ESDS)."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "Circa",
+     "to_id": "circa",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "Circa is a catalyst for 21st century companies to build high-performing diverse teams"
     }
    ],
    "review": {
@@ -50690,6 +51258,15 @@
      "to_id": "logicmelon",
      "source": "https://recruitcrm.io/pricing/",
      "quote": "LogicMelon, Broadbean and CV-Library"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "iCIMS",
+     "from_id": "icims",
+     "to": "LogicMelon",
+     "to_id": "logicmelon",
+     "source": "https://marketplace.icims.com/en-US/listing?cat=77560",
+     "quote": "Job Distribution solution by LogicMelon"
     }
    ],
    "review": null,
@@ -51162,7 +51739,7 @@
    "domains": "",
    "type": "job-data",
    "hq_country": "",
-   "founded": "",
+   "founded": "2016",
    "markets": "",
    "countries_served": [
     "ZZ"
@@ -51173,16 +51750,16 @@
    "niche": "B2B company, employee and job posting data",
    "segment": "",
    "parent": "",
-   "business_model": "",
-   "api_status": "unknown",
-   "api_docs_url": "",
+   "business_model": "free trial, then monthly subscription plans from $49",
+   "api_status": "public-key",
+   "api_docs_url": "https://docs.coresignal.com/",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Site says: \"1 million new jobs added daily, all active jobs rescraped every 24 hours\" Site says: \"Deduplicated, multi-source records from job boards, company websites, and ATS\"",
+   "notes": "Site says: \"1 million new jobs added daily, all active jobs rescraped every 24 hours\" Site says: \"Deduplicated, multi-source records from job boards, company websites, and ATS\" Site says: \"Deduplicated active and historical job listings from multiple sources for HR tech, sales tech, and market research\" Site says: \"Query fresh company, employee, and jobs data as native Snowflake tables.\" Multi-source company, employee and jobs data; job listings can be delivered via API, flat files to S3 or Snowflake tables.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/coresignal/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Small",
     "label": "Small",
@@ -51191,9 +51768,20 @@
     "source": "Majestic Million (CC BY 3.0)",
     "list_date": "2026-11-23"
    },
-   "tags": [],
+   "tags": [
+    "api-self-serve",
+    "free-to-post",
+    "subscription"
+   ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "coresignal",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;parent;languages;partner_program",
+    "note": "Pages state founding year, plans and API key access but no headquarters, parent company or language options.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -51236,6 +51824,54 @@
      "accessed": "2026-11-20",
      "quote": "Get API key from self-service",
      "quote_check": "ok"
+    },
+    {
+     "field": "existence",
+     "url": "https://coresignal.com/about-us/",
+     "title": "About us",
+     "accessed": "2026-12-08",
+     "quote": "Founded in 2016, Coresignal now employs over 80 technology specialists.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://coresignal.com/integrations/",
+     "title": "Integrations",
+     "accessed": "2026-12-08",
+     "quote": "Plans start at $49 per month",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://coresignal.com/pricing/",
+     "title": "Pricing",
+     "accessed": "2026-12-08",
+     "quote": "Pay for what you need, scale when you're ready.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://docs.coresignal.com/api-introduction/authorization",
+     "title": "Authorization",
+     "accessed": "2026-12-08",
+     "quote": "You can get the API Key from Coresignal's self-service platform.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://coresignal.com/",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Deduplicated active and historical job listings from multiple sources for HR tech, sales tech, and market research",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://coresignal.com/integrations/",
+     "title": "Integrations",
+     "accessed": "2026-12-08",
+     "quote": "Query fresh company, employee, and jobs data as native Snowflake tables.",
+     "quote_check": "ok"
     }
    ]
   },
@@ -51246,7 +51882,7 @@
    "domains": "",
    "type": "job-data",
    "hq_country": "",
-   "founded": "",
+   "founded": "2021",
    "markets": "",
    "countries_served": [
     "ZZ"
@@ -51257,16 +51893,16 @@
    "niche": "job postings for sales and hiring signals",
    "segment": "",
    "parent": "",
-   "business_model": "",
-   "api_status": "unknown",
-   "api_docs_url": "",
+   "business_model": "free plan, then credit-based subscription plans",
+   "api_status": "public-key",
+   "api_docs_url": "https://theirstack.com/en/docs/api-reference",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Site says: \"TheirStack tracks 264,507,492 job postings in all countries, collected from 373,890 distinct sources (data as of November 2026).\"",
+   "notes": "Site says: \"TheirStack tracks 264,507,492 job postings in all countries, collected from 373,890 distinct sources (data as of November 2026).\" Site says: \"TheirStack reads 287M+ of them and turns them into data you can act on.\" Site says: \"Each export is capped at 200 jobs per company.\" Claims to read 287M+ job posts; API, webhooks and MCP access; exports capped at 200 jobs per company.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/theirstack/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Small",
     "label": "Small",
@@ -51275,9 +51911,20 @@
     "source": "Majestic Million (CC BY 3.0)",
     "list_date": "2026-11-23"
    },
-   "tags": [],
+   "tags": [
+    "api-self-serve",
+    "free-to-post",
+    "subscription"
+   ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "theirstack",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;parent;languages;partner_program",
+    "note": "Pages state founding year, credit-based plans and API key access but no headquarters, parent company or language options.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -51304,6 +51951,38 @@
      "accessed": "2026-11-20",
      "quote": "There are 2 types of credits: company credits and API credits.",
      "quote_check": "ok"
+    },
+    {
+     "field": "existence",
+     "url": "https://theirstack.com/en/about-us.md",
+     "title": "About us",
+     "accessed": "2026-12-08",
+     "quote": "TheirStack was born in 2021 from the work of its founding partners, Xoel López and Christian Palou.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://theirstack.com/en/docs/api-reference/authentication.md",
+     "title": "Authentication",
+     "accessed": "2026-12-08",
+     "quote": "Copy your API key and store it somewhere safe.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://theirstack.com/en",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "TheirStack reads 287M+ of them and turns them into data you can act on.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://theirstack.com/en/pricing",
+     "title": "Pricing",
+     "accessed": "2026-12-08",
+     "quote": "Each export is capped at 200 jobs per company.",
+     "quote_check": "ok"
     }
    ]
   },
@@ -51311,9 +51990,9 @@
    "id": "techmap",
    "name": "Techmap",
    "url": "https://techmap.io",
-   "domains": "",
+   "domains": "jobdatafeeds.com",
    "type": "job-data",
-   "hq_country": "",
+   "hq_country": "DE",
    "founded": "",
    "markets": "",
    "countries_served": [
@@ -51325,16 +52004,16 @@
    "niche": "job posting datasets, datafeeds and APIs",
    "segment": "",
    "parent": "",
-   "business_model": "",
-   "api_status": "unknown",
-   "api_docs_url": "",
+   "business_model": "free tier, then pay per job and per-country feeds and datasets",
+   "api_status": "public-key",
+   "api_docs_url": "https://jobdatafeeds.com/job-api",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "",
+   "notes": "Site says: \"Real-time API access to 270+ job sources across 250 countries and territories (incl. Remote).\" Site says: \"Bulk data files for the datafeeds and dataset products are re-exported from that same index hourly.\" Job posting API covers 270+ sources in 250 countries and territories; bulk files are re-exported hourly.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/techmap/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "",
     "label": "Not in top 1M",
@@ -51343,9 +52022,20 @@
     "source": "Majestic Million (CC BY 3.0)",
     "list_date": "2026-11-23"
    },
-   "tags": [],
+   "tags": [
+    "api-self-serve",
+    "freemium",
+    "pay-per-post"
+   ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "techmap",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "founded;parent;languages",
+    "note": "Imprint and about pages state a German headquarters; pricing and API pages state access terms; no founding year or parent named.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -51355,6 +52045,46 @@
      "title": "Job Posting Datasets, Datafeeds, and APIs",
      "accessed": "2026-11-20",
      "quote": "Map technology companies globally with access to a continuous stream of job postings",
+     "quote_check": "ok"
+    },
+    {
+     "field": "existence",
+     "url": "https://techmap.io/about-us",
+     "title": "About us",
+     "accessed": "2026-12-08",
+     "quote": "Our headquarters is located in Germany's IT-Metropole Karlsruhe in the South-West of Germany",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://jobdatafeeds.com/pricing",
+     "title": "Data pricing",
+     "accessed": "2026-12-08",
+     "quote": "Start small, scale fast - use only what you need and pay by the job, or bundle coverage by country.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://jobdatafeeds.com/job-api",
+     "title": "Job Posting API",
+     "accessed": "2026-12-08",
+     "quote": "Less than $1 per 1,000 jobs, billed through RapidAPI's monthly plans:",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://jobdatafeeds.com/job-api",
+     "title": "Job Posting API",
+     "accessed": "2026-12-08",
+     "quote": "No sales call - start with the free tier that fits how you want to use the data.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://jobdatafeeds.com/job-api",
+     "title": "Job Posting API",
+     "accessed": "2026-12-08",
+     "quote": "Real-time API access to 270+ job sources across 250 countries and territories (incl. Remote).",
      "quote_check": "ok"
     }
    ]
@@ -51366,7 +52096,7 @@
    "domains": "",
    "type": "job-data",
    "hq_country": "",
-   "founded": "",
+   "founded": "2017",
    "markets": "",
    "countries_served": [
     "ZZ"
@@ -51376,17 +52106,17 @@
    "region": "Global",
    "niche": "real-time job posting data feeds and datasets",
    "segment": "",
-   "parent": "",
-   "business_model": "",
+   "parent": "PromptCloud",
+   "business_model": "subscription plans with a bespoke enterprise plan",
    "api_status": "unknown",
    "api_docs_url": "",
    "partner_program": "unknown",
    "partner_url": "",
    "ingest_methods": [],
-   "notes": "Site says: \"from 70,000+ sources, updated daily with data going back to 2019.\" Site says: \"1M+ data records updated daily\"",
+   "notes": "Site says: \"from 70,000+ sources, updated daily with data going back to 2019.\" Site says: \"1M+ data records updated daily\" Site says: \"Job signals from 100+ countries and 70K+ sources, refreshed daily.\" Site says: \"Search results are delivered in JSON or XML format, facilitating easy integration and display in your application.\" Job signals from 100+ countries and 70K+ sources; search results delivered as JSON or XML. Page says the product was launched in 2017.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/jobspikr/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Small",
     "label": "Small",
@@ -51395,9 +52125,18 @@
     "source": "Majestic Million (CC BY 3.0)",
     "list_date": "2026-11-23"
    },
-   "tags": [],
+   "tags": [
+    "subscription"
+   ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "jobspikr",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;languages;api_status;partner_program",
+    "note": "About page names parent company and launch year; contact page lists an address without a headquarters label.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -51423,6 +52162,46 @@
      "title": "Download Ready-to-Use Job Datasets at Affordable Prices | JobsPikr",
      "accessed": "2026-11-20",
      "quote": "1M+ data records updated daily",
+     "quote_check": "ok"
+    },
+    {
+     "field": "existence",
+     "url": "https://www.jobspikr.com/about-us/",
+     "title": "About us",
+     "accessed": "2026-12-08",
+     "quote": "JobsPikr was launched in 2017 with its powerful search competency to search data for specific job listings",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://www.jobspikr.com/about-us/",
+     "title": "About us",
+     "accessed": "2026-12-08",
+     "quote": "One of the pioneers of Data-as-a-Service, PromptCloud is the parent company of JobsPikr",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://www.jobspikr.com/jobspikr-data-pricing/",
+     "title": "Data pricing",
+     "accessed": "2026-12-08",
+     "quote": "Kickstart your business with our affordable Plan.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.jobspikr.com/",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Job signals from 100+ countries and 70K+ sources, refreshed daily.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.jobspikr.com/jobspikr-api/",
+     "title": "JobsPikr API",
+     "accessed": "2026-12-08",
+     "quote": "Search results are delivered in JSON or XML format, facilitating easy integration and display in your application.",
      "quote_check": "ok"
     }
    ]
@@ -51465,7 +52244,14 @@
    },
    "tags": [],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "bright-data",
+    "reviewed": "2026-12-08",
+    "outcome": "blocked",
+    "fields_not_found": "",
+    "note": "Headless browser reader returned blocked: true, so no facts were recorded.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -51513,16 +52299,16 @@
    "niche": "web scraping marketplace with job scrapers",
    "segment": "",
    "parent": "",
-   "business_model": "",
-   "api_status": "unknown",
-   "api_docs_url": "",
-   "partner_program": "unknown",
-   "partner_url": "",
+   "business_model": "free plan, then monthly plans from $19 with pay-as-you-go usage",
+   "api_status": "public-key",
+   "api_docs_url": "https://docs.apify.com/api/v2",
+   "partner_program": "yes",
+   "partner_url": "https://apify.com/partners",
    "ingest_methods": [],
-   "notes": "Site says: \"Actors for any job on the web\" Site says: \"Scrape Linkedin jobs from jobs search results using search URLs or filters.\"",
+   "notes": "Site says: \"Actors for any job on the web\" Site says: \"Scrape Linkedin jobs from jobs search results using search URLs or filters.\" Site says: \"Apify is the largest marketplace of trusted tools for AI.\" Marketplace of ready-to-run scraping tools (Actors) with REST API access; partner program for developers and integrators.",
    "confidence": "partially-verified",
    "page": "https://jobboardlist.com/boards/apify/",
-   "indexable": false,
+   "indexable": true,
    "prominence": {
     "tier": "Established",
     "label": "Established",
@@ -51531,9 +52317,21 @@
     "source": "Majestic Million (CC BY 3.0)",
     "list_date": "2026-11-23"
    },
-   "tags": [],
+   "tags": [
+    "api-self-serve",
+    "free-to-post",
+    "partner-program",
+    "subscription"
+   ],
    "connections": [],
-   "review": null,
+   "review": {
+    "board_id": "apify",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;languages",
+    "note": "Pricing, API and partner pages state access terms; about page gives Founded in 2015, too short to quote as a sentence.",
+    "method": "mixed"
+   },
    "owners": [],
    "scale": [],
    "sources": [
@@ -51559,6 +52357,30 @@
      "title": "Apify pricing",
      "accessed": "2026-11-20",
      "quote": "Flexible plan + pay as you go",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://docs.apify.com/platform/integrations/api",
+     "title": "API integration",
+     "accessed": "2026-12-08",
+     "quote": "To access the Apify API in your integrations, you need to authenticate using your secret API token.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "partner_program",
+     "url": "https://apify.com/partners",
+     "title": "Apify partners",
+     "accessed": "2026-12-08",
+     "quote": "Interested in becoming an Apify partner?",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://apify.com",
+     "title": "Homepage",
+     "accessed": "2026-12-08",
+     "quote": "Apify is the largest marketplace of trusted tools for AI.",
      "quote_check": "ok"
     }
    ]
@@ -55100,7 +55922,17 @@
     "subscription",
     "tech"
    ],
-   "connections": [],
+   "connections": [
+    {
+     "relation": "integrates-with",
+     "from": "Gupy",
+     "from_id": "gupy",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://www.gupy.io/software-de-recrutamento-e-selecao",
+     "quote": "Conte com as integrações com o LinkedIn para impulsionar hunting e simplificar inscrições."
+    }
+   ],
    "review": {
     "board_id": "gupy",
     "reviewed": "2026-11-26",
@@ -55748,7 +56580,44 @@
     "ats",
     "partner-program"
    ],
-   "connections": [],
+   "connections": [
+    {
+     "relation": "sends-jobs-to",
+     "from": "ADP Recruiting Management",
+     "from_id": "adp-recruiting-management",
+     "to": "JobTarget",
+     "to_id": "jobtarget",
+     "source": "https://apps.adp.com/en-US/apps/225628",
+     "quote": "Leverage ADP Workforce Now’s integration with JobTarget and its programmatic advertising capability to post requisitions across 25,000+ job sites."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ADP Recruiting Management",
+     "from_id": "adp-recruiting-management",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://apps.adp.com/en-US/apps/225628",
+     "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ADP Recruiting Management",
+     "from_id": "adp-recruiting-management",
+     "to": "Indeed",
+     "to_id": "indeed",
+     "source": "https://apps.adp.com/en-US/apps/225628",
+     "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ADP Recruiting Management",
+     "from_id": "adp-recruiting-management",
+     "to": "Glassdoor",
+     "to_id": "glassdoor",
+     "source": "https://apps.adp.com/en-US/apps/225628",
+     "quote": "Seamlessly post jobs to leading providers such as ZipRecruiter, Indeed and Glassdoor"
+    }
+   ],
    "review": {
     "board_id": "adp-recruiting-management",
     "reviewed": "2026-11-26",
@@ -56084,6 +56953,24 @@
      "to_id": "indeed",
      "source": "https://www.cegid.com/global/products/cegid-hr/talent-acquisition/",
      "quote": "distribution and sharing to Indeed, Pôle Emploi and more than 3500 job sites"
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "Cegid HR Talent Acquisition",
+     "from_id": "cegid-hr-talent-acquisition",
+     "to": "Pôle Emploi",
+     "to_id": "",
+     "source": "https://www.cegid.com/global/products/cegid-hr/talent-acquisition/",
+     "quote": "distribution and sharing to Indeed, Pôle Emploi and more than 3500 job sites"
+    },
+    {
+     "relation": "integrates-with",
+     "from": "Cegid HR Talent Acquisition",
+     "from_id": "cegid-hr-talent-acquisition",
+     "to": "Broadbean",
+     "to_id": "broadbean",
+     "source": "https://www.cegid.com/global/isv-partners/",
+     "quote": "Broadbean A global leader in job distribution and recruitment advertising, we connect you with 5000+ job boards and 120 ATS."
     }
    ],
    "review": null,
@@ -56727,6 +57614,51 @@
      "to_id": "ziprecruiter",
      "source": "https://www.applicantstack.com/partners/",
      "quote": "ZipRecruiter posts your jobs to 200+ of the most visited job boards, websites and social networks on the Internet."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Post your job for free to LinkedIn Jobs and leverage the power of the LinkedIn professional networking platform."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "CareerBuilder",
+     "to_id": "careerbuilder",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Get in front of the best and brightest job candidates with CareerBuilder’s Job Postings. Post from ApplicantStack with a Careerbuilder account."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "Monster",
+     "to_id": "monster",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Post from ApplicantStack with a Monster account."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "Dice",
+     "to_id": "dice",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Dice.com is a career website that serves information technology and engineering professionals. Post from ApplicantStack with a Dice.com account."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ApplicantStack",
+     "from_id": "applicantstack",
+     "to": "Glassdoor",
+     "to_id": "glassdoor",
+     "source": "https://www.applicantstack.com/partners/",
+     "quote": "Glassdoor helps people find a job and company they love. Post for free from ApplicantStack."
     }
    ],
    "review": {
@@ -57147,7 +58079,62 @@
     "ats",
     "partner-program"
    ],
-   "connections": [],
+   "connections": [
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "Indeed",
+     "to_id": "indeed",
+     "source": "https://clearcompany.com/capabilities/integrations/page/4",
+     "quote": "Indeed Find top-notch candidates for your business while streamlining the interviewing process."
+    },
+    {
+     "relation": "sends-jobs-to",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://clearcompany.com/capabilities/integrations",
+     "quote": "Post new jobs and increase applications with LinkedIn Recruiter System Connect and Apply Connect integrations."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "JobTarget",
+     "to_id": "jobtarget",
+     "source": "https://clearcompany.com/capabilities/integrations/page/5",
+     "quote": "JobTarget offers automated job posting distribution and paid job sponsorships across thousands of job boards, integrated with ClearCo's ATS."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "Glassdoor",
+     "to_id": "glassdoor",
+     "source": "https://clearcompany.com/capabilities/integrations/page/3",
+     "quote": "Glassdoor One of the world's largest job and recruiting sites."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "Monster",
+     "to_id": "monster",
+     "source": "https://clearcompany.com/capabilities/integrations/page/5",
+     "quote": "Monster Connecting people and job opportunities."
+    },
+    {
+     "relation": "integrates-with",
+     "from": "ClearCompany",
+     "from_id": "clearcompany",
+     "to": "ZipRecruiter",
+     "to_id": "ziprecruiter",
+     "source": "https://clearcompany.com/capabilities/integrations/page/9",
+     "quote": "ZipRecruiter A leading online employment marketplace."
+    }
+   ],
    "review": {
     "board_id": "clearcompany",
     "reviewed": "2026-11-26",
@@ -58472,7 +59459,17 @@
     "partner-program",
     "subscription"
    ],
-   "connections": [],
+   "connections": [
+    {
+     "relation": "integrates-with",
+     "from": "Factorial ATS",
+     "from_id": "factorial-ats",
+     "to": "LinkedIn",
+     "to_id": "linkedin",
+     "source": "https://factorial.com/apps",
+     "quote": "Enhance your talent acquisition process with LinkedIn."
+    }
+   ],
    "review": {
     "board_id": "factorial-ats",
     "reviewed": "2026-11-26",
@@ -58769,6 +59766,1181 @@
      "title": "Software | Career Team",
      "accessed": "2026-11-26",
      "quote": "Career Edge delivers end-to-end case management that supports the full lifecycle from intake and eligibility through services, outcomes, exits, and follow-up.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "esco",
+   "name": "ESCO (European Commission)",
+   "url": "https://esco.ec.europa.eu/en",
+   "domains": "",
+   "type": "lmi",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Europe",
+   "niche": "",
+   "segment": "",
+   "parent": "European Commission",
+   "business_model": "",
+   "api_status": "unknown",
+   "api_docs_url": "",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"ESCO is available in 28 languages, allowing jobseekers and employers to better communicate about skills, competences and occupations in any chosen European language.\" Site says: \"As part of the upgrade, users will need to request and obtain an API key to access the API.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/esco/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "lmi"
+   ],
+   "connections": [],
+   "review": {
+    "board_id": "esco",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;partner_program;business_model;api_status",
+    "note": "API page describes the web-service API, and the news page says a future upgrade will require an API key; current key requirements are not stated.",
+    "method": "browser"
+   },
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://esco.ec.europa.eu/en",
+     "title": "ESCO homepage",
+     "accessed": "2026-12-08",
+     "quote": "ESCO is the multilingual classification of European Skills, Competences, and Occupations.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://esco.ec.europa.eu/en",
+     "title": "ESCO homepage",
+     "accessed": "2026-12-08",
+     "quote": "DG Employment, Social Affairs and Inclusion of the European Commission developed ESCO in collaboration with stakeholders.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://esco.ec.europa.eu/en",
+     "title": "ESCO homepage",
+     "accessed": "2026-12-08",
+     "quote": "ESCO is available in 28 languages, allowing jobseekers and employers to better communicate about skills, competences and occupations in any chosen European language.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://esco.ec.europa.eu/en/news/upcoming-change-esco-api",
+     "title": "Upcoming change to the ESCO API",
+     "accessed": "2026-12-08",
+     "quote": "As part of the upgrade, users will need to request and obtain an API key to access the API.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "fantastic-jobs",
+   "name": "Fantastic.jobs",
+   "url": "https://fantastic.jobs",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "AI-enriched job posting data and jobs API from career sites and job boards",
+   "segment": "",
+   "parent": "",
+   "business_model": "subscription plans with overage per job on the two largest plans; prices shown from $45 per month",
+   "api_status": "public-key",
+   "api_docs_url": "https://developer.fantastic.jobs/",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"Feed your job board with millions of up-to-date job listings from various sources, over 275,000+ ATS & Career sites.\" Site says: \"Every ATS is polled hourly for new jobs.\" Site says: \"Seed a new board instantly with the Backfill API: six months of historical ATS & Job Board jobs.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/fantastic-jobs/",
+   "indexable": true,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "api-self-serve",
+    "pay-per-post",
+    "subscription"
+   ],
+   "connections": [],
+   "review": null,
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://fantastic.jobs",
+     "title": "Fantastic.jobs homepage",
+     "accessed": "2026-12-08",
+     "quote": "Power your applications with near real-time job data.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://fantastic.jobs",
+     "title": "Fantastic.jobs homepage",
+     "accessed": "2026-12-08",
+     "quote": "Feed your job board with millions of up-to-date job listings from various sources, over 275,000+ ATS & Career sites.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://fantastic.jobs/api",
+     "title": "Jobs API page",
+     "accessed": "2026-12-08",
+     "quote": "Every ATS is polled hourly for new jobs.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://fantastic.jobs/api",
+     "title": "Jobs API pricing",
+     "accessed": "2026-12-08",
+     "quote": "Prices exclude tax; taxes may be added at checkout if applicable.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://fantastic.jobs/api",
+     "title": "Jobs API page",
+     "accessed": "2026-12-08",
+     "quote": "Estimate your monthly usage with our job-count endpoints (included with the free trial), or browse our monthly job estimates by country.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "people-data-labs",
+   "name": "People Data Labs",
+   "url": "https://www.peopledatalabs.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "job posting dataset with search API, scraped from employer career pages (labelled Beta on the page)",
+   "segment": "",
+   "parent": "",
+   "business_model": "pay per record",
+   "api_status": "public-key",
+   "api_docs_url": "https://docs.peopledatalabs.com/docs/intro",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"Search and filter our job posting dataset of 54,000+ companies and 28.8 million jobs.\" Site says: \"Our job postings are scraped directly from company career pages and updated in our dataset within 24 hours.\" Site says: \"Refreshed and delivered daily, our global job posting dataset is sourced directly from company career pages.\" Site says: \"License custom data feeds delivered via AWS, GCP, or Snowflake.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/people-data-labs/",
+   "indexable": true,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "api-self-serve"
+   ],
+   "connections": [],
+   "review": {
+    "board_id": "people-data-labs",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;partner_program",
+    "note": "Pricing and home pages state self-serve sign-up, credit plans, daily job posting refresh and custom data feed delivery.",
+    "method": "browser"
+   },
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://www.peopledatalabs.com/job-posting-data",
+     "title": "Job Posting Data",
+     "accessed": "2026-12-08",
+     "quote": "Job listings sourced directly from employer career pages with global coverage.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://www.peopledatalabs.com/job-posting-data",
+     "title": "Job Posting Data",
+     "accessed": "2026-12-08",
+     "quote": "Only pay for each match record, and utilize that highly actionable data in your project or platform.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.peopledatalabs.com/job-posting-data",
+     "title": "Job Posting Data",
+     "accessed": "2026-12-08",
+     "quote": "Search and filter our job posting dataset of 54,000+ companies and 28.8 million jobs.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "existence",
+     "url": "https://www.peopledatalabs.com/",
+     "title": "People Data Labs home",
+     "accessed": "2026-12-08",
+     "quote": "We build workforce data, so you don't have to.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://www.peopledatalabs.com/pricing/person",
+     "title": "Person Data Pricing",
+     "accessed": "2026-12-08",
+     "quote": "Access our full suite of APIs and higher credit limits for real-world usage.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://www.peopledatalabs.com/pricing/person",
+     "title": "Person Data Pricing",
+     "accessed": "2026-12-08",
+     "quote": "Get started for free and explore our Person APIs.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.peopledatalabs.com/",
+     "title": "People Data Labs home",
+     "accessed": "2026-12-08",
+     "quote": "Refreshed and delivered daily, our global job posting dataset is sourced directly from company career pages.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "thinknum",
+   "name": "Thinknum",
+   "url": "https://www.thinknum.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "alternative data; job listings dataset tracking company hiring for investors and corporates",
+   "segment": "",
+   "parent": "",
+   "business_model": "",
+   "api_status": "unknown",
+   "api_docs_url": "",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"By tracking who and where a company is looking to hire, this dataset serves as an indicator on whether a company is growing or contracting.\" Site says: \"Use Thinknum Alternative Data to discover movements across 35+ datasets covering public and private companies.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/thinknum/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [],
+   "connections": [],
+   "review": null,
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://www.thinknum.com/about",
+     "title": "Thinknum about page",
+     "accessed": "2026-12-08",
+     "quote": "Thinknum Alternative Data indexes all of these data trails in one platform, providing investors with critical data points that others miss.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.thinknum.com/datasets/job_listings",
+     "title": "Job Listings dataset",
+     "accessed": "2026-12-08",
+     "quote": "By tracking who and where a company is looking to hire, this dataset serves as an indicator on whether a company is growing or contracting.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "mixrank",
+   "name": "MixRank",
+   "url": "https://mixrank.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "2011",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "company, people and job postings data delivered as hourly bulk update files",
+   "segment": "",
+   "parent": "",
+   "business_model": "",
+   "api_status": "on-request",
+   "api_docs_url": "https://mixrank.com/api/documentation",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"MixRank keeps the full posting, salary, seniority, location, and the original description text, as real-time job postings data with hourly update files across 1.5B+ postings.\" Site says: \"We collect all of it ourselves, ship hourly update files, and deliver them into your warehouse.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/mixrank/",
+   "indexable": true,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "api-on-request",
+    "trades-labour"
+   ],
+   "connections": [],
+   "review": null,
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://mixrank.com",
+     "title": "MixRank homepage",
+     "accessed": "2026-12-08",
+     "quote": "Bulk data feeds on companies, the people who work there, the jobs they post, and the technology they run.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "existence",
+     "url": "https://mixrank.com/about/",
+     "title": "About MixRank",
+     "accessed": "2026-12-08",
+     "quote": "In 2011, I started MixRank with the same mission and a different business model, on a server under my desk that I bought with money saved from tutoring math.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://mixrank.com/datasets/job-postings/",
+     "title": "Job Postings Data",
+     "accessed": "2026-12-08",
+     "quote": "MixRank keeps the full posting, salary, seniority, location, and the original description text, as real-time job postings data with hourly update files across 1.5B+ postings.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://mixrank.com",
+     "title": "MixRank homepage",
+     "accessed": "2026-12-08",
+     "quote": "We collect all of it ourselves, ship hourly update files, and deliver them into your warehouse.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://mixrank.com/api/documentation",
+     "title": "MixRank API reference",
+     "accessed": "2026-12-08",
+     "quote": "Please log in or request API access and we'll help you get started.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "xverum",
+   "name": "Xverum",
+   "url": "https://www.xverum.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "B2B datasets including a jobs dataset of daily job postings",
+   "segment": "",
+   "parent": "",
+   "business_model": "",
+   "api_status": "unknown",
+   "api_docs_url": "",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"Track 9M job posts, pre-processed and ready for your platform.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/xverum/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [],
+   "connections": [],
+   "review": null,
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://www.xverum.com/jobs-datasets/",
+     "title": "Jobs Datasets",
+     "accessed": "2026-12-08",
+     "quote": "Track 9M job posts, pre-processed and ready for your platform.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.xverum.com/jobs-datasets/",
+     "title": "Jobs Datasets",
+     "accessed": "2026-12-08",
+     "quote": "Track 9M job posts, pre-processed and ready for your platform.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "dataforseo",
+   "name": "DataForSEO",
+   "url": "https://dataforseo.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "SEO and marketing data APIs, including a Google Jobs SERP API",
+   "segment": "",
+   "parent": "",
+   "business_model": "pay per SERP (standard queue listed from $0.60 per 1K SERPs)",
+   "api_status": "unknown",
+   "api_docs_url": "",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"Google Jobs SERP API delivers results from the Google Jobs search engine: job listings for any keyword, location, and language, including job titles, employers, salaries, locations, and apply links.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/dataforseo/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [],
+   "connections": [],
+   "review": null,
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://dataforseo.com/about-us",
+     "title": "About DataForSEO",
+     "accessed": "2026-12-08",
+     "quote": "At DataForSEO, we are experts in providing holistic data solutions that empower businesses with invaluable SEO and marketing insights.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://dataforseo.com/pricing/serp/google-jobs-serp-api",
+     "title": "Google Jobs SERP API pricing",
+     "accessed": "2026-12-08",
+     "quote": "Each request returns one SERP (search engine results page) of up to 10 results, and you can request up to 200 results with the depth parameter.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://dataforseo.com/pricing/serp/google-jobs-serp-api",
+     "title": "Google Jobs SERP API pricing",
+     "accessed": "2026-12-08",
+     "quote": "Google Jobs SERP API delivers results from the Google Jobs search engine: job listings for any keyword, location, and language, including job titles, employers, salaries, locations, and apply links.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "serpapi",
+   "name": "SerpApi",
+   "url": "https://serpapi.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "search engine results API including a Google Jobs results API",
+   "segment": "",
+   "parent": "",
+   "business_model": "free plan, monthly subscriptions and enterprise plans",
+   "api_status": "public-key",
+   "api_docs_url": "https://serpapi.com/google-jobs-api",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"The API endpoint is https://serpapi.com/search?engine=google_jobs Head to the playground for a live and interactive demo.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/serpapi/",
+   "indexable": true,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "api-self-serve",
+    "free-to-post",
+    "subscription"
+   ],
+   "connections": [],
+   "review": null,
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://serpapi.com",
+     "title": "SerpApi homepage",
+     "accessed": "2026-12-08",
+     "quote": "Scrape Google and other search engines from our fast, easy, and complete API.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://serpapi.com/pricing",
+     "title": "SerpApi pricing",
+     "accessed": "2026-12-08",
+     "quote": "Start for free, upgrade as you grow, or contact our team about an enterprise plan tailored to your volume, performance, and compliance needs.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://serpapi.com/pricing",
+     "title": "SerpApi pricing",
+     "accessed": "2026-12-08",
+     "quote": "Start for free, upgrade as you grow, or contact our team about an enterprise plan tailored to your volume, performance, and compliance needs.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://serpapi.com/google-jobs-api",
+     "title": "Google Jobs API",
+     "accessed": "2026-12-08",
+     "quote": "The API endpoint is https://serpapi.com/search?engine=google_jobs Head to the playground for a live and interactive demo.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "decodo",
+   "name": "Decodo",
+   "url": "https://decodo.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "web scraping platform with a Google Jobs scraper API",
+   "segment": "",
+   "parent": "",
+   "business_model": "pay per use",
+   "api_status": "unknown",
+   "api_docs_url": "",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/decodo/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [],
+   "connections": [],
+   "review": null,
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://decodo.com/scraping/google-jobs",
+     "title": "Google Jobs Scraper API",
+     "accessed": "2026-12-08",
+     "quote": "Decodo’s Google Jobs Scraper API extracts job titles, salaries, employers, and posting dates at scale, powered by 125M+ IPs in 195+ locations with 99.99% uptime.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://decodo.com/scraping/google-jobs",
+     "title": "Google Jobs Scraper API",
+     "accessed": "2026-12-08",
+     "quote": "Decodo's Google Jobs scraper API provides direct programmatic access to publicly visible job listing data with a flexible pricing model, where you only pay for what you actually use.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "grepsr",
+   "name": "Grepsr",
+   "url": "https://www.grepsr.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "managed web scraping service with jobs and human capital datasets",
+   "segment": "",
+   "parent": "",
+   "business_model": "custom quote; one-time extractions priced on data records",
+   "api_status": "unknown",
+   "api_docs_url": "",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/grepsr/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [],
+   "connections": [],
+   "review": null,
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://www.grepsr.com/industries/jobs-human-capital/",
+     "title": "Jobs & Human Capital",
+     "accessed": "2026-12-08",
+     "quote": "Gain access to extensive job market data that enhances your recruitment strategies and improves hiring outcomes.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://www.grepsr.com/pricing-details/",
+     "title": "Grepsr pricing",
+     "accessed": "2026-12-08",
+     "quote": "Work with our experts to build a custom data pipeline for your projects.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.grepsr.com/industries/jobs-human-capital/",
+     "title": "Jobs & Human Capital",
+     "accessed": "2026-12-08",
+     "quote": "Competitor hiring signals to track job postings, hiring spikes, and geographic expansion patterns.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "salary-com",
+   "name": "Salary.com",
+   "url": "https://www.salary.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "compensation data and job postings data via API and data feeds",
+   "segment": "",
+   "parent": "",
+   "business_model": "",
+   "api_status": "on-request",
+   "api_docs_url": "https://developers.salary.com/apis/welcome",
+   "partner_program": "yes",
+   "partner_url": "https://www.salary.com/partner",
+   "ingest_methods": [],
+   "notes": "Site says: \"You can access data via high-volume Cube Data Feeds for analytics and forecasting, or through RESTful APIs for real-time integration into your systems.\" Site says: \"Salary.API includes HR-reported compensation data, real-time job postings, compensable factors, skills intelligence, and analytics-ready datasets.\" Site says: \"Get started with REST APIs for compensation data, jobs, and pricing endpoints.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/salary-com/",
+   "indexable": true,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "api-on-request",
+    "partner-program"
+   ],
+   "connections": [],
+   "review": {
+    "board_id": "salary-com",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;business_model",
+    "note": "Partner, DaaS and developer pages state API delivery and a demo request form; the contact page shows a Waltham, MA headquarters address without a country.",
+    "method": "browser"
+   },
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://www.salary.com/partner/data-as-a-service",
+     "title": "Data as a Service",
+     "accessed": "2026-12-08",
+     "quote": "Salary.com delivers HR-reported compensation data and real-time labor market intelligence directly into your systems.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://www.salary.com/partner/data-as-a-service",
+     "title": "Data as a Service",
+     "accessed": "2026-12-08",
+     "quote": "Fill out the form to see how Salary.com data can support your HR and analytics initiatives.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "partner_program",
+     "url": "https://www.salary.com/partner",
+     "title": "Partnership Program",
+     "accessed": "2026-12-08",
+     "quote": "Salary.com offers strategic partnerships, technology integrations, co-marketing opportunities, and association collaborations.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://www.salary.com/partner/data-as-a-service",
+     "title": "Data as a Service",
+     "accessed": "2026-12-08",
+     "quote": "You can access data via high-volume Cube Data Feeds for analytics and forecasting, or through RESTful APIs for real-time integration into your systems.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://developers.salary.com/",
+     "title": "Salary.com Developer Documentation",
+     "accessed": "2026-12-08",
+     "quote": "Get started with REST APIs for compensation data, jobs, and pricing endpoints.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "visier",
+   "name": "Visier",
+   "url": "https://www.visier.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "workforce analytics platform with a compensation benchmarks API",
+   "segment": "",
+   "parent": "",
+   "business_model": "",
+   "api_status": "unknown",
+   "api_docs_url": "",
+   "partner_program": "yes",
+   "partner_url": "https://www.visier.com/company/partners/",
+   "ingest_methods": [],
+   "notes": "Site says: \"With the Compensation Benchmarks API, you can access comprehensive base salary data for thousands of US jobs across 28 industries.\" Site says: \"To use APIs, you must have a Visier account and authenticate.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/visier/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "partner-program"
+   ],
+   "connections": [],
+   "review": {
+    "board_id": "visier",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;business_model;api_status",
+    "note": "Compensation Benchmarks API docs say access requires a Visier account and an administrator, with no public key or self-serve sign-up stated; the company page gives no founding year.",
+    "method": "browser"
+   },
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://www.visier.com/",
+     "title": "Visier home",
+     "accessed": "2026-12-08",
+     "quote": "Visier Workforce AI turns scattered people data into workforce context that adapts as your organization changes.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "partner_program",
+     "url": "https://www.visier.com/company/partners/",
+     "title": "Partner with Visier",
+     "accessed": "2026-12-08",
+     "quote": "Ready to join the Visier Partner program?",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://docs.visier.com/developer/apis/compensation-benchmarks/compensation-benchmarks-api.htm",
+     "title": "Compensation Benchmarks API",
+     "accessed": "2026-12-08",
+     "quote": "With the Compensation Benchmarks API, you can access comprehensive base salary data for thousands of US jobs across 28 industries.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "crustdata",
+   "name": "Crustdata",
+   "url": "https://crustdata.com",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "company, people and job postings data API with hiring signals",
+   "segment": "",
+   "parent": "",
+   "business_model": "credit-based; self-serve plans and custom enterprise pricing",
+   "api_status": "public-key",
+   "api_docs_url": "https://docs.crustdata.com/job-docs/search/introduction",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"On a job posting, date_added is the day the listing was posted and date_updated is the day Crustdata last refreshed it.\" Site says: \"Treat this endpoint as a query interface over Crustdata’s indexed dataset, not as a direct poll of an employer-managed listings feed.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/crustdata/",
+   "indexable": true,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "api-self-serve"
+   ],
+   "connections": [],
+   "review": {
+    "board_id": "crustdata",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;partner_program",
+    "note": "Pricing is in credits with no public dollar rate; the homepage address is not labelled headquarters.",
+    "method": "browser"
+   },
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://crustdata.com/",
+     "title": "Crustdata home",
+     "accessed": "2026-12-08",
+     "quote": "Job changes, hiring and funding signals pushed into every account.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "business_model",
+     "url": "https://docs.crustdata.com/general/pricing",
+     "title": "Pricing",
+     "accessed": "2026-12-08",
+     "quote": "Search charges a base price per result, plus a per-field price for premium fields.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://docs.crustdata.com/job-docs/search/introduction",
+     "title": "Job Postings Search API",
+     "accessed": "2026-12-08",
+     "quote": "Send Authorization: Bearer YOUR_API_KEY and x-api-version: 2025-11-01 with every request.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://docs.crustdata.com/general/data-updates",
+     "title": "Data updates",
+     "accessed": "2026-12-08",
+     "quote": "On a job posting, date_added is the day the listing was posted and date_updated is the day Crustdata last refreshed it.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://docs.crustdata.com/job-docs/search/introduction",
+     "title": "Job Postings Search API",
+     "accessed": "2026-12-08",
+     "quote": "Treat this endpoint as a query interface over Crustdata’s indexed dataset, not as a direct poll of an employer-managed listings feed.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "jobgether",
+   "name": "Jobgether",
+   "url": "https://jobgether.com",
+   "domains": "",
+   "type": "board",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "remote and flexible jobs platform with a public jobs API",
+   "segment": "",
+   "parent": "",
+   "business_model": "",
+   "api_status": "public-open",
+   "api_docs_url": "https://jobgether.com/developers",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"Results are capped at 25 per page.\" Site says: \"We rate-limit at the edge rather than issuing keys, so keep request volume reasonable and cache what you can.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/jobgether/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [
+    "api-open",
+    "job-board",
+    "remote"
+   ],
+   "connections": [],
+   "review": {
+    "board_id": "jobgether",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;parent;business_model;partner_program",
+    "note": "Developer page states the API is public and unauthenticated; the about page gives a founding year of 2020 in Brussels but no headquarters label, and no usable quote under 25 words was found for it.",
+    "method": "browser"
+   },
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://jobgether.com/about-us",
+     "title": "About Jobgether",
+     "accessed": "2026-12-08",
+     "quote": "We're an AI-powered career coach and matching platform helping people land remote and flexible jobs faster.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "api_status",
+     "url": "https://jobgether.com/developers",
+     "title": "Job Search API",
+     "accessed": "2026-12-08",
+     "quote": "The API is public and unauthenticated.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://jobgether.com/developers",
+     "title": "Job Search API",
+     "accessed": "2026-12-08",
+     "quote": "Results are capped at 25 per page.",
+     "quote_check": "ok"
+    }
+   ]
+  },
+  {
+   "id": "explorium",
+   "name": "Explorium",
+   "url": "https://www.explorium.ai",
+   "domains": "",
+   "type": "job-data",
+   "hq_country": "",
+   "founded": "",
+   "markets": "",
+   "countries_served": [
+    "ZZ"
+   ],
+   "primary_language": "",
+   "languages_supported": [],
+   "region": "Global",
+   "niche": "business data API including workforce trends from job postings",
+   "segment": "",
+   "parent": "",
+   "business_model": "",
+   "api_status": "unknown",
+   "api_docs_url": "",
+   "partner_program": "unknown",
+   "partner_url": "",
+   "ingest_methods": [],
+   "notes": "Site says: \"The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.\" Site says: \"This information is sourced from employment records, job postings, and public workforce data to provide real-time visibility into corporate workforce dynamics.\"",
+   "confidence": "partially-verified",
+   "page": "https://jobboardlist.com/boards/explorium/",
+   "indexable": false,
+   "prominence": {
+    "tier": "",
+    "label": "Not in top 1M",
+    "global_rank": null,
+    "scope": "",
+    "source": "Majestic Million (CC BY 3.0)",
+    "list_date": "2026-11-23"
+   },
+   "tags": [],
+   "connections": [],
+   "review": {
+    "board_id": "explorium",
+    "reviewed": "2026-12-08",
+    "outcome": "partially-verified",
+    "fields_not_found": "hq_country;founded;parent;business_model;api_status;partner_program",
+    "note": "Workforce trends endpoint docs show an api_key header; how a key is obtained is not stated on the pages read.",
+    "method": "browser"
+   },
+   "owners": [],
+   "scale": [],
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://www.explorium.ai/",
+     "title": "Explorium home",
+     "accessed": "2026-12-08",
+     "quote": "Explorium’s unified API, powered by MCP and SSE, simplifies data integration and accelerates AI agent development.",
+     "quote_check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://developers.explorium.ai/reference/businesses/enrichments/workforce_trends",
+     "title": "Workforce trends by company department",
+     "accessed": "2026-12-08",
+     "quote": "The Workforce Trends Enrichment endpoint provides insights into employee distribution, departmental growth, and workforce shifts within a company.",
      "quote_check": "ok"
     }
    ]

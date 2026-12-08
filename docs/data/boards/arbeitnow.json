@@ -7,7 +7,9 @@
  "hq_country": "DE",
  "founded": "",
  "markets": "DE;EU",
- "countries_served": [],
+ "countries_served": [
+  "ZZ"
+ ],
  "primary_language": "en",
  "languages_supported": [
   "en",
@@ -17,18 +19,18 @@
  "niche": "tech/visa-sponsorship",
  "segment": "",
  "parent": "",
- "business_model": "free",
+ "business_model": "free public API; commercial use by monthly fee",
  "api_status": "public-open",
- "api_docs_url": "https://www.arbeitnow.com/api/job-board-api",
+ "api_docs_url": "https://www.arbeitnow.com/blog/job-board-api",
  "partner_program": "n/a",
  "partner_url": "",
  "ingest_methods": [
   "JSON API (no key)"
  ],
- "notes": "",
- "confidence": "seed-unverified",
+ "notes": "Site says: \"Includes a field remote which indicates if the job posting is a remote job or not.\"",
+ "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/arbeitnow/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Small",
   "label": "Small",
@@ -54,8 +56,48 @@
    "quote": "Here's a list of our partners with built-in integrations: Appcast Arbeitnow Blind Indeed Levels.fyi LinkedIn Monster Nexxt integration OfferUp integration Ramped Secret Tel Aviv X ZipRecruiter"
   }
  ],
- "review": null,
+ "review": {
+  "board_id": "arbeitnow",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;partner_program",
+  "note": "Blog page states the free job search API needs no key and that commercial use carries a monthly fee.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
- "sources": []
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://www.arbeitnow.com/blog/job-board-api",
+   "title": "Job Board API",
+   "accessed": "2026-12-08",
+   "quote": "Today, I'm happy to open up a free Job Board API that contains some of the latest jobs in Europe.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://www.arbeitnow.com/blog/job-board-api",
+   "title": "Job Board API",
+   "accessed": "2026-12-08",
+   "quote": "You can find the Free Job Search API on the job board, requires no API key and API has been documented.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://www.arbeitnow.com/blog/job-board-api",
+   "title": "Job Board API",
+   "accessed": "2026-12-08",
+   "quote": "For commercial use of the API, please get in touch and propose a monthly fee in €.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://www.arbeitnow.com/blog/job-board-api",
+   "title": "Job Board API",
+   "accessed": "2026-12-08",
+   "quote": "Includes a field remote which indicates if the job posting is a remote job or not.",
+   "quote_check": "ok"
+  }
+ ]
 }

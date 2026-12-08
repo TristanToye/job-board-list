@@ -4,8 +4,11 @@ Platforms JobTarget connects to, each from a page on one party's own site.
 
 ## Applicant tracking systems
 
+- ADP Recruiting Management: receives jobs from (https://apps.adp.com/en-US/apps/225628)
 - ApplicantStack: receives jobs from (https://www.applicantstack.com/job-boards/)
+- ClearCompany: integrates with (https://clearcompany.com/capabilities/integrations/page/5)
 - iCIMS: integrates with (https://www.jobtarget.com/job-advertising-solutions)
+- Jobvite: integrates with (https://www.jobvite.com/marketplace/providers/jobtarget)
 
 ## Job boards and aggregators
 

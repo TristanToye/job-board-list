@@ -1,0 +1,88 @@
+{
+ "id": "fantastic-jobs",
+ "name": "Fantastic.jobs",
+ "url": "https://fantastic.jobs",
+ "domains": "",
+ "type": "job-data",
+ "hq_country": "",
+ "founded": "",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Global",
+ "niche": "AI-enriched job posting data and jobs API from career sites and job boards",
+ "segment": "",
+ "parent": "",
+ "business_model": "subscription plans with overage per job on the two largest plans; prices shown from $45 per month",
+ "api_status": "public-key",
+ "api_docs_url": "https://developer.fantastic.jobs/",
+ "partner_program": "unknown",
+ "partner_url": "",
+ "ingest_methods": [],
+ "notes": "Site says: \"Feed your job board with millions of up-to-date job listings from various sources, over 275,000+ ATS & Career sites.\" Site says: \"Every ATS is polled hourly for new jobs.\" Site says: \"Seed a new board instantly with the Backfill API: six months of historical ATS & Job Board jobs.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/fantastic-jobs/",
+ "indexable": true,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [
+  "api-self-serve",
+  "pay-per-post",
+  "subscription"
+ ],
+ "connections": [],
+ "review": null,
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://fantastic.jobs",
+   "title": "Fantastic.jobs homepage",
+   "accessed": "2026-12-08",
+   "quote": "Power your applications with near real-time job data.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://fantastic.jobs",
+   "title": "Fantastic.jobs homepage",
+   "accessed": "2026-12-08",
+   "quote": "Feed your job board with millions of up-to-date job listings from various sources, over 275,000+ ATS & Career sites.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://fantastic.jobs/api",
+   "title": "Jobs API page",
+   "accessed": "2026-12-08",
+   "quote": "Every ATS is polled hourly for new jobs.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://fantastic.jobs/api",
+   "title": "Jobs API pricing",
+   "accessed": "2026-12-08",
+   "quote": "Prices exclude tax; taxes may be added at checkout if applicable.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://fantastic.jobs/api",
+   "title": "Jobs API page",
+   "accessed": "2026-12-08",
+   "quote": "Estimate your monthly usage with our job-count endpoints (included with the free trial), or browse our monthly job estimates by country.",
+   "quote_check": "ok"
+  }
+ ]
+}

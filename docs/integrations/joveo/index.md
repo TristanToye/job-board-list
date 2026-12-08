@@ -6,6 +6,7 @@ Platforms Joveo connects to, each from a page on one party's own site.
 
 - Greenhouse: integrates with (https://www.joveo.com/partners/ats-integrations/)
 - iCIMS: integrates with (https://www.joveo.com/partners/ats-integrations/)
+- Jobvite: integrates with (https://www.jobvite.com/marketplace/providers/joveo)
 - Lever: integrates with (https://www.lever.co/marketplace)
 - Oracle Recruiting Cloud: integrates with (https://www.joveo.com/partners/ats-integrations/)
 - SmartRecruiters: integrates with (https://www.joveo.com/partners/ats-integrations/)

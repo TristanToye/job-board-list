@@ -1,0 +1,87 @@
+{
+ "id": "mixrank",
+ "name": "MixRank",
+ "url": "https://mixrank.com",
+ "domains": "",
+ "type": "job-data",
+ "hq_country": "",
+ "founded": "2011",
+ "markets": "",
+ "countries_served": [
+  "ZZ"
+ ],
+ "primary_language": "",
+ "languages_supported": [],
+ "region": "Global",
+ "niche": "company, people and job postings data delivered as hourly bulk update files",
+ "segment": "",
+ "parent": "",
+ "business_model": "",
+ "api_status": "on-request",
+ "api_docs_url": "https://mixrank.com/api/documentation",
+ "partner_program": "unknown",
+ "partner_url": "",
+ "ingest_methods": [],
+ "notes": "Site says: \"MixRank keeps the full posting, salary, seniority, location, and the original description text, as real-time job postings data with hourly update files across 1.5B+ postings.\" Site says: \"We collect all of it ourselves, ship hourly update files, and deliver them into your warehouse.\"",
+ "confidence": "partially-verified",
+ "page": "https://jobboardlist.com/boards/mixrank/",
+ "indexable": true,
+ "prominence": {
+  "tier": "",
+  "label": "Not in top 1M",
+  "global_rank": null,
+  "scope": "",
+  "source": "Majestic Million (CC BY 3.0)",
+  "list_date": "2026-11-23"
+ },
+ "tags": [
+  "api-on-request",
+  "trades-labour"
+ ],
+ "connections": [],
+ "review": null,
+ "owners": [],
+ "scale": [],
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://mixrank.com",
+   "title": "MixRank homepage",
+   "accessed": "2026-12-08",
+   "quote": "Bulk data feeds on companies, the people who work there, the jobs they post, and the technology they run.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "existence",
+   "url": "https://mixrank.com/about/",
+   "title": "About MixRank",
+   "accessed": "2026-12-08",
+   "quote": "In 2011, I started MixRank with the same mission and a different business model, on a server under my desk that I bought with money saved from tutoring math.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://mixrank.com/datasets/job-postings/",
+   "title": "Job Postings Data",
+   "accessed": "2026-12-08",
+   "quote": "MixRank keeps the full posting, salary, seniority, location, and the original description text, as real-time job postings data with hourly update files across 1.5B+ postings.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://mixrank.com",
+   "title": "MixRank homepage",
+   "accessed": "2026-12-08",
+   "quote": "We collect all of it ourselves, ship hourly update files, and deliver them into your warehouse.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://mixrank.com/api/documentation",
+   "title": "MixRank API reference",
+   "accessed": "2026-12-08",
+   "quote": "Please log in or request API access and we'll help you get started.",
+   "quote_check": "ok"
+  }
+ ]
+}

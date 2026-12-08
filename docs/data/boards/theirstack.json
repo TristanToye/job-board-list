@@ -5,7 +5,7 @@
  "domains": "",
  "type": "job-data",
  "hq_country": "",
- "founded": "",
+ "founded": "2021",
  "markets": "",
  "countries_served": [
   "ZZ"
@@ -16,16 +16,16 @@
  "niche": "job postings for sales and hiring signals",
  "segment": "",
  "parent": "",
- "business_model": "",
- "api_status": "unknown",
- "api_docs_url": "",
+ "business_model": "free plan, then credit-based subscription plans",
+ "api_status": "public-key",
+ "api_docs_url": "https://theirstack.com/en/docs/api-reference",
  "partner_program": "unknown",
  "partner_url": "",
  "ingest_methods": [],
- "notes": "Site says: \"TheirStack tracks 264,507,492 job postings in all countries, collected from 373,890 distinct sources (data as of November 2026).\"",
+ "notes": "Site says: \"TheirStack tracks 264,507,492 job postings in all countries, collected from 373,890 distinct sources (data as of November 2026).\" Site says: \"TheirStack reads 287M+ of them and turns them into data you can act on.\" Site says: \"Each export is capped at 200 jobs per company.\" Claims to read 287M+ job posts; API, webhooks and MCP access; exports capped at 200 jobs per company.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/theirstack/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Small",
   "label": "Small",
@@ -34,9 +34,20 @@
   "source": "Majestic Million (CC BY 3.0)",
   "list_date": "2026-11-23"
  },
- "tags": [],
+ "tags": [
+  "api-self-serve",
+  "free-to-post",
+  "subscription"
+ ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "theirstack",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;parent;languages;partner_program",
+  "note": "Pages state founding year, credit-based plans and API key access but no headquarters, parent company or language options.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -62,6 +73,38 @@
    "title": "Pricing | TheirStack.com",
    "accessed": "2026-11-20",
    "quote": "There are 2 types of credits: company credits and API credits.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "existence",
+   "url": "https://theirstack.com/en/about-us.md",
+   "title": "About us",
+   "accessed": "2026-12-08",
+   "quote": "TheirStack was born in 2021 from the work of its founding partners, Xoel López and Christian Palou.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://theirstack.com/en/docs/api-reference/authentication.md",
+   "title": "Authentication",
+   "accessed": "2026-12-08",
+   "quote": "Copy your API key and store it somewhere safe.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://theirstack.com/en",
+   "title": "Homepage",
+   "accessed": "2026-12-08",
+   "quote": "TheirStack reads 287M+ of them and turns them into data you can act on.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://theirstack.com/en/pricing",
+   "title": "Pricing",
+   "accessed": "2026-12-08",
+   "quote": "Each export is capped at 200 jobs per company.",
    "quote_check": "ok"
   }
  ]

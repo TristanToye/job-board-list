@@ -36,7 +36,14 @@
  },
  "tags": [],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "bright-data",
+  "reviewed": "2026-12-08",
+  "outcome": "blocked",
+  "fields_not_found": "",
+  "note": "Headless browser reader returned blocked: true, so no facts were recorded.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [

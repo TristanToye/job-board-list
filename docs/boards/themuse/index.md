@@ -11,6 +11,7 @@ The Muse is a board and employer brand based in the United States, focused on ea
 - Partner program: unknown
 - Prominence: Site-wide
 - Tags: Self-serve API, Graduates and students, Job board, Subscription
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. Developer API page returned a Just a moment challenge page in the browser reader.
 - Data status: partly verified against its own site
 
 ## Quick answers

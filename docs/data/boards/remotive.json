@@ -7,7 +7,9 @@
  "hq_country": "Global",
  "founded": "",
  "markets": "Global",
- "countries_served": [],
+ "countries_served": [
+  "ZZ"
+ ],
  "primary_language": "en",
  "languages_supported": [
   "en"
@@ -16,7 +18,7 @@
  "niche": "remote",
  "segment": "",
  "parent": "",
- "business_model": "paid listings",
+ "business_model": "free public API; paid private API",
  "api_status": "public-open",
  "api_docs_url": "https://github.com/remotive-com/remote-jobs-api",
  "partner_program": "n/a",
@@ -24,10 +26,10 @@
  "ingest_methods": [
   "JSON API"
  ],
- "notes": "",
- "confidence": "seed-unverified",
+ "notes": "Site says: \"Jobs displayed are delayed by 24 hours, the goal being that jobs are attributed to Remotive on various platforms.\" Site says: \"Please note that API documentation and access is granted so that developers can share our jobs further.\"",
+ "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/remotive/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Established",
   "label": "Established",
@@ -38,12 +40,45 @@
  },
  "tags": [
   "api-open",
+  "free-to-post",
   "job-board",
   "remote"
  ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "remotive",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;api_status;partner_program",
+  "note": "API terms page states access is granted for developers and that jobs are delayed by 24 hours; key requirement is not stated.",
+  "method": "browser"
+ },
  "owners": [],
  "scale": [],
- "sources": []
+ "sources": [
+  {
+   "field": "existence",
+   "url": "https://remotive.com/",
+   "title": "Remotive home",
+   "accessed": "2026-12-08",
+   "quote": "Browse 140,000+ fully remote jobs from vetted companies and get more jobs interviews.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "business_model",
+   "url": "https://remotive.com/remote-jobs/api",
+   "title": "Remote Jobs API",
+   "accessed": "2026-12-08",
+   "quote": "We offer a private, paid-for API, please email us at hello(at)remotive(dot)com for more information.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://remotive.com/remote-jobs/api",
+   "title": "Remote Jobs API",
+   "accessed": "2026-12-08",
+   "quote": "Jobs displayed are delayed by 24 hours, the goal being that jobs are attributed to Remotive on various platforms.",
+   "quote_check": "ok"
+  }
+ ]
 }

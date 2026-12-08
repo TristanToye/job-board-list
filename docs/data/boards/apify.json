@@ -16,16 +16,16 @@
  "niche": "web scraping marketplace with job scrapers",
  "segment": "",
  "parent": "",
- "business_model": "",
- "api_status": "unknown",
- "api_docs_url": "",
- "partner_program": "unknown",
- "partner_url": "",
+ "business_model": "free plan, then monthly plans from $19 with pay-as-you-go usage",
+ "api_status": "public-key",
+ "api_docs_url": "https://docs.apify.com/api/v2",
+ "partner_program": "yes",
+ "partner_url": "https://apify.com/partners",
  "ingest_methods": [],
- "notes": "Site says: \"Actors for any job on the web\" Site says: \"Scrape Linkedin jobs from jobs search results using search URLs or filters.\"",
+ "notes": "Site says: \"Actors for any job on the web\" Site says: \"Scrape Linkedin jobs from jobs search results using search URLs or filters.\" Site says: \"Apify is the largest marketplace of trusted tools for AI.\" Marketplace of ready-to-run scraping tools (Actors) with REST API access; partner program for developers and integrators.",
  "confidence": "partially-verified",
  "page": "https://jobboardlist.com/boards/apify/",
- "indexable": false,
+ "indexable": true,
  "prominence": {
   "tier": "Established",
   "label": "Established",
@@ -34,9 +34,21 @@
   "source": "Majestic Million (CC BY 3.0)",
   "list_date": "2026-11-23"
  },
- "tags": [],
+ "tags": [
+  "api-self-serve",
+  "free-to-post",
+  "partner-program",
+  "subscription"
+ ],
  "connections": [],
- "review": null,
+ "review": {
+  "board_id": "apify",
+  "reviewed": "2026-12-08",
+  "outcome": "partially-verified",
+  "fields_not_found": "hq_country;founded;parent;languages",
+  "note": "Pricing, API and partner pages state access terms; about page gives Founded in 2015, too short to quote as a sentence.",
+  "method": "mixed"
+ },
  "owners": [],
  "scale": [],
  "sources": [
@@ -62,6 +74,30 @@
    "title": "Apify pricing",
    "accessed": "2026-11-20",
    "quote": "Flexible plan + pay as you go",
+   "quote_check": "ok"
+  },
+  {
+   "field": "api_status",
+   "url": "https://docs.apify.com/platform/integrations/api",
+   "title": "API integration",
+   "accessed": "2026-12-08",
+   "quote": "To access the Apify API in your integrations, you need to authenticate using your secret API token.",
+   "quote_check": "ok"
+  },
+  {
+   "field": "partner_program",
+   "url": "https://apify.com/partners",
+   "title": "Apify partners",
+   "accessed": "2026-12-08",
+   "quote": "Interested in becoming an Apify partner?",
+   "quote_check": "ok"
+  },
+  {
+   "field": "note",
+   "url": "https://apify.com",
+   "title": "Homepage",
+   "accessed": "2026-12-08",
+   "quote": "Apify is the largest marketplace of trusted tools for AI.",
    "quote_check": "ok"
   }
  ]

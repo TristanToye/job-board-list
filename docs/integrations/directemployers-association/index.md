@@ -6,6 +6,7 @@ Platforms DirectEmployers Association connects to, each from a page on one party
 
 - Greenhouse: integrates with (https://directemployers.org/programmatic-job-advertising/)
 - iCIMS: integrates with (https://directemployers.org/programmatic-job-advertising/)
+- Jobvite: integrates with (https://www.jobvite.com/marketplace/providers/direct-employers)
 - Oracle Taleo: integrates with (https://directemployers.org/programmatic-job-advertising/)
 - Workday Recruiting: integrates with (https://directemployers.org/programmatic-job-advertising/)
 

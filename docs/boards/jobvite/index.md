@@ -22,7 +22,7 @@ Jobvite is an applicant tracking system based in the United States.
 
 **How large is Jobvite?** Jobvite ranks #9,463 among all websites by web link popularity (Majestic Million, 2026-11-23), in the Large tier. This measures how widely the site is linked to, not traffic or job volume.
 
-**Which platforms does Jobvite connect to?** According to this directory, Jobvite integrates with Indeed, LinkedIn, Glassdoor, VONQ, Leoforce, Appcast and others.
+**Which platforms does Jobvite connect to?** According to this directory, Jobvite sends jobs to ZipRecruiter, Monster, PandoLogic; integrates with Indeed, LinkedIn, Glassdoor, VONQ, Leoforce, Appcast and others.
 
 ## Sources
 

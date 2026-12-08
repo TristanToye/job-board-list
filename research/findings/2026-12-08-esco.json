@@ -1,0 +1,46 @@
+{
+ "mode": "discover",
+ "country": "ZZ",
+ "boards": [
+  {
+   "name": "ESCO (European Commission)",
+   "url": "https://esco.ec.europa.eu/en",
+   "type": "lmi",
+   "parent": "European Commission",
+   "api_docs_url": "https://esco.ec.europa.eu/en/use-esco/use-esco-services-api/esco-web-service-api",
+   "sources": [
+    {
+     "field": "existence",
+     "url": "https://esco.ec.europa.eu/en",
+     "title": "ESCO homepage",
+     "quote": "ESCO is the multilingual classification of European Skills, Competences, and Occupations.",
+     "check": "ok"
+    },
+    {
+     "field": "parent",
+     "url": "https://esco.ec.europa.eu/en",
+     "title": "ESCO homepage",
+     "quote": "DG Employment, Social Affairs and Inclusion of the European Commission developed ESCO in collaboration with stakeholders.",
+     "check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://esco.ec.europa.eu/en",
+     "title": "ESCO homepage",
+     "quote": "ESCO is available in 28 languages, allowing jobseekers and employers to better communicate about skills, competences and occupations in any chosen European language.",
+     "check": "ok"
+    },
+    {
+     "field": "note",
+     "url": "https://esco.ec.europa.eu/en/news/upcoming-change-esco-api",
+     "title": "Upcoming change to the ESCO API",
+     "quote": "As part of the upgrade, users will need to request and obtain an API key to access the API.",
+     "check": "ok"
+    }
+   ],
+   "countries_served": []
+  }
+ ],
+ "blocked": [],
+ "queue": []
+}

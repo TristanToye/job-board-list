@@ -38,7 +38,62 @@
   "ats",
   "partner-program"
  ],
- "connections": [],
+ "connections": [
+  {
+   "relation": "integrates-with",
+   "from": "ClearCompany",
+   "from_id": "clearcompany",
+   "to": "Indeed",
+   "to_id": "indeed",
+   "source": "https://clearcompany.com/capabilities/integrations/page/4",
+   "quote": "Indeed Find top-notch candidates for your business while streamlining the interviewing process."
+  },
+  {
+   "relation": "sends-jobs-to",
+   "from": "ClearCompany",
+   "from_id": "clearcompany",
+   "to": "LinkedIn",
+   "to_id": "linkedin",
+   "source": "https://clearcompany.com/capabilities/integrations",
+   "quote": "Post new jobs and increase applications with LinkedIn Recruiter System Connect and Apply Connect integrations."
+  },
+  {
+   "relation": "integrates-with",
+   "from": "ClearCompany",
+   "from_id": "clearcompany",
+   "to": "JobTarget",
+   "to_id": "jobtarget",
+   "source": "https://clearcompany.com/capabilities/integrations/page/5",
+   "quote": "JobTarget offers automated job posting distribution and paid job sponsorships across thousands of job boards, integrated with ClearCo's ATS."
+  },
+  {
+   "relation": "integrates-with",
+   "from": "ClearCompany",
+   "from_id": "clearcompany",
+   "to": "Glassdoor",
+   "to_id": "glassdoor",
+   "source": "https://clearcompany.com/capabilities/integrations/page/3",
+   "quote": "Glassdoor One of the world's largest job and recruiting sites."
+  },
+  {
+   "relation": "integrates-with",
+   "from": "ClearCompany",
+   "from_id": "clearcompany",
+   "to": "Monster",
+   "to_id": "monster",
+   "source": "https://clearcompany.com/capabilities/integrations/page/5",
+   "quote": "Monster Connecting people and job opportunities."
+  },
+  {
+   "relation": "integrates-with",
+   "from": "ClearCompany",
+   "from_id": "clearcompany",
+   "to": "ZipRecruiter",
+   "to_id": "ziprecruiter",
+   "source": "https://clearcompany.com/capabilities/integrations/page/9",
+   "quote": "ZipRecruiter A leading online employment marketplace."
+  }
+ ],
  "review": {
   "board_id": "clearcompany",
   "reviewed": "2026-11-26",

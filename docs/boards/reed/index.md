@@ -11,6 +11,7 @@ Reed is a job board based in the United Kingdom. It was founded in 1960.
 - Partner program: yes
 - Prominence: #13,306 globally, tier Established
 - Tags: Self-serve API, General, Job board, Partner program, Subscription
+- Review: Reviewed 2026-12-08. Could not verify: the site blocks automated access, so these facts remain as recorded. Homepage returned a Just a moment challenge page in the browser reader, so the site was recorded as blocked.
 - Data status: partly verified against its own site
 
 ## How API access works
