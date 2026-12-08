@@ -1,0 +1,18 @@
+{
+  "mode": "relationships",
+  "edges": [],
+  "blocked": [
+    {"name": "SmartRecruiters", "url": "https://www.smartrecruiters.com/recruiting-software/job-posting/", "reason": "HTTP 403 in headless browser (job distribution page)"},
+    {"name": "SmartRecruiters", "url": "https://www.smartrecruiters.com/recruiting-software/marketplace/", "reason": "HTTP 403 in headless browser (platform integrations page)"},
+    {"name": "SmartRecruiters", "url": "https://marketplace.smartrecruiters.com/", "reason": "Cloudflare challenge page (Just a moment...)"},
+    {"name": "SmartRecruiters", "url": "https://www.smartrecruiters.com/recruiting-software/", "reason": "HTTP 403 in headless browser (platform overview)"},
+    {"name": "SmartRecruiters", "url": "https://www.smartrecruiters.com/recruiting-software/smartrecruiters-on-sap-successfactors/", "reason": "HTTP 403 in headless browser"},
+    {"name": "SmartRecruiters", "url": "https://www.smartrecruiters.com/resources/", "reason": "HTTP 403 in headless browser"},
+    {"name": "SmartRecruiters", "url": "https://www.smartrecruiters.com/recruiting-software/whatsnew/", "reason": "HTTP 403 in headless browser"},
+    {"name": "Tellent Marketplace (Recruitee integrations directory)", "url": "https://marketplace.tellent.com/", "reason": "HTTP 403 in headless browser"}
+  ],
+  "queue": [
+    {"name": "Paylocity Marketplace, Recruiting & Onboarding category", "url": "https://www.paylocity.com/products/capabilities/integrations/marketplace/", "reason": "Marketplace lists integration cards, but the partner names are not present in the readable page text, so no partner could be quoted"},
+    {"name": "Workday Marketplace app listings", "url": "https://marketplace.workday.com/", "reason": "Readable page names no job boards; individual app listings were not opened"}
+  ]
+}

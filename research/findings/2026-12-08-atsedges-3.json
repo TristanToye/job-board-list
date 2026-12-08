@@ -1,0 +1,178 @@
+{
+  "mode": "relationships",
+  "edges": [
+    {
+      "from": "Jobvite",
+      "from_url": "https://www.jobvite.com",
+      "to": "ZipRecruiter",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.jobvite.com/products/job-broadcast",
+        "title": "Easily Manage & Amplify Job Postings with Job Broadcast",
+        "quote": "Publish your job postings to over 20 job boards including LinkedIn, Indeed, GlassDoor, and ZipRecruiter"
+      }
+    },
+    {
+      "from": "Jobvite",
+      "from_url": "https://www.jobvite.com",
+      "to": "Monster",
+      "to_url": "",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.jobvite.com/products/job-broadcast",
+        "title": "Easily Manage & Amplify Job Postings with Job Broadcast",
+        "quote": "DISTRIBUTION REACH 20+ job boards & networks L LinkedIn I Indeed G GlassDoor Z ZipRecruiter M Monster"
+      }
+    },
+    {
+      "from": "Jobvite",
+      "from_url": "https://www.jobvite.com",
+      "to": "JobTarget",
+      "to_url": "https://www.jobtarget.com",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.jobvite.com/marketplace/providers/jobtarget",
+        "title": "JobTarget | Marketplace | Jobvite",
+        "quote": "Jobvite partners with JobTarget to bring the most value."
+      }
+    },
+    {
+      "from": "Jobvite",
+      "from_url": "https://www.jobvite.com",
+      "to": "Joveo",
+      "to_url": "https://www.joveo.com",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.jobvite.com/marketplace/providers/joveo",
+        "title": "JOVEO | Marketplace | Jobvite",
+        "quote": "Joveo, the AI-led fully-integrated recruitment marketing platform, teams up with Jobvite"
+      }
+    },
+    {
+      "from": "Jobvite",
+      "from_url": "https://www.jobvite.com",
+      "to": "DirectEmployers",
+      "to_url": "https://directemployers.org",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.jobvite.com/marketplace/providers/direct-employers",
+        "title": "DirectEmployers | Marketplace | Jobvite",
+        "quote": "DirectEmployers Association is a nonprofit HR trade organization and a recognized leader in OFCCP compliance solutions and online recruitment."
+      }
+    },
+    {
+      "from": "Jobvite",
+      "from_url": "https://www.jobvite.com",
+      "to": "Resume-Library",
+      "to_url": "https://www.resume-library.com",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.jobvite.com/marketplace/providers/resume-library",
+        "title": "Resume-Library | Marketplace | Jobvite",
+        "quote": "Jobvite partners with Resume-Library to bring the most value."
+      }
+    },
+    {
+      "from": "Jobvite",
+      "from_url": "https://www.jobvite.com",
+      "to": "PandoLogic",
+      "to_url": "https://pandologic.com",
+      "relation": "sends-jobs-to",
+      "source": {
+        "url": "https://www.jobvite.com/marketplace/providers/pandologic",
+        "title": "PandoLogic | Marketplace | Jobvite",
+        "quote": "Jobs are shared in real time from Jobvite to PandoLogic."
+      }
+    },
+    {
+      "from": "Ashby",
+      "from_url": "https://www.ashbyhq.com",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.ashbyhq.com/customers",
+        "title": "Customers | Ashby (customer testimonial)",
+        "quote": "Integrated LinkedIn Recruiter and Indeed for seamless sourcing"
+      }
+    },
+    {
+      "from": "Ashby",
+      "from_url": "https://www.ashbyhq.com",
+      "to": "Indeed",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.ashbyhq.com/customers",
+        "title": "Customers | Ashby (customer testimonial)",
+        "quote": "Integrated LinkedIn Recruiter and Indeed for seamless sourcing"
+      }
+    },
+    {
+      "from": "Gupy",
+      "from_url": "https://www.gupy.io/",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.gupy.io/software-de-recrutamento-e-selecao",
+        "title": "Software de Recrutamento e Seleção com IA | Gupy",
+        "quote": "Conte com as integrações com o LinkedIn para impulsionar hunting e simplificar inscrições."
+      }
+    },
+    {
+      "from": "Rippling Recruiting",
+      "from_url": "https://www.rippling.com",
+      "to": "LinkedIn",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.rippling.com/products/hr/recruiting",
+        "title": "Recruitment Management Software for Hiring on All Cylinders | Rippling",
+        "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+      }
+    },
+    {
+      "from": "Rippling Recruiting",
+      "from_url": "https://www.rippling.com",
+      "to": "Indeed",
+      "to_url": "",
+      "relation": "integrates-with",
+      "source": {
+        "url": "https://www.rippling.com/products/hr/recruiting",
+        "title": "Recruitment Management Software for Hiring on All Cylinders | Rippling",
+        "quote": "Post jobs instantly to thousands of boards and integrate natively with LinkedIn, Indeed, and more."
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "name": "Breezy HR",
+      "url": "https://breezy.hr",
+      "reason": "HTTP 403 from the page; browser reader also returned blocked"
+    }
+  ],
+  "queue": [
+    {
+      "name": "aijobs.com",
+      "url": "",
+      "reason": "Listed in Ashby integrations directory under Job Board, but the directory entry says an Ashby-specific integration is not confirmed"
+    },
+    {
+      "name": "Ashby integrations directory, pages 2 to 26",
+      "url": "https://www.ashbyhq.com/integrations",
+      "reason": "Directory is paginated (26 pages); only page 1 was readable and no category or page links were found"
+    },
+    {
+      "name": "Gupy job boards (more than 15, unnamed)",
+      "url": "https://www.gupy.io/precos",
+      "reason": "Pricing page says integration with more than 15 Job Boards but names none"
+    },
+    {
+      "name": "CareerBuilder",
+      "url": "https://www.jobvite.com/products/job-broadcast",
+      "reason": "Appears only in a sample dashboard table on the Job Broadcast page, not as a stated integration"
+    }
+  ]
+}
