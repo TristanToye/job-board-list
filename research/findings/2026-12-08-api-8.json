@@ -1,0 +1,58 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "JobAdder",
+      "url": "https://jobadder.com",
+      "api_status": "on-request",
+      "api_docs_url": "https://jobadder.com/resources/developer-tools",
+      "partner_program": "yes",
+      "partner_url": "https://jobadder.com/resources/developer-tools",
+      "ingest_methods": ["API"],
+      "notes": "Developer tools page describes direct API access and a partnership request form. FAQ answers are not shown on the page read.",
+      "sources": [
+        {"field": "api_status", "url": "https://jobadder.com/resources/developer-tools", "title": "Developer tools", "quote": "Find JobAdder's API documentation, technical support, and announcements in one portal, so your developers can build without searching for answers."},
+        {"field": "api_status", "url": "https://jobadder.com/resources/developer-tools", "title": "Developer tools", "quote": "Tell us about it and our partnership team will be in touch."},
+        {"field": "partner_program", "url": "https://jobadder.com/resources/developer-tools", "title": "Developer tools, partnership request", "quote": "Tell us about it and our partnership team will be in touch."},
+        {"field": "ingest_methods", "url": "https://jobadder.com/resources/developer-tools", "title": "Developer tools", "quote": "Build your own integration with direct API access, backed by dedicated support from our Australian API team."}
+      ]
+    },
+    {
+      "name": "Student.be",
+      "url": "https://www.student.be",
+      "api_docs_url": "https://www.student.be/api-docs/",
+      "ingest_methods": ["API"],
+      "notes": "API V3 documentation lists endpoints and Bearer token authentication. It does not say how API keys are obtained.",
+      "sources": [
+        {"field": "api_status", "url": "https://www.student.be/api-docs/", "title": "API V3 documentation", "quote": "API for managing jobs and candidacies on Student.be."},
+        {"field": "ingest_methods", "url": "https://www.student.be/api-docs/", "title": "API V3 documentation", "quote": "API for managing jobs and candidacies on Student.be."}
+      ]
+    },
+    {
+      "name": "Trovolavoro",
+      "url": "https://trovolavoro.com/",
+      "ingest_methods": ["manual posting"],
+      "notes": "Company page says employers can publish job offers on the site. No API or partner program found on the pages read.",
+      "sources": [
+        {"field": "ingest_methods", "url": "https://trovolavoro.com/aziende/", "title": "Companies page", "quote": "Pubblica offerte di lavoro oppure cerca direttamente nel nostro database di candidati qualificati."}
+      ]
+    }
+  ],
+  "reviews": [
+    {"name": "CareerBuilder", "url": "https://www.careerbuilder.com", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "HTTP 403 in the browser reader, marked blocked; not retried."},
+    {"name": "TaskRabbit", "url": "https://www.taskrabbit.com", "outcome": "blocked", "fields_not_found": [], "method": "browser", "note": "Homepage loaded; the partner page /blog/partner-lp returned HTTP 403 in the browser reader, marked blocked."},
+    {"name": "The Hub", "url": "https://thehub.io", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, partners and pricing pages state no API, developer or integration access."},
+    {"name": "JobAdder", "url": "https://jobadder.com", "outcome": "verified", "fields_not_found": [], "method": "browser", "note": "Developer tools page states open API access, API documentation and a partnership request."},
+    {"name": "Jobberman", "url": "https://www.jobberman.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, employer, about and help center pages state no API, developer or partner program."},
+    {"name": "Hirebridge", "url": "https://www.hirebridge.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Integrations page lists a Hirebridge API but gives no access route. The input partner URL was not read."},
+    {"name": "Student.be", "url": "https://www.student.be", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "API V3 documentation is confirmed; it does not say how API keys are obtained."},
+    {"name": "Xpatjobs", "url": "https://www.xpatjobs.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, about, webmasters and advertise pages state no API or partner program. The advertise page has an XML Feed row without tier detail."},
+    {"name": "Trovolavoro", "url": "https://trovolavoro.com/", "outcome": "partially-verified", "fields_not_found": ["api_status", "partner_program"], "method": "browser", "note": "Company page confirms employers publish job offers; no API or partner program found."},
+    {"name": "Jobs in Stockholm", "url": "https://jobsinstockholm.com", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage, pricing and partners pages state no API or partner program; the integrations link leads to the pricing page."}
+  ],
+  "blocked": [
+    {"name": "CareerBuilder", "url": "https://www.careerbuilder.com", "reason": "HTTP 403"},
+    {"name": "TaskRabbit", "url": "https://www.taskrabbit.com", "reason": "HTTP 403 on partner page /blog/partner-lp"}
+  ]
+}
