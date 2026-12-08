@@ -1,0 +1,94 @@
+{
+  "mode": "verify",
+  "country": "ZZ",
+  "boards": [
+    {
+      "name": "Government of Alberta jobs board",
+      "url": "https://jobpostings.alberta.ca",
+      "notes": "Homepage and footer link no developer, API or partner page. No job feed or ingest method is stated."
+    },
+    {
+      "name": "Cegid HR Talent Acquisition",
+      "url": "https://www.cegid.com/global/products/cegid-hr/talent-acquisition/",
+      "partner_program": "yes",
+      "partner_url": "https://www.cegid.com/global/integration-partners/",
+      "notes": "Partner pages cover integration, ISV, reseller and technology partners. No public API access route is stated.",
+      "sources": [
+        {"field": "partner_program", "url": "https://www.cegid.com/global/integration-partners/", "title": "Integration partners", "quote": "The cornerstone of our success, our integration partners, certified and recognised for their expertise, will support you in the deployment of our software."},
+        {"field": "partner_program", "url": "https://www.cegid.com/global/become-a-cegid-partner/", "title": "Become a Cegid Partner", "quote": "Are you ready to become a Cegid partner?"}
+      ]
+    },
+    {
+      "name": "Employment Hero",
+      "url": "https://employmenthero.com",
+      "partner_program": "yes",
+      "partner_url": "https://employmenthero.com/partner-network/",
+      "notes": "Partner network offers referral, certified and strategic partner routes. The integrations page does not state how API access is obtained.",
+      "sources": [
+        {"field": "partner_program", "url": "https://employmenthero.com/partner-network/", "title": "Partner Network", "quote": "Join our partner network and offer smarter HR, payroll and employment solutions that take you and your clients to new heights."}
+      ]
+    },
+    {
+      "name": "Jobware",
+      "url": "https://www.jobware.de/",
+      "partner_program": "yes",
+      "partner_url": "https://www.jobware.de/fuer-arbeitgeber/jobboard-solutions",
+      "notes": "Job board solutions page (in German) describes partner job market products. No API, developer portal or feed specification is stated.",
+      "sources": [
+        {"field": "partner_program", "url": "https://www.jobware.de/fuer-arbeitgeber/jobboard-solutions", "title": "Job board solutions for partners", "quote": "Für Partner, die einen professionellen Stellenmarkt anbieten möchten, ohne eigene Technik, Abwicklung oder Betriebskosten aufzubauen."}
+      ]
+    },
+    {
+      "name": "CareerViet",
+      "url": "https://careerviet.vn",
+      "notes": "Homepage and employer pages show no developer, API or partner program. Postings are described as shown on partner sites, with no access route stated."
+    },
+    {
+      "name": "kimeta",
+      "url": "https://www.kimeta.de/",
+      "notes": "Homepage and employer site (sam.kimeta.de) describe ad products and a partner-site network. No API, feed or partner program is stated."
+    },
+    {
+      "name": "JobTarget",
+      "url": "https://www.jobtarget.com",
+      "api_status": "on-request",
+      "partner_program": "yes",
+      "partner_url": "https://www.jobtarget.com/job-board-partner",
+      "ingest_methods": ["ATS integration"],
+      "notes": "Job board partner page asks job sites to apply to join the network. ATS and HRIS partner page describes one JobTarget integration for customers. No developer or API documentation was found.",
+      "sources": [
+        {"field": "api_status", "url": "https://www.jobtarget.com/job-board-partner", "title": "Job board partner", "quote": "Request a partnership demo or apply to join our network."},
+        {"field": "partner_program", "url": "https://www.jobtarget.com/job-board-partner", "title": "Job board partner", "quote": "Join our programmatic network and receive relevant job postings automatically."},
+        {"field": "ingest_methods", "url": "https://www.jobtarget.com/ats-hris-partner-integration", "title": "ATS, HRIS and payroll partners", "quote": "Give your customers access to 17,000+ job sites, automated job distribution, and compliance tools through a single JobTarget integration."}
+      ]
+    },
+    {
+      "name": "JOBTOPGUN",
+      "url": "https://www.jobtopgun.com/th",
+      "notes": "Homepage and footer show no developer, API or partner link. The employer page returned a 404 error."
+    },
+    {
+      "name": "meinjob.at",
+      "url": "https://meinjob.at",
+      "notes": "Employer page links to the job posting wizard and product pricing. No API, feed or partner program is stated."
+    },
+    {
+      "name": "mahi.co.nz",
+      "url": "https://www.mahi.co.nz/",
+      "notes": "Recruiter page describes prepaid ad packs and asks visitors to enquire. No API, feed or partner program is stated."
+    }
+  ],
+  "reviews": [
+    {"name": "Government of Alberta jobs board", "url": "https://jobpostings.alberta.ca", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage read; no developer, API or partner link in its links or footer."},
+    {"name": "Cegid HR Talent Acquisition", "url": "https://www.cegid.com/global/products/cegid-hr/talent-acquisition/", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Partner pages read; the product and partner pages state no API access route or ingest method."},
+    {"name": "Employment Hero", "url": "https://employmenthero.com", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Homepage, partner network and integrations pages read; no API access route or ingest method stated."},
+    {"name": "Jobware", "url": "https://www.jobware.de/", "outcome": "partially-verified", "fields_not_found": ["api_status", "ingest_methods"], "method": "browser", "note": "Homepage and job board solutions page read; partner program stated, no API or feed spec."},
+    {"name": "CareerViet", "url": "https://careerviet.vn", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and employer pages read; no developer, API or partner program stated."},
+    {"name": "kimeta", "url": "https://www.kimeta.de/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and employer site read; no API, feed or partner program stated."},
+    {"name": "JobTarget", "url": "https://www.jobtarget.com", "outcome": "verified", "fields_not_found": [], "method": "browser", "note": "Homepage, job board partner and ATS partner pages read; access route, partner program and integration method stated."},
+    {"name": "JOBTOPGUN", "url": "https://www.jobtopgun.com/th", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage read; employer page returned 404 and footer shows no API or partner link."},
+    {"name": "meinjob.at", "url": "https://meinjob.at", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and employer page read; no API, feed or partner program stated."},
+    {"name": "mahi.co.nz", "url": "https://www.mahi.co.nz/", "outcome": "not-stated", "fields_not_found": ["api_status", "partner_program", "ingest_methods"], "method": "browser", "note": "Homepage and recruiter page read; no API, feed or partner program stated."}
+  ],
+  "blocked": []
+}
